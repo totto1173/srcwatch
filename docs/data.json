@@ -1,8 +1,7 @@
 {
-  "generated_at": "2026-11-28 12:47:43",
+  "generated_at": "2026-11-29 11:55:10",
   "summary": {
-    "changed": 2,
-    "same": 7
+    "same": 9
   },
   "items": [
     {
@@ -11,7 +10,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-11-28 12:47:43",
+      "checked_at": "2026-11-29 11:55:10",
       "changed_at": "2026-11-09 10:31:59",
       "line_count": 119
     },
@@ -21,7 +20,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-11-28 12:47:43",
+      "checked_at": "2026-11-29 11:55:10",
       "changed_at": "2026-11-09 10:31:59",
       "line_count": 123
     },
@@ -29,19 +28,11 @@
       "name": "日銀 外国為替市況（日次一覧）",
       "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
       "note": "毎営業日・17時レート",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-11-28 12:47:43",
+      "checked_at": "2026-11-29 11:55:10",
       "changed_at": "2026-11-28 12:47:43",
-      "line_count": 406,
-      "added": [
-        "2026年11月27日",
-        "外国為替市況（11月27日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年11月19日",
-        "外国為替市況（11月19日） [PDF 61KB]"
-      ]
+      "line_count": 406
     },
     {
       "name": "日銀 金融政策決定会合",
@@ -49,7 +40,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-11-28 12:47:43",
+      "checked_at": "2026-11-29 11:55:10",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +50,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-11-28 12:47:43",
+      "checked_at": "2026-11-29 11:55:10",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -69,7 +60,7 @@
       "note": "規則案・採択（HTMLは403のためRSS）",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-11-28 12:47:43",
+      "checked_at": "2026-11-29 11:55:10",
       "changed_at": "2026-11-26 13:02:06",
       "line_count": 129
     },
@@ -77,44 +68,11 @@
       "name": "BIS FSI Briefs",
       "url": "https://www.bis.org/publications/",
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-11-28 12:47:43",
+      "checked_at": "2026-11-29 11:55:10",
       "changed_at": "2026-11-28 12:47:43",
-      "line_count": 3017,
-      "added": [
-        "27 Nov 2026",
-        "BIS Working Paper (1407)",
-        "Bank for International Settlements (2864)",
-        "Banking across borders: where to lend from differs by sector",
-        "Catherine Casanova (14)",
-        "Catherine Casanova , Eugenio M Cerutti and Swapan-Kumar Pradhan",
-        "Displaying 1-10 of 5106",
-        "Eugenio M Cerutti (6)",
-        "F34 (73)",
-        "F36 (47)",
-        "G21 (343)",
-        "G23 (135)",
-        "No 1400",
-        "Swapan-Kumar Pradhan (12)",
-        "Where do globally active banks choose to lend from? We study the geography of crossborder bank lending using BIS international banking statistics that identify …"
-      ],
-      "removed": [
-        "BIS Working Paper (1406)",
-        "Bank for International Settlements (2863)",
-        "Catherine Casanova (13)",
-        "Displaying 1-10 of 5105",
-        "Eugenio M Cerutti (5)",
-        "F34 (72)",
-        "F36 (46)",
-        "G21 (342)",
-        "G23 (134)",
-        "MaRCo@BIS: AI-agentic econometric analysis for central bankers",
-        "Marco Jacopo Lombardi , Taejin Park and Fernando Perez-Cruz",
-        "No 1395",
-        "Swapan-Kumar Pradhan (11)",
-        "This paper introduces MaRCo@BIS, the MAcroeconometric Research Companion: a framework of plain-text workflow files, a verified dictionary of canonical model spe…"
-      ]
+      "line_count": 3017
     },
     {
       "name": "米財務省 プレスリリース",
@@ -122,7 +80,7 @@
       "note": "GENIUS法の規則・為替報告",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-11-28 12:47:43",
+      "checked_at": "2026-11-29 11:55:10",
       "changed_at": "2026-11-24 14:48:10",
       "line_count": 378
     },
@@ -132,7 +90,7 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-11-28 12:47:43",
+      "checked_at": "2026-11-29 11:55:10",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
