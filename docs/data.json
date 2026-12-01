@@ -1,38 +1,65 @@
 {
-  "generated_at": "2026-11-30 12:14:09",
+  "generated_at": "2026-12-01 19:31:03",
   "summary": {
-    "same": 9
+    "changed": 5,
+    "same": 4
   },
   "items": [
     {
       "name": "財務省 外国為替平衡操作（月次）",
       "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html",
       "note": "介入額の月次公表。毎月末更新",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-11-30 12:14:09",
-      "changed_at": "2026-11-09 10:31:59",
-      "line_count": 119
+      "checked_at": "2026-12-01 19:31:03",
+      "changed_at": "2026-12-01 19:31:03",
+      "line_count": 119,
+      "added": [
+        "令和9年  2月 1日-5日",
+        "日次ベース（令和8年10月～令和8年12月）"
+      ],
+      "removed": [
+        "令和8年11月30日（月）午後7時00分",
+        "月次ベース（令和8年10月29日～令和8年11月26日）"
+      ]
     },
     {
       "name": "財務省 外貨準備等の状況",
       "url": "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/index.htm",
       "note": "毎月上旬更新",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-11-30 12:14:09",
-      "changed_at": "2026-11-09 10:31:59",
-      "line_count": 123
+      "checked_at": "2026-12-01 19:31:03",
+      "changed_at": "2026-12-01 19:31:03",
+      "line_count": 123,
+      "added": [
+        "令和8年12月7日（月）午前8時50分"
+      ],
+      "removed": [
+        "令和8年12月1日～7日"
+      ]
     },
     {
       "name": "日銀 外国為替市況（日次一覧）",
       "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
       "note": "毎営業日・17時レート",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-11-30 12:14:09",
-      "changed_at": "2026-11-28 12:47:43",
-      "line_count": 406
+      "checked_at": "2026-12-01 19:31:03",
+      "changed_at": "2026-12-01 19:31:03",
+      "line_count": 406,
+      "added": [
+        "2026年11月30日",
+        "2026年12月 1日",
+        "外国為替市況（11月30日） [PDF 61KB]",
+        "外国為替市況（12月1日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年11月20日",
+        "2026年11月24日",
+        "外国為替市況（11月20日） [PDF 61KB]",
+        "外国為替市況（11月24日） [PDF 62KB]"
+      ]
     },
     {
       "name": "日銀 金融政策決定会合",
@@ -40,7 +67,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-11-30 12:14:09",
+      "checked_at": "2026-12-01 19:31:03",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -50,7 +77,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-11-30 12:14:09",
+      "checked_at": "2026-12-01 19:31:03",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -60,7 +87,7 @@
       "note": "規則案・採択（HTMLは403のためRSS）",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-11-30 12:14:09",
+      "checked_at": "2026-12-01 19:31:03",
       "changed_at": "2026-11-26 13:02:06",
       "line_count": 129
     },
@@ -68,21 +95,88 @@
       "name": "BIS FSI Briefs",
       "url": "https://www.bis.org/publications/",
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-11-30 12:14:09",
-      "changed_at": "2026-11-28 12:47:43",
-      "line_count": 3017
+      "checked_at": "2026-12-01 19:31:03",
+      "changed_at": "2026-12-01 19:31:03",
+      "line_count": 3014,
+      "added": [
+        "2027.",
+        "30 Nov 2026",
+        "30 Nov 2026",
+        "30 Nov 2026",
+        "BCBS (818)",
+        "BIS Working Paper (1408)",
+        "Benjamín Álvarez and Gabriel Zelpo",
+        "Consultative",
+        "Consultative (197)",
+        "Displaying 1-10 of 5109",
+        "E31 (114)",
+        "F41 (58)",
+        "F44 (17)",
+        "Gabriel Zelpo (2)",
+        "Inflation (5)",
+        "Liquidity risk",
+        "Liquidity risk (101)",
+        "No 1401",
+        "Open (2)",
+        "Risk weight for the Inter-American Investment Corporation",
+        "Standards",
+        "Standards (94)",
+        "Technical amendment issued for comment by 14 January",
+        "This paper studies how structural shocks in China affect inflation across 56 economies over 2007–2025. We identify Chinese demand and supply shocks using a si…",
+        "This standard has been integrated into the consolidated Basel Framework",
+        "Various technical amendments",
+        "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks"
+      ],
+      "removed": [
+        "\"Eppur si muove\": convergence within and between countries",
+        "12 Nov 2026",
+        "13 Nov 2026",
+        "17 Nov 2026",
+        "Alessandra Anna Palazzo and Carlos Madeira",
+        "Author:",
+        "BCBS (816)",
+        "BIS Paper",
+        "BIS Working Paper (1407)",
+        "Consultative (196)",
+        "Displaying 1-10 of 5106",
+        "E31 (113)",
+        "F41 (57)",
+        "F44 (16)",
+        "Gabriel Zelpo (1)",
+        "Giovanni Lombardo",
+        "Immigrants' skills and capital deepening: evidence from Chile",
+        "Inflation (4)",
+        "José Aurazo , Holti Banka , Colin Colter and Jon Frost",
+        "Kremer, Willis, and You (2022) report that over six decades richer countries lost their growth advantage. Acemoglu and Molina (2022) and Pesaran and Smith (2026…",
+        "Liquidity risk (100)",
+        "No 1396",
+        "No 1397",
+        "No 177",
+        "Open (1)",
+        "Standards (93)",
+        "The gig economy and digital payments",
+        "The growth of the “gig” economy could have far-reaching implications for payment systems. Gig work involves digital platforms that intermediate between wor…",
+        "We study the effect of migration on firms’ capital deepening, leveraging a massive influx of immigrant workers with varying skill sets from Venezuela and Hait…"
+      ]
     },
     {
       "name": "米財務省 プレスリリース",
       "url": "https://home.treasury.gov/news/press-releases",
       "note": "GENIUS法の規則・為替報告",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-11-30 12:14:09",
-      "changed_at": "2026-11-24 14:48:10",
-      "line_count": 378
+      "checked_at": "2026-12-01 19:31:03",
+      "changed_at": "2026-12-01 19:31:03",
+      "line_count": 379,
+      "added": [
+        "November 30, 2026",
+        "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey"
+      ],
+      "removed": [
+        "Treasury, IRS Issue Final Rules to Help Hardworking Americans Build a Financially Secure Retirement"
+      ]
     },
     {
       "name": "MAS メディアリリース",
@@ -90,12 +184,130 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-11-30 12:14:09",
+      "checked_at": "2026-12-01 19:31:03",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-01 19:31:03",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "November 30, 2026",
+        "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey"
+      ],
+      "removed": [
+        "Treasury, IRS Issue Final Rules to Help Hardworking Americans Build a Financially Secure Retirement"
+      ]
+    },
+    {
+      "at": "2026-12-01 19:31:03",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "2027.",
+        "30 Nov 2026",
+        "30 Nov 2026",
+        "30 Nov 2026",
+        "BCBS (818)",
+        "BIS Working Paper (1408)",
+        "Benjamín Álvarez and Gabriel Zelpo",
+        "Consultative",
+        "Consultative (197)",
+        "Displaying 1-10 of 5109",
+        "E31 (114)",
+        "F41 (58)",
+        "F44 (17)",
+        "Gabriel Zelpo (2)",
+        "Inflation (5)",
+        "Liquidity risk",
+        "Liquidity risk (101)",
+        "No 1401",
+        "Open (2)",
+        "Risk weight for the Inter-American Investment Corporation",
+        "Standards",
+        "Standards (94)",
+        "Technical amendment issued for comment by 14 January",
+        "This paper studies how structural shocks in China affect inflation across 56 economies over 2007–2025. We identify Chinese demand and supply shocks using a si…",
+        "This standard has been integrated into the consolidated Basel Framework",
+        "Various technical amendments",
+        "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks"
+      ],
+      "removed": [
+        "\"Eppur si muove\": convergence within and between countries",
+        "12 Nov 2026",
+        "13 Nov 2026",
+        "17 Nov 2026",
+        "Alessandra Anna Palazzo and Carlos Madeira",
+        "Author:",
+        "BCBS (816)",
+        "BIS Paper",
+        "BIS Working Paper (1407)",
+        "Consultative (196)",
+        "Displaying 1-10 of 5106",
+        "E31 (113)",
+        "F41 (57)",
+        "F44 (16)",
+        "Gabriel Zelpo (1)",
+        "Giovanni Lombardo",
+        "Immigrants' skills and capital deepening: evidence from Chile",
+        "Inflation (4)",
+        "José Aurazo , Holti Banka , Colin Colter and Jon Frost",
+        "Kremer, Willis, and You (2022) report that over six decades richer countries lost their growth advantage. Acemoglu and Molina (2022) and Pesaran and Smith (2026…",
+        "Liquidity risk (100)",
+        "No 1396",
+        "No 1397",
+        "No 177",
+        "Open (1)",
+        "Standards (93)",
+        "The gig economy and digital payments",
+        "The growth of the “gig” economy could have far-reaching implications for payment systems. Gig work involves digital platforms that intermediate between wor…",
+        "We study the effect of migration on firms’ capital deepening, leveraging a massive influx of immigrant workers with varying skill sets from Venezuela and Hait…"
+      ]
+    },
+    {
+      "at": "2026-12-01 19:31:03",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年11月30日",
+        "2026年12月 1日",
+        "外国為替市況（11月30日） [PDF 61KB]",
+        "外国為替市況（12月1日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年11月20日",
+        "2026年11月24日",
+        "外国為替市況（11月20日） [PDF 61KB]",
+        "外国為替市況（11月24日） [PDF 62KB]"
+      ]
+    },
+    {
+      "at": "2026-12-01 19:31:03",
+      "name": "財務省 外貨準備等の状況",
+      "url": "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/index.htm",
+      "added": [
+        "令和8年12月7日（月）午前8時50分"
+      ],
+      "removed": [
+        "令和8年12月1日～7日"
+      ]
+    },
+    {
+      "at": "2026-12-01 19:31:03",
+      "name": "財務省 外国為替平衡操作（月次）",
+      "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html",
+      "added": [
+        "令和9年  2月 1日-5日",
+        "日次ベース（令和8年10月～令和8年12月）"
+      ],
+      "removed": [
+        "令和8年11月30日（月）午後7時00分",
+        "月次ベース（令和8年10月29日～令和8年11月26日）"
+      ]
+    },
     {
       "at": "2026-11-28 12:47:43",
       "name": "BIS FSI Briefs",
@@ -4617,19 +4829,6 @@
       "added": [
         "令和８年台風第24号及び前線による大雨に伴う災害等に対する金融上の措置の公表",
         "令和８年９月７日"
-      ]
-    },
-    {
-      "at": "2026-09-07 17:55:39",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月 7日",
-        "外国為替市況（9月7日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年 8月31日",
-        "外国為替市況（8月31日） [PDF 61KB]"
       ]
     }
   ]
