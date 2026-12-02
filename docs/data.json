@@ -1,43 +1,29 @@
 {
-  "generated_at": "2026-12-01 19:31:03",
+  "generated_at": "2026-12-03 02:20:08",
   "summary": {
-    "changed": 5,
-    "same": 4
+    "changed": 4,
+    "same": 5
   },
   "items": [
     {
       "name": "財務省 外国為替平衡操作（月次）",
       "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html",
       "note": "介入額の月次公表。毎月末更新",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-01 19:31:03",
+      "checked_at": "2026-12-03 02:20:08",
       "changed_at": "2026-12-01 19:31:03",
-      "line_count": 119,
-      "added": [
-        "令和9年  2月 1日-5日",
-        "日次ベース（令和8年10月～令和8年12月）"
-      ],
-      "removed": [
-        "令和8年11月30日（月）午後7時00分",
-        "月次ベース（令和8年10月29日～令和8年11月26日）"
-      ]
+      "line_count": 119
     },
     {
       "name": "財務省 外貨準備等の状況",
       "url": "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/index.htm",
       "note": "毎月上旬更新",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-01 19:31:03",
+      "checked_at": "2026-12-03 02:20:08",
       "changed_at": "2026-12-01 19:31:03",
-      "line_count": 123,
-      "added": [
-        "令和8年12月7日（月）午前8時50分"
-      ],
-      "removed": [
-        "令和8年12月1日～7日"
-      ]
+      "line_count": 123
     },
     {
       "name": "日銀 外国為替市況（日次一覧）",
@@ -45,20 +31,16 @@
       "note": "毎営業日・17時レート",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-01 19:31:03",
-      "changed_at": "2026-12-01 19:31:03",
+      "checked_at": "2026-12-03 02:20:08",
+      "changed_at": "2026-12-03 02:20:08",
       "line_count": 406,
       "added": [
-        "2026年11月30日",
-        "2026年12月 1日",
-        "外国為替市況（11月30日） [PDF 61KB]",
-        "外国為替市況（12月1日） [PDF 61KB]"
+        "2026年12月 2日",
+        "外国為替市況（12月2日） [PDF 61KB]"
       ],
       "removed": [
-        "2026年11月20日",
-        "2026年11月24日",
-        "外国為替市況（11月20日） [PDF 61KB]",
-        "外国為替市況（11月24日） [PDF 62KB]"
+        "2026年11月25日",
+        "外国為替市況（11月25日） [PDF 61KB]"
       ]
     },
     {
@@ -67,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-01 19:31:03",
+      "checked_at": "2026-12-03 02:20:08",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -77,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-01 19:31:03",
+      "checked_at": "2026-12-03 02:20:08",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -85,11 +67,25 @@
       "name": "米SEC プレスリリース",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "note": "規則案・採択（HTMLは403のためRSS）",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-01 19:31:03",
-      "changed_at": "2026-11-26 13:02:06",
-      "line_count": 129
+      "checked_at": "2026-12-03 02:20:08",
+      "changed_at": "2026-12-03 02:20:08",
+      "line_count": 129,
+      "added": [
+        "4f7e008c-2085-4fc5-b66f-f590b6a34f28",
+        "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+        "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC,…",
+        "Tue, 01 Dec 2026 16:00:52 -0500",
+        "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
+      ],
+      "removed": [
+        "054c4054-b2b9-48f6-b30d-dc6f219db7e1",
+        "Mon, 28 Sep 2026 13:46:30 -0400",
+        "SEC Charges Registered Investment Adviser Zoe Financial for Failure to Disclose Conflict of Interest",
+        "The Securities and Exchange Commission today announced settled charges against New York-based investment adviser Zoe Financial Inc. for failing to fully and fai…",
+        "https://www.sec.gov/newsroom/press-releases/2026-94-sec-charges-registered-investment-adviser-zoe-financial-failure-disclose-conflict-interest"
+      ]
     },
     {
       "name": "BIS FSI Briefs",
@@ -97,68 +93,71 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-01 19:31:03",
-      "changed_at": "2026-12-01 19:31:03",
-      "line_count": 3014,
+      "checked_at": "2026-12-03 02:20:08",
+      "changed_at": "2026-12-03 02:20:08",
+      "line_count": 3017,
       "added": [
-        "2027.",
-        "30 Nov 2026",
-        "30 Nov 2026",
-        "30 Nov 2026",
-        "BCBS (818)",
-        "BIS Working Paper (1408)",
-        "Benjamín Álvarez and Gabriel Zelpo",
-        "Consultative",
-        "Consultative (197)",
-        "Displaying 1-10 of 5109",
-        "E31 (114)",
-        "F41 (58)",
-        "F44 (17)",
-        "Gabriel Zelpo (2)",
-        "Inflation (5)",
-        "Liquidity risk",
-        "Liquidity risk (101)",
-        "No 1401",
-        "Open (2)",
-        "Risk weight for the Inter-American Investment Corporation",
-        "Standards",
-        "Standards (94)",
-        "Technical amendment issued for comment by 14 January",
-        "This paper studies how structural shocks in China affect inflation across 56 economies over 2007–2025. We identify Chinese demand and supply shocks using a si…",
-        "This standard has been integrated into the consolidated Basel Framework",
-        "Various technical amendments",
-        "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks"
+        "01 Dec 2026",
+        "02 Dec 2026",
+        "A global long-run quarterly GDP database: sources, construction and validation",
+        "Author:",
+        "BIS Working Paper (1410)",
+        "Bank for International Settlements (2866)",
+        "C82 (8)",
+        "Displaying 1-10 of 5111",
+        "E01 (5)",
+        "E32 (92)",
+        "E42 (94)",
+        "E44 (182)",
+        "E51 (79)",
+        "E52 (260)",
+        "E58 (272)",
+        "G21 (344)",
+        "Giovanni Lombardo (11)",
+        "Macroeconomic analysis",
+        "Macroeconomic analysis (3)",
+        "Monetary policy",
+        "Monetary policy (3)",
+        "Monetary policy in a world of high debt: the role of the central bank’s balance sheet",
+        "N10 (9)",
+        "No 1402",
+        "No 1403",
+        "Public debt is large across countries, and a sizable part of it is held by leveraged financial intermediaries. Its default risk is low, but its duration risk ti…",
+        "Raphael Auer",
+        "Raphael Auer (40)",
+        "This paper assembles a long-run database of seasonally adjusted quarterly real GDP growth for 148 economies, comprising 21,944 observations over 1947Q2–2026Q3…",
+        "Timothy Jackson (6)",
+        "Timothy Jackson and Giovanni Lombardo"
       ],
       "removed": [
-        "\"Eppur si muove\": convergence within and between countries",
-        "12 Nov 2026",
-        "13 Nov 2026",
-        "17 Nov 2026",
-        "Alessandra Anna Palazzo and Carlos Madeira",
-        "Author:",
-        "BCBS (816)",
-        "BIS Paper",
-        "BIS Working Paper (1407)",
-        "Consultative (196)",
-        "Displaying 1-10 of 5106",
-        "E31 (113)",
-        "F41 (57)",
-        "F44 (16)",
-        "Gabriel Zelpo (1)",
-        "Giovanni Lombardo",
-        "Immigrants' skills and capital deepening: evidence from Chile",
-        "Inflation (4)",
-        "José Aurazo , Holti Banka , Colin Colter and Jon Frost",
-        "Kremer, Willis, and You (2022) report that over six decades richer countries lost their growth advantage. Acemoglu and Molina (2022) and Pesaran and Smith (2026…",
-        "Liquidity risk (100)",
-        "No 1396",
-        "No 1397",
-        "No 177",
-        "Open (1)",
-        "Standards (93)",
-        "The gig economy and digital payments",
-        "The growth of the “gig” economy could have far-reaching implications for payment systems. Gig work involves digital platforms that intermediate between wor…",
-        "We study the effect of migration on firms’ capital deepening, leveraging a massive influx of immigrant workers with varying skill sets from Venezuela and Hait…"
+        "24 Nov 2026",
+        "24 Nov 2026",
+        "BIS Working Paper (1408)",
+        "Bank for International Settlements (2864)",
+        "C82 (7)",
+        "Christiane Baumeister , Fiorella De Fiore and Jasmine Xiao",
+        "Displaying 1-10 of 5109",
+        "E01 (4)",
+        "E32 (91)",
+        "E42 (93)",
+        "E44 (181)",
+        "E51 (78)",
+        "E52 (259)",
+        "E58 (271)",
+        "Focus",
+        "G21 (343)",
+        "Giovanni Lombardo (10)",
+        "Innovation Hub project report",
+        "Macroeconomic analysis (2)",
+        "Monetary policy (2)",
+        "N10 (8)",
+        "No 1398",
+        "Project Danu explored how the concept of a digital twin can be used for climate-related risk analysis. A digital twin is a virtual representation of a real-worl…",
+        "Project Danu: monitoring emerging risks by leveraging the concept of a digital twin",
+        "Public perceptions of monetary policy play a central role in determining the effectiveness of policy actions. Despite central banks’ efforts to improve commun…",
+        "Raphael Auer (39)",
+        "Timothy Jackson (5)",
+        "When the unthinkable happens: perceptions of monetary policy in tail events"
       ]
     },
     {
@@ -167,15 +166,19 @@
       "note": "GENIUS法の規則・為替報告",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-01 19:31:03",
-      "changed_at": "2026-12-01 19:31:03",
+      "checked_at": "2026-12-03 02:20:08",
+      "changed_at": "2026-12-03 02:20:08",
       "line_count": 379,
       "added": [
-        "November 30, 2026",
-        "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey"
+        "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
+        "December 2, 2026",
+        "December 2, 2026",
+        "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank"
       ],
       "removed": [
-        "Treasury, IRS Issue Final Rules to Help Hardworking Americans Build a Financially Secure Retirement"
+        "FinCEN Issues Proposed Rule to Strengthen Customer Due Diligence Requirements for Covered Financial Institutions",
+        "November 17, 2026",
+        "Operation Economic Outcast Targets Iran’s Proxy Networks"
       ]
     },
     {
@@ -184,12 +187,128 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-01 19:31:03",
+      "checked_at": "2026-12-03 02:20:08",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-03 02:20:08",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
+        "December 2, 2026",
+        "December 2, 2026",
+        "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank"
+      ],
+      "removed": [
+        "FinCEN Issues Proposed Rule to Strengthen Customer Due Diligence Requirements for Covered Financial Institutions",
+        "November 17, 2026",
+        "Operation Economic Outcast Targets Iran’s Proxy Networks"
+      ]
+    },
+    {
+      "at": "2026-12-03 02:20:08",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "01 Dec 2026",
+        "02 Dec 2026",
+        "A global long-run quarterly GDP database: sources, construction and validation",
+        "Author:",
+        "BIS Working Paper (1410)",
+        "Bank for International Settlements (2866)",
+        "C82 (8)",
+        "Displaying 1-10 of 5111",
+        "E01 (5)",
+        "E32 (92)",
+        "E42 (94)",
+        "E44 (182)",
+        "E51 (79)",
+        "E52 (260)",
+        "E58 (272)",
+        "G21 (344)",
+        "Giovanni Lombardo (11)",
+        "Macroeconomic analysis",
+        "Macroeconomic analysis (3)",
+        "Monetary policy",
+        "Monetary policy (3)",
+        "Monetary policy in a world of high debt: the role of the central bank’s balance sheet",
+        "N10 (9)",
+        "No 1402",
+        "No 1403",
+        "Public debt is large across countries, and a sizable part of it is held by leveraged financial intermediaries. Its default risk is low, but its duration risk ti…",
+        "Raphael Auer",
+        "Raphael Auer (40)",
+        "This paper assembles a long-run database of seasonally adjusted quarterly real GDP growth for 148 economies, comprising 21,944 observations over 1947Q2–2026Q3…",
+        "Timothy Jackson (6)",
+        "Timothy Jackson and Giovanni Lombardo"
+      ],
+      "removed": [
+        "24 Nov 2026",
+        "24 Nov 2026",
+        "BIS Working Paper (1408)",
+        "Bank for International Settlements (2864)",
+        "C82 (7)",
+        "Christiane Baumeister , Fiorella De Fiore and Jasmine Xiao",
+        "Displaying 1-10 of 5109",
+        "E01 (4)",
+        "E32 (91)",
+        "E42 (93)",
+        "E44 (181)",
+        "E51 (78)",
+        "E52 (259)",
+        "E58 (271)",
+        "Focus",
+        "G21 (343)",
+        "Giovanni Lombardo (10)",
+        "Innovation Hub project report",
+        "Macroeconomic analysis (2)",
+        "Monetary policy (2)",
+        "N10 (8)",
+        "No 1398",
+        "Project Danu explored how the concept of a digital twin can be used for climate-related risk analysis. A digital twin is a virtual representation of a real-worl…",
+        "Project Danu: monitoring emerging risks by leveraging the concept of a digital twin",
+        "Public perceptions of monetary policy play a central role in determining the effectiveness of policy actions. Despite central banks’ efforts to improve commun…",
+        "Raphael Auer (39)",
+        "Timothy Jackson (5)",
+        "When the unthinkable happens: perceptions of monetary policy in tail events"
+      ]
+    },
+    {
+      "at": "2026-12-03 02:20:08",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "4f7e008c-2085-4fc5-b66f-f590b6a34f28",
+        "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+        "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC,…",
+        "Tue, 01 Dec 2026 16:00:52 -0500",
+        "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
+      ],
+      "removed": [
+        "054c4054-b2b9-48f6-b30d-dc6f219db7e1",
+        "Mon, 28 Sep 2026 13:46:30 -0400",
+        "SEC Charges Registered Investment Adviser Zoe Financial for Failure to Disclose Conflict of Interest",
+        "The Securities and Exchange Commission today announced settled charges against New York-based investment adviser Zoe Financial Inc. for failing to fully and fai…",
+        "https://www.sec.gov/newsroom/press-releases/2026-94-sec-charges-registered-investment-adviser-zoe-financial-failure-disclose-conflict-interest"
+      ]
+    },
+    {
+      "at": "2026-12-03 02:20:08",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月 2日",
+        "外国為替市況（12月2日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年11月25日",
+        "外国為替市況（11月25日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-01 19:31:03",
       "name": "米財務省 プレスリリース",
@@ -4701,134 +4820,6 @@
       ],
       "removed": [
         "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day"
-      ]
-    },
-    {
-      "at": "2026-09-09 08:57:28",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "08 Sep 2026",
-        "08 Sep 2026",
-        "31 Aug 2026",
-        "Annual Report (27)",
-        "BIS Innovation Hub (56)",
-        "BIS Paper (173)",
-        "Bank for International Settlements (2840)",
-        "CPMI (280)",
-        "Consultative (2)",
-        "Cyber resilience toolkit: practical considerations for FMIs – consultative report",
-        "David Archer (1)",
-        "Displaying 1-10 of 4958",
-        "E42 (78)",
-        "E52 (228)",
-        "E58 (232)",
-        "FMIs’ reliance on third-party service providers: challenges and risks – discussion paper",
-        "G01 (96)",
-        "G18 (44)",
-        "G38 (22)",
-        "Jaime Caruana (10)",
-        "N20 (5)",
-        "O16 (24)",
-        "Paul Moser-Boehm (2)",
-        "Statement of account",
-        "Statement of account (245)",
-        "Statement of account as at 31 August 2026",
-        "This document is an overview of the Bank's assets, liabilities and equity as at 31 August 2026."
-      ],
-      "removed": [
-        "25 Aug 2026",
-        "26 Aug 2026",
-        "Annual Report (26)",
-        "BIS Bulletin",
-        "BIS Innovation Hub (55)",
-        "BIS Paper (174)",
-        "Bank for International Settlements (2837)",
-        "CPMI (278)",
-        "David Archer (2)",
-        "Displaying 1-10 of 4955",
-        "E42 (79)",
-        "E52 (229)",
-        "E58 (233)",
-        "Effective resolution strategies and plans for insurers - Executive Summary",
-        "FSI Executive Summaries",
-        "Fernando Perez-Cruz , Kumar Rishabh and Ayush Uchil",
-        "Freddy Cepeda-Lopéz , Fredy Gamboa and Javier Miguelez-Márquez",
-        "G01 (97)",
-        "G18 (45)",
-        "G38 (23)",
-        "Jaime Caruana (9)",
-        "N20 (6)",
-        "No 134",
-        "No 1373",
-        "O16 (25)",
-        "Paul Moser-Boehm (3)",
-        "Settlement liquidity in the Colombian large-value payment system: the role of reserve requirements",
-        "Statement of account (247)",
-        "Supervisory screening with large language models: finding divergences",
-        "The Key Attributes of Effective Resolution Regimes for Financial Institutions (Key Attributes) of the Financial Stability Board (FSB) require resolution plans t…",
-        "This paper analyzes the intraday timing of transactions in Colombia's large-value payment system (CUD) from 2018 to 2025, focusing on how changes in reserve req…",
-        "We develop a procedure based on large language models to help supervisors review prospectuses against capital rules. This procedure ranks potential divergences …"
-      ]
-    },
-    {
-      "at": "2026-09-09 08:57:28",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月 8日",
-        "外国為替市況（9月8日） [PDF 62KB]"
-      ],
-      "removed": [
-        "2026年 9月 1日",
-        "外国為替市況（9月1日） [PDF 61KB]"
-      ]
-    },
-    {
-      "at": "2026-09-08 09:06:07",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "07 Sep 2026",
-        "BIS Working Paper (1385)",
-        "Denise Hansson (1)",
-        "Displaying 1-10 of 4955",
-        "E41 (12)",
-        "E52 (229)",
-        "E58 (233)",
-        "G21 (284)",
-        "Kumar Rishabh (6)",
-        "Mathias Drehmann (33)",
-        "No 1376",
-        "Per Asberg-Sommar (1)",
-        "Per Asberg-Sommar , Mathias Drehmann , Denise Hansson and Vatsala Shreeti",
-        "Vatsala Shreeti (16)",
-        "What determines banks' excess demand for reserves?"
-      ],
-      "removed": [
-        "24 Aug 2026",
-        "BIS Working Paper (1384)",
-        "Displaying 1-10 of 4954",
-        "E41 (11)",
-        "E52 (228)",
-        "E58 (232)",
-        "G21 (283)",
-        "Hard to shift, easy to reshape: central bank reserve demand and frictions",
-        "How far can central banks shrink their balance sheets? The answer sets the limits to quantitative tightening (QT), and depends critically on the demand for rese…",
-        "Kumar Rishabh (2)",
-        "Mathias Drehmann (32)",
-        "Mathias Drehmann and Xuewen Fu",
-        "No 1372",
-        "Vatsala Shreeti (15)"
-      ]
-    },
-    {
-      "at": "2026-09-08 09:06:07",
-      "name": "金融庁 報道発表",
-      "url": "https://www.fsa.go.jp/news/index.html",
-      "added": [
-        "令和８年台風第24号及び前線による大雨に伴う災害等に対する金融上の措置の公表",
-        "令和８年９月７日"
       ]
     }
   ]
