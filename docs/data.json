@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 02:20:08",
+  "generated_at": "2026-12-04 06:24:39",
   "summary": {
     "changed": 4,
     "same": 5
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-03 02:20:08",
+      "checked_at": "2026-12-04 06:24:39",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-03 02:20:08",
+      "checked_at": "2026-12-04 06:24:39",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 123
     },
@@ -31,16 +31,16 @@
       "note": "毎営業日・17時レート",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-03 02:20:08",
-      "changed_at": "2026-12-03 02:20:08",
+      "checked_at": "2026-12-04 06:24:39",
+      "changed_at": "2026-12-04 06:24:39",
       "line_count": 406,
       "added": [
-        "2026年12月 2日",
-        "外国為替市況（12月2日） [PDF 61KB]"
+        "2026年12月 3日",
+        "外国為替市況（12月3日） [PDF 62KB]"
       ],
       "removed": [
-        "2026年11月25日",
-        "外国為替市況（11月25日） [PDF 61KB]"
+        "2026年11月26日",
+        "外国為替市況（11月26日） [PDF 61KB]"
       ]
     },
     {
@@ -49,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-03 02:20:08",
+      "checked_at": "2026-12-04 06:24:39",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-03 02:20:08",
+      "checked_at": "2026-12-04 06:24:39",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -69,22 +69,22 @@
       "note": "規則案・採択（HTMLは403のためRSS）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-03 02:20:08",
-      "changed_at": "2026-12-03 02:20:08",
+      "checked_at": "2026-12-04 06:24:39",
+      "changed_at": "2026-12-04 06:24:39",
       "line_count": 129,
       "added": [
-        "4f7e008c-2085-4fc5-b66f-f590b6a34f28",
-        "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-        "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC,…",
-        "Tue, 01 Dec 2026 16:00:52 -0500",
-        "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
+        "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+        "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Inves…",
+        "Wed, 02 Dec 2026 13:15:00 -0500",
+        "bf66b9cc-8e83-406b-9f44-ce91e1c377ca",
+        "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
       ],
       "removed": [
-        "054c4054-b2b9-48f6-b30d-dc6f219db7e1",
-        "Mon, 28 Sep 2026 13:46:30 -0400",
-        "SEC Charges Registered Investment Adviser Zoe Financial for Failure to Disclose Conflict of Interest",
-        "The Securities and Exchange Commission today announced settled charges against New York-based investment adviser Zoe Financial Inc. for failing to fully and fai…",
-        "https://www.sec.gov/newsroom/press-releases/2026-94-sec-charges-registered-investment-adviser-zoe-financial-failure-disclose-conflict-interest"
+        "24ecbd59-921b-4629-ad59-3274eba339e1",
+        "SEC Charges Multiple Entities in Fraud Schemes Totaling at Least $15 Million That Used WhatsApp and Other Platforms to Lure Investors",
+        "The Securities and Exchange Commission today charged multiple entities that are likely operated by individuals located overseas for defrauding hundreds of retai…",
+        "Tue, 29 Sep 2026 09:55:53 -0400",
+        "https://www.sec.gov/newsroom/press-releases/2026-95-sec-charges-multiple-entities-fraud-schemes-totaling-least-15-million-used-whatsapp-other-platforms"
       ]
     },
     {
@@ -93,71 +93,32 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-03 02:20:08",
-      "changed_at": "2026-12-03 02:20:08",
+      "checked_at": "2026-12-04 06:24:39",
+      "changed_at": "2026-12-04 06:24:39",
       "line_count": 3017,
       "added": [
-        "01 Dec 2026",
-        "02 Dec 2026",
-        "A global long-run quarterly GDP database: sources, construction and validation",
-        "Author:",
-        "BIS Working Paper (1410)",
-        "Bank for International Settlements (2866)",
-        "C82 (8)",
-        "Displaying 1-10 of 5111",
-        "E01 (5)",
-        "E32 (92)",
-        "E42 (94)",
-        "E44 (182)",
-        "E51 (79)",
-        "E52 (260)",
-        "E58 (272)",
-        "G21 (344)",
-        "Giovanni Lombardo (11)",
-        "Macroeconomic analysis",
-        "Macroeconomic analysis (3)",
-        "Monetary policy",
-        "Monetary policy (3)",
-        "Monetary policy in a world of high debt: the role of the central bank’s balance sheet",
-        "N10 (9)",
-        "No 1402",
-        "No 1403",
-        "Public debt is large across countries, and a sizable part of it is held by leveraged financial intermediaries. Its default risk is low, but its duration risk ti…",
-        "Raphael Auer",
-        "Raphael Auer (40)",
-        "This paper assembles a long-run database of seasonally adjusted quarterly real GDP growth for 148 economies, comprising 21,944 observations over 1947Q2–2026Q3…",
-        "Timothy Jackson (6)",
-        "Timothy Jackson and Giovanni Lombardo"
+        "03 Dec 2026",
+        "BIS Bulletin",
+        "BIS Bulletin (141)",
+        "Benjamín Álvarez (1)",
+        "Displaying 1-10 of 5112",
+        "Dollar stablecoins are held and used mostly outside the United States: available estimates place two thirds to three quarters of holdings abroad, mainly in emer…",
+        "Foreign demand for stablecoins and the US dollar",
+        "Iñaki Aldasoro (66)",
+        "No 141",
+        "Rashad Ahmed (5)",
+        "Rashad Ahmed and Iñaki Aldasoro"
       ],
       "removed": [
-        "24 Nov 2026",
-        "24 Nov 2026",
-        "BIS Working Paper (1408)",
-        "Bank for International Settlements (2864)",
-        "C82 (7)",
-        "Christiane Baumeister , Fiorella De Fiore and Jasmine Xiao",
-        "Displaying 1-10 of 5109",
-        "E01 (4)",
-        "E32 (91)",
-        "E42 (93)",
-        "E44 (181)",
-        "E51 (78)",
-        "E52 (259)",
-        "E58 (271)",
-        "Focus",
-        "G21 (343)",
-        "Giovanni Lombardo (10)",
-        "Innovation Hub project report",
-        "Macroeconomic analysis (2)",
-        "Monetary policy (2)",
-        "N10 (8)",
-        "No 1398",
-        "Project Danu explored how the concept of a digital twin can be used for climate-related risk analysis. A digital twin is a virtual representation of a real-worl…",
-        "Project Danu: monitoring emerging risks by leveraging the concept of a digital twin",
-        "Public perceptions of monetary policy play a central role in determining the effectiveness of policy actions. Despite central banks’ efforts to improve commun…",
-        "Raphael Auer (39)",
-        "Timothy Jackson (5)",
-        "When the unthinkable happens: perceptions of monetary policy in tail events"
+        "BIS Bulletin (140)",
+        "Displaying 1-10 of 5111",
+        "Gabriele Galati , Fulvia Marotta , Richhild Moessner and Maarten van Rooij",
+        "Green finance",
+        "Inflation expectations in the context of climate change and the green transition",
+        "Iñaki Aldasoro (65)",
+        "No 1399",
+        "Rashad Ahmed (4)",
+        "This paper studies how views on climate change shape household inflation expectations. Using a new representative survey of Dutch households, we elicit percepti…"
       ]
     },
     {
@@ -166,19 +127,15 @@
       "note": "GENIUS法の規則・為替報告",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-03 02:20:08",
-      "changed_at": "2026-12-03 02:20:08",
-      "line_count": 379,
+      "checked_at": "2026-12-04 06:24:39",
+      "changed_at": "2026-12-04 06:24:39",
+      "line_count": 380,
       "added": [
-        "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
-        "December 2, 2026",
-        "December 2, 2026",
-        "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank"
+        "December 3, 2026",
+        "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama"
       ],
       "removed": [
-        "FinCEN Issues Proposed Rule to Strengthen Customer Due Diligence Requirements for Covered Financial Institutions",
-        "November 17, 2026",
-        "Operation Economic Outcast Targets Iran’s Proxy Networks"
+        "Treasury International Capital Data for September"
       ]
     },
     {
@@ -187,12 +144,85 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-03 02:20:08",
+      "checked_at": "2026-12-04 06:24:39",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-04 06:24:39",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "December 3, 2026",
+        "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama"
+      ],
+      "removed": [
+        "Treasury International Capital Data for September"
+      ]
+    },
+    {
+      "at": "2026-12-04 06:24:39",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "03 Dec 2026",
+        "BIS Bulletin",
+        "BIS Bulletin (141)",
+        "Benjamín Álvarez (1)",
+        "Displaying 1-10 of 5112",
+        "Dollar stablecoins are held and used mostly outside the United States: available estimates place two thirds to three quarters of holdings abroad, mainly in emer…",
+        "Foreign demand for stablecoins and the US dollar",
+        "Iñaki Aldasoro (66)",
+        "No 141",
+        "Rashad Ahmed (5)",
+        "Rashad Ahmed and Iñaki Aldasoro"
+      ],
+      "removed": [
+        "BIS Bulletin (140)",
+        "Displaying 1-10 of 5111",
+        "Gabriele Galati , Fulvia Marotta , Richhild Moessner and Maarten van Rooij",
+        "Green finance",
+        "Inflation expectations in the context of climate change and the green transition",
+        "Iñaki Aldasoro (65)",
+        "No 1399",
+        "Rashad Ahmed (4)",
+        "This paper studies how views on climate change shape household inflation expectations. Using a new representative survey of Dutch households, we elicit percepti…"
+      ]
+    },
+    {
+      "at": "2026-12-04 06:24:39",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+        "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Inves…",
+        "Wed, 02 Dec 2026 13:15:00 -0500",
+        "bf66b9cc-8e83-406b-9f44-ce91e1c377ca",
+        "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
+      ],
+      "removed": [
+        "24ecbd59-921b-4629-ad59-3274eba339e1",
+        "SEC Charges Multiple Entities in Fraud Schemes Totaling at Least $15 Million That Used WhatsApp and Other Platforms to Lure Investors",
+        "The Securities and Exchange Commission today charged multiple entities that are likely operated by individuals located overseas for defrauding hundreds of retai…",
+        "Tue, 29 Sep 2026 09:55:53 -0400",
+        "https://www.sec.gov/newsroom/press-releases/2026-95-sec-charges-multiple-entities-fraud-schemes-totaling-least-15-million-used-whatsapp-other-platforms"
+      ]
+    },
+    {
+      "at": "2026-12-04 06:24:39",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月 3日",
+        "外国為替市況（12月3日） [PDF 62KB]"
+      ],
+      "removed": [
+        "2026年11月26日",
+        "外国為替市況（11月26日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-03 02:20:08",
       "name": "米財務省 プレスリリース",
@@ -4739,87 +4769,6 @@
         "August 24, 2026",
         "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast against Iran",
         "Treasury Announces the Quantum-Readiness Task Force"
-      ]
-    },
-    {
-      "at": "2026-09-10 08:57:01",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "09 Sep 2026",
-        "Adrien Currat (4)",
-        "Banking",
-        "Banking (1)",
-        "Displaying 1-10 of 4960",
-        "FSI (242)",
-        "FSI Occasional Papers",
-        "FSI Occasional Papers (27)",
-        "Frontier artificial intelligence (AI) models are a game changer in the cyber threat landscape. Unlike earlier generations of AI models, they can autonomously id…",
-        "G21 (285)",
-        "G22 (16)",
-        "G28 (187)",
-        "Goetz von Peter (39)",
-        "Insurance",
-        "Insurance (1)",
-        "Jeffery Yong (23)",
-        "Juan Carlos Crisanto (15)",
-        "Juan Carlos Crisanto , Adrien Currat and Jeffery Yong",
-        "No 28",
-        "Operational resilience",
-        "Operational resilience (1)",
-        "Philip Wooldridge (25)",
-        "When machines attack: frontier AI cyber threats and policy responses in the financial sector"
-      ],
-      "removed": [
-        "Adrien Currat (3)",
-        "BIS residential property price statistics, Q1 2026",
-        "Displaying 1-10 of 4958",
-        "FSI (241)",
-        "FSI Occasional Papers (26)",
-        "G21 (284)",
-        "G22 (15)",
-        "G28 (186)",
-        "Goetz von Peter (38)",
-        "Jeffery Yong (22)",
-        "Juan Carlos Crisanto (14)",
-        "Philip Wooldridge (24)",
-        "Property prices",
-        "Real global house prices declined by 1.2% year on year (yoy) in the first quarter of 2026."
-      ]
-    },
-    {
-      "at": "2026-09-10 08:57:01",
-      "name": "金融庁 報道発表",
-      "url": "https://www.fsa.go.jp/news/index.html",
-      "added": [
-        "令和８年台風第24号及び前線による大雨に伴う災害等に対する金融上の措置の更新",
-        "令和８年９月９日",
-        "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第１回）の開催"
-      ]
-    },
-    {
-      "at": "2026-09-10 08:57:01",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月 9日",
-        "外国為替市況（9月9日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年 9月 2日",
-        "外国為替市況（9月2日） [PDF 61KB]"
-      ]
-    },
-    {
-      "at": "2026-09-09 08:57:28",
-      "name": "米財務省 プレスリリース",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "added": [
-        "September 8, 2026",
-        "Treasury Grounds Iranian Airlines with Sweeping Sanctions Action"
-      ],
-      "removed": [
-        "Treasury Launches Unprecedented Campaign Against Iranian Regime on Economic D-Day"
       ]
     }
   ]

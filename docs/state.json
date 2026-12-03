@@ -1,8 +1,8 @@
 {
   "https://home.treasury.gov/news/press-releases": {
-    "hash": "f3ef9c08161c060b9e6729555e738cda56b937c5e4d420b22a2644ede08cfdf8",
-    "checked_at": "2026-12-03 02:20:08",
-    "changed_at": "2026-12-03 02:20:08",
+    "hash": "7b5ff25bb3f5ecadd28bb6285fc74bbdd4cba24c6f8f0f12706b46e04a358763",
+    "checked_at": "2026-12-04 06:24:39",
+    "changed_at": "2026-12-04 06:24:39",
     "lines": [
       "Press Releases | U.S. Department of the Treasury",
       "Skip to main content",
@@ -305,6 +305,9 @@
       "Webcasts",
       "Press Contacts",
       "Press Releases",
+      "December 3, 2026",
+      "Readouts",
+      "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama",
       "December 2, 2026",
       "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
       "December 2, 2026",
@@ -324,8 +327,6 @@
       "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia",
       "November 18, 2026",
       "Treasury’s Office of Cybersecurity and Critical Infrastructure Protection Issues Annual Consumer Advisory on Holiday Scams",
-      "November 18, 2026",
-      "Treasury International Capital Data for September",
       "Pagination",
       "Current page 1",
       "Page 2",
@@ -387,9 +388,9 @@
     "status": 200
   },
   "https://www.bis.org/publications/": {
-    "hash": "ff720e50dbb0b76e50dc5fbe99ed8b95f461e684dc5fb03a3ceca0b98c14ab3d",
-    "checked_at": "2026-12-03 02:20:08",
-    "changed_at": "2026-12-03 02:20:08",
+    "hash": "ee6aa1217bb3e58c7596e4a2966ba693f81c0ff9a9d7958ec4ffcc8088a12286",
+    "checked_at": "2026-12-04 06:24:39",
+    "changed_at": "2026-12-04 06:24:39",
     "lines": [
       "Publications | Bank for International Settlements",
       "Skip to main content",
@@ -1001,6 +1002,7 @@
       "Bénédicte Nolens (1)",
       "Benedicte Vibe Christensen (3)",
       "Bengt Holmstrom (1)",
+      "Benjamín Álvarez (1)",
       "Benjamin Chiquoine (1)",
       "Benjamin H Cohen (7)",
       "Benjamin K Johannsen (2)",
@@ -1572,7 +1574,7 @@
       "Ilaria Supino (1)",
       "Ilhyock Shim (43)",
       "Iman van Lelyveld (1)",
-      "Iñaki Aldasoro (65)",
+      "Iñaki Aldasoro (66)",
       "Ina Simonovska (1)",
       "Inês Lindoso (1)",
       "Ingo Fender (13)",
@@ -2313,7 +2315,7 @@
       "Raoul Minetti (1)",
       "Raphael Auer (40)",
       "Raphael Schoenle (2)",
-      "Rashad Ahmed (4)",
+      "Rashad Ahmed (5)",
       "Rasmus Fatum (1)",
       "Rastko Vrbaski (11)",
       "Raul Cruz Tadle (1)",
@@ -3207,7 +3209,7 @@
       "Annual Report (95)",
       "BCBS Newsletter (25)",
       "BCBS Working Papers (40)",
-      "BIS Bulletin (140)",
+      "BIS Bulletin (141)",
       "BIS Economic Paper (45)",
       "BIS Paper (179)",
       "BIS Working Paper (1410)",
@@ -3293,7 +3295,15 @@
       "Suptech and regtech (11)",
       "Suptech and regtech (1)",
       "Technological innovation (1)",
-      "Displaying 1-10 of 5111",
+      "Displaying 1-10 of 5112",
+      "Publication",
+      "BIS Bulletin",
+      "No 141",
+      "03 Dec 2026",
+      "Foreign demand for stablecoins and the US dollar",
+      "Dollar stablecoins are held and used mostly outside the United States: available estimates place two thirds to three quarters of holdings abroad, mainly in emerging market and developing economies.",
+      "Authors:",
+      "Rashad Ahmed and Iñaki Aldasoro",
       "Publication",
       "BIS Working Paper",
       "No 1403",
@@ -3364,15 +3374,6 @@
       "Pavle Avramović , Hakan Eroglu , Anatoly Gusto , Sanya Juneja , Teresa Lam , Jermy Prenio and Friederike Rühmann",
       "Innovation and fintech",
       "Big tech",
-      "Publication",
-      "BIS Working Paper",
-      "No 1399",
-      "26 Nov 2026",
-      "Inflation expectations in the context of climate change and the green transition",
-      "This paper studies how views on climate change shape household inflation expectations. Using a new representative survey of Dutch households, we elicit perceptions of climate change, the green transition and climate policies, and their expected effects on…",
-      "Authors:",
-      "Gabriele Galati , Fulvia Marotta , Richhild Moessner and Maarten van Rooij",
-      "Green finance",
       "Current page",
       "Page",
       "Page",
@@ -3413,7 +3414,7 @@
   },
   "https://www.boj.or.jp/mopo/mpmdeci/index.htm": {
     "hash": "602b4d245e765c49a9f314b7449e86e3fca98d29835f8c2b38770158fe4569f9",
-    "checked_at": "2026-12-03 02:20:08",
+    "checked_at": "2026-12-04 06:24:39",
     "changed_at": "2026-11-03 12:23:26",
     "lines": [
       "金融政策に関する決定事項等 : 日本銀行 Bank of Japan",
@@ -3681,9 +3682,9 @@
     "status": 200
   },
   "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm": {
-    "hash": "4f7c9638523c8f8bae79f860a36bc473ce2dccd1f8db26da0596851a5441b33f",
-    "checked_at": "2026-12-03 02:20:08",
-    "changed_at": "2026-12-03 02:20:08",
+    "hash": "1149034721d37e8ac00496d40a19099fb847482864becdaa43b127258fb2bdab",
+    "checked_at": "2026-12-04 06:24:39",
+    "changed_at": "2026-12-04 06:24:39",
     "lines": [
       "外国為替市況（日次） : 日本銀行 Bank of Japan",
       "このページの本文へ移動",
@@ -3933,6 +3934,8 @@
       "表 公表データ",
       "掲載日",
       "データ",
+      "2026年12月 3日",
+      "外国為替市況（12月3日） [PDF 62KB]",
       "2026年12月 2日",
       "外国為替市況（12月2日） [PDF 61KB]",
       "2026年12月 1日",
@@ -3941,8 +3944,6 @@
       "外国為替市況（11月30日） [PDF 61KB]",
       "2026年11月27日",
       "外国為替市況（11月27日） [PDF 61KB]",
-      "2026年11月26日",
-      "外国為替市況（11月26日） [PDF 61KB]",
       "外国為替市況（日次）一覧",
       "参考計数（東京外為市場における取引状況）",
       "表 参考計数（東京外為市場における取引状況）",
@@ -4096,7 +4097,7 @@
   },
   "https://www.fsa.go.jp/news/index.html": {
     "hash": "ee8109996ad8737721659c7a88f1aa97b730a0348cea80a719087d6e7430e7ee",
-    "checked_at": "2026-12-03 02:20:08",
+    "checked_at": "2026-12-04 06:24:39",
     "changed_at": "2026-10-01 10:09:57",
     "lines": [
       "--\u003e",
@@ -4408,14 +4409,14 @@
   },
   "https://www.mas.gov.sg/news": {
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "checked_at": "2026-12-03 02:20:08",
+    "checked_at": "2026-12-04 06:24:39",
     "changed_at": "2026-09-07 16:35:42",
     "lines": null,
     "status": 200
   },
   "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html": {
     "hash": "45936cf71cf1d004d4cb8b39fe4a6bc077340e38758ed2517d819b3ef5da8749",
-    "checked_at": "2026-12-03 02:20:08",
+    "checked_at": "2026-12-04 06:24:39",
     "changed_at": "2026-12-01 19:31:03",
     "lines": [
       "﻿",
@@ -4542,7 +4543,7 @@
   },
   "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/index.htm": {
     "hash": "f38d9a290e71930b02833d94d64092db79cc59f78d9fb4b23911a279c257855c",
-    "checked_at": "2026-12-03 02:20:08",
+    "checked_at": "2026-12-04 06:24:39",
     "changed_at": "2026-12-01 19:31:03",
     "lines": [
       "﻿",
@@ -4672,14 +4673,19 @@
     "status": 200
   },
   "https://www.sec.gov/news/pressreleases.rss": {
-    "hash": "0ef1bd9b128dddf0b471f0dd84a5e2c92902b68d7874cedd25b13fd0f3dfd059",
-    "checked_at": "2026-12-03 02:20:08",
-    "changed_at": "2026-12-03 02:20:08",
+    "hash": "b88337148d8748adff8d7f87e0cf7a83781b9ebf842794eb8466588a23fca480",
+    "checked_at": "2026-12-04 06:24:39",
+    "changed_at": "2026-12-04 06:24:39",
     "lines": [
       "Press Releases",
       "https://www.sec.gov/",
       "Official announcements highlighting recent actions taken by the SEC and other newsworthy information.",
       "en",
+      "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
+      "Wed, 02 Dec 2026 13:15:00 -0500",
+      "bf66b9cc-8e83-406b-9f44-ce91e1c377ca",
       "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
       "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
       "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley \u0026amp; Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
@@ -4799,12 +4805,7 @@
       "https://www.sec.gov/newsroom/press-releases/2026-96-sec-proposes-amendments-expand-responsible-retailization-private-markets",
       "The Securities and Exchange Commission today voted to propose rule amendments that would facilitate capital formation in the public and private markets by expanding retail investor choice and promoting innovation in regulated fund structures while…",
       "Wed, 30 Sep 2026 11:45:00 -0400",
-      "8c473a64-7653-4e74-b264-a61f63a40439",
-      "SEC Charges Multiple Entities in Fraud Schemes Totaling at Least $15 Million That Used WhatsApp and Other Platforms to Lure Investors",
-      "https://www.sec.gov/newsroom/press-releases/2026-95-sec-charges-multiple-entities-fraud-schemes-totaling-least-15-million-used-whatsapp-other-platforms",
-      "The Securities and Exchange Commission today charged multiple entities that are likely operated by individuals located overseas for defrauding hundreds of retail investors, including many in the U.S., through so-called investment confidence scams where…",
-      "Tue, 29 Sep 2026 09:55:53 -0400",
-      "24ecbd59-921b-4629-ad59-3274eba339e1"
+      "8c473a64-7653-4e74-b264-a61f63a40439"
     ],
     "status": 200
   }
