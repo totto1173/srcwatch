@@ -1,7 +1,7 @@
 {
   "https://home.treasury.gov/news/press-releases": {
     "hash": "7b5ff25bb3f5ecadd28bb6285fc74bbdd4cba24c6f8f0f12706b46e04a358763",
-    "checked_at": "2026-12-04 06:24:39",
+    "checked_at": "2026-12-04 19:58:31",
     "changed_at": "2026-12-04 06:24:39",
     "lines": [
       "Press Releases | U.S. Department of the Treasury",
@@ -388,9 +388,9 @@
     "status": 200
   },
   "https://www.bis.org/publications/": {
-    "hash": "ee6aa1217bb3e58c7596e4a2966ba693f81c0ff9a9d7958ec4ffcc8088a12286",
-    "checked_at": "2026-12-04 06:24:39",
-    "changed_at": "2026-12-04 06:24:39",
+    "hash": "d901c04d2257989beb6b390073aea5ec12f28ddf2969a441d55f55c84789c679",
+    "checked_at": "2026-12-04 19:58:31",
+    "changed_at": "2026-12-04 19:58:31",
     "lines": [
       "Publications | Bank for International Settlements",
       "Skip to main content",
@@ -1253,6 +1253,7 @@
       "Douglas W Diamond (1)",
       "Drago Bergholt (2)",
       "Drew Creal (1)",
+      "Dr Guillermo Ortiz (1)",
       "Dr Nout Wellink (1)",
       "Dr Tommaso Padoa-Schioppa (1)",
       "Dr Zeti Akhtar Aziz (1)",
@@ -1499,7 +1500,6 @@
       "Guillaume Plantin (1)",
       "Guillermo Calvo (2)",
       "Guillermo Galicia (1)",
-      "Guillermo Ortiz (1)",
       "Gunda-Alexandra Detmers (1)",
       "Güneş Kamber (6)",
       "Gunilla Löfvendahl (2)",
@@ -3414,7 +3414,7 @@
   },
   "https://www.boj.or.jp/mopo/mpmdeci/index.htm": {
     "hash": "602b4d245e765c49a9f314b7449e86e3fca98d29835f8c2b38770158fe4569f9",
-    "checked_at": "2026-12-04 06:24:39",
+    "checked_at": "2026-12-04 19:58:31",
     "changed_at": "2026-11-03 12:23:26",
     "lines": [
       "金融政策に関する決定事項等 : 日本銀行 Bank of Japan",
@@ -3682,9 +3682,9 @@
     "status": 200
   },
   "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm": {
-    "hash": "1149034721d37e8ac00496d40a19099fb847482864becdaa43b127258fb2bdab",
-    "checked_at": "2026-12-04 06:24:39",
-    "changed_at": "2026-12-04 06:24:39",
+    "hash": "4f6b4d0728fd758f0682b35f99d462a39b012f125bea7ef6c533bef2fdb744b7",
+    "checked_at": "2026-12-04 19:58:31",
+    "changed_at": "2026-12-04 19:58:31",
     "lines": [
       "外国為替市況（日次） : 日本銀行 Bank of Japan",
       "このページの本文へ移動",
@@ -3934,6 +3934,8 @@
       "表 公表データ",
       "掲載日",
       "データ",
+      "2026年12月 4日",
+      "外国為替市況（12月4日） [PDF 61KB]",
       "2026年12月 3日",
       "外国為替市況（12月3日） [PDF 62KB]",
       "2026年12月 2日",
@@ -3942,8 +3944,6 @@
       "外国為替市況（12月1日） [PDF 61KB]",
       "2026年11月30日",
       "外国為替市況（11月30日） [PDF 61KB]",
-      "2026年11月27日",
-      "外国為替市況（11月27日） [PDF 61KB]",
       "外国為替市況（日次）一覧",
       "参考計数（東京外為市場における取引状況）",
       "表 参考計数（東京外為市場における取引状況）",
@@ -4097,7 +4097,7 @@
   },
   "https://www.fsa.go.jp/news/index.html": {
     "hash": "ee8109996ad8737721659c7a88f1aa97b730a0348cea80a719087d6e7430e7ee",
-    "checked_at": "2026-12-04 06:24:39",
+    "checked_at": "2026-12-04 19:58:31",
     "changed_at": "2026-10-01 10:09:57",
     "lines": [
       "--\u003e",
@@ -4409,14 +4409,14 @@
   },
   "https://www.mas.gov.sg/news": {
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "checked_at": "2026-12-04 06:24:39",
+    "checked_at": "2026-12-04 19:58:31",
     "changed_at": "2026-09-07 16:35:42",
     "lines": null,
     "status": 200
   },
   "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html": {
     "hash": "45936cf71cf1d004d4cb8b39fe4a6bc077340e38758ed2517d819b3ef5da8749",
-    "checked_at": "2026-12-04 06:24:39",
+    "checked_at": "2026-12-04 19:58:31",
     "changed_at": "2026-12-01 19:31:03",
     "lines": [
       "﻿",
@@ -4543,7 +4543,7 @@
   },
   "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/index.htm": {
     "hash": "f38d9a290e71930b02833d94d64092db79cc59f78d9fb4b23911a279c257855c",
-    "checked_at": "2026-12-04 06:24:39",
+    "checked_at": "2026-12-04 19:58:31",
     "changed_at": "2026-12-01 19:31:03",
     "lines": [
       "﻿",
@@ -4674,7 +4674,7 @@
   },
   "https://www.sec.gov/news/pressreleases.rss": {
     "hash": "b88337148d8748adff8d7f87e0cf7a83781b9ebf842794eb8466588a23fca480",
-    "checked_at": "2026-12-04 06:24:39",
+    "checked_at": "2026-12-04 19:58:31",
     "changed_at": "2026-12-04 06:24:39",
     "lines": [
       "Press Releases",

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04 06:24:39",
+  "generated_at": "2026-12-04 19:58:31",
   "summary": {
-    "changed": 4,
-    "same": 5
+    "changed": 2,
+    "same": 7
   },
   "items": [
     {
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 06:24:39",
+      "checked_at": "2026-12-04 19:58:31",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 06:24:39",
+      "checked_at": "2026-12-04 19:58:31",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 123
     },
@@ -31,16 +31,16 @@
       "note": "毎営業日・17時レート",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-04 06:24:39",
-      "changed_at": "2026-12-04 06:24:39",
+      "checked_at": "2026-12-04 19:58:31",
+      "changed_at": "2026-12-04 19:58:31",
       "line_count": 406,
       "added": [
-        "2026年12月 3日",
-        "外国為替市況（12月3日） [PDF 62KB]"
+        "2026年12月 4日",
+        "外国為替市況（12月4日） [PDF 61KB]"
       ],
       "removed": [
-        "2026年11月26日",
-        "外国為替市況（11月26日） [PDF 61KB]"
+        "2026年11月27日",
+        "外国為替市況（11月27日） [PDF 61KB]"
       ]
     },
     {
@@ -49,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 06:24:39",
+      "checked_at": "2026-12-04 19:58:31",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 06:24:39",
+      "checked_at": "2026-12-04 19:58:31",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -67,25 +67,11 @@
       "name": "米SEC プレスリリース",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "note": "規則案・採択（HTMLは403のためRSS）",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 06:24:39",
+      "checked_at": "2026-12-04 19:58:31",
       "changed_at": "2026-12-04 06:24:39",
-      "line_count": 129,
-      "added": [
-        "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-        "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Inves…",
-        "Wed, 02 Dec 2026 13:15:00 -0500",
-        "bf66b9cc-8e83-406b-9f44-ce91e1c377ca",
-        "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
-      ],
-      "removed": [
-        "24ecbd59-921b-4629-ad59-3274eba339e1",
-        "SEC Charges Multiple Entities in Fraud Schemes Totaling at Least $15 Million That Used WhatsApp and Other Platforms to Lure Investors",
-        "The Securities and Exchange Commission today charged multiple entities that are likely operated by individuals located overseas for defrauding hundreds of retai…",
-        "Tue, 29 Sep 2026 09:55:53 -0400",
-        "https://www.sec.gov/newsroom/press-releases/2026-95-sec-charges-multiple-entities-fraud-schemes-totaling-least-15-million-used-whatsapp-other-platforms"
-      ]
+      "line_count": 129
     },
     {
       "name": "BIS FSI Briefs",
@@ -93,50 +79,25 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-04 06:24:39",
-      "changed_at": "2026-12-04 06:24:39",
+      "checked_at": "2026-12-04 19:58:31",
+      "changed_at": "2026-12-04 19:58:31",
       "line_count": 3017,
       "added": [
-        "03 Dec 2026",
-        "BIS Bulletin",
-        "BIS Bulletin (141)",
-        "Benjamín Álvarez (1)",
-        "Displaying 1-10 of 5112",
-        "Dollar stablecoins are held and used mostly outside the United States: available estimates place two thirds to three quarters of holdings abroad, mainly in emer…",
-        "Foreign demand for stablecoins and the US dollar",
-        "Iñaki Aldasoro (66)",
-        "No 141",
-        "Rashad Ahmed (5)",
-        "Rashad Ahmed and Iñaki Aldasoro"
+        "Dr Guillermo Ortiz (1)"
       ],
       "removed": [
-        "BIS Bulletin (140)",
-        "Displaying 1-10 of 5111",
-        "Gabriele Galati , Fulvia Marotta , Richhild Moessner and Maarten van Rooij",
-        "Green finance",
-        "Inflation expectations in the context of climate change and the green transition",
-        "Iñaki Aldasoro (65)",
-        "No 1399",
-        "Rashad Ahmed (4)",
-        "This paper studies how views on climate change shape household inflation expectations. Using a new representative survey of Dutch households, we elicit percepti…"
+        "Guillermo Ortiz (1)"
       ]
     },
     {
       "name": "米財務省 プレスリリース",
       "url": "https://home.treasury.gov/news/press-releases",
       "note": "GENIUS法の規則・為替報告",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 06:24:39",
+      "checked_at": "2026-12-04 19:58:31",
       "changed_at": "2026-12-04 06:24:39",
-      "line_count": 380,
-      "added": [
-        "December 3, 2026",
-        "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama"
-      ],
-      "removed": [
-        "Treasury International Capital Data for September"
-      ]
+      "line_count": 380
     },
     {
       "name": "MAS メディアリリース",
@@ -144,12 +105,36 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 06:24:39",
+      "checked_at": "2026-12-04 19:58:31",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-04 19:58:31",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "Dr Guillermo Ortiz (1)"
+      ],
+      "removed": [
+        "Guillermo Ortiz (1)"
+      ]
+    },
+    {
+      "at": "2026-12-04 19:58:31",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月 4日",
+        "外国為替市況（12月4日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年11月27日",
+        "外国為替市況（11月27日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-04 06:24:39",
       "name": "米財務省 プレスリリース",
@@ -4739,36 +4724,6 @@
         "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segme…",
         "Wed, 01 Jul 2026 08:47:58 -0400",
         "https://www.sec.gov/newsroom/press-releases/2026-61-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised"
-      ]
-    },
-    {
-      "at": "2026-09-11 08:53:26",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月10日",
-        "外国為替市況（9月10日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年 9月 3日",
-        "外国為替市況（9月3日） [PDF 62KB]"
-      ]
-    },
-    {
-      "at": "2026-09-10 08:57:01",
-      "name": "米財務省 プレスリリース",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "added": [
-        "September 9, 2026",
-        "September 9, 2026",
-        "Treasury Cracks Down on Transnational Criminal Organization Behind Cyber Scam Operations Targeting Americans",
-        "Treasury Uncovers $17.5 Billion in Suspected Health Care Fraud"
-      ],
-      "removed": [
-        "August 24, 2026",
-        "August 24, 2026",
-        "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast against Iran",
-        "Treasury Announces the Quantum-Readiness Task Force"
       ]
     }
   ]
