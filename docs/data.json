@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04 19:58:31",
+  "generated_at": "2026-12-05 12:28:31",
   "summary": {
-    "changed": 2,
-    "same": 7
+    "changed": 3,
+    "same": 6
   },
   "items": [
     {
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 19:58:31",
+      "checked_at": "2026-12-05 12:28:31",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 19:58:31",
+      "checked_at": "2026-12-05 12:28:31",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 123
     },
@@ -29,19 +29,11 @@
       "name": "日銀 外国為替市況（日次一覧）",
       "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
       "note": "毎営業日・17時レート",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 19:58:31",
+      "checked_at": "2026-12-05 12:28:31",
       "changed_at": "2026-12-04 19:58:31",
-      "line_count": 406,
-      "added": [
-        "2026年12月 4日",
-        "外国為替市況（12月4日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年11月27日",
-        "外国為替市況（11月27日） [PDF 61KB]"
-      ]
+      "line_count": 406
     },
     {
       "name": "日銀 金融政策決定会合",
@@ -49,7 +41,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 19:58:31",
+      "checked_at": "2026-12-05 12:28:31",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +51,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 19:58:31",
+      "checked_at": "2026-12-05 12:28:31",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -67,11 +59,35 @@
       "name": "米SEC プレスリリース",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "note": "規則案・採択（HTMLは403のためRSS）",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-04 19:58:31",
-      "changed_at": "2026-12-04 06:24:39",
-      "line_count": 129
+      "checked_at": "2026-12-05 12:28:31",
+      "changed_at": "2026-12-05 12:28:31",
+      "line_count": 129,
+      "added": [
+        "13cd770b-0c0a-4ef7-929c-8d1de62ba0dc",
+        "Fri, 04 Dec 2026 06:47:02 -0500",
+        "Fri, 04 Dec 2026 08:55:00 -0500",
+        "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+        "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+        "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleadi…",
+        "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to…",
+        "e09e6854-984e-4e50-80c9-19bc7775864e",
+        "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+        "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
+      ],
+      "removed": [
+        "7842a15d-6b54-49f2-bd2a-043e63018972",
+        "8c473a64-7653-4e74-b264-a61f63a40439",
+        "SEC Charges Two Individuals With Orchestrating Fraud Scheme That Targeted Veterans",
+        "SEC Proposes Amendments to Expand Responsible Retailization of Private Markets",
+        "The Securities and Exchange Commission today announced charges against Christopher Kenji Dinelli and Jacob David “Kobe” Frankel for allegedly orchestrating …",
+        "The Securities and Exchange Commission today voted to propose rule amendments that would facilitate capital formation in the public and private markets by expan…",
+        "Wed, 30 Sep 2026 11:45:00 -0400",
+        "Wed, 30 Sep 2026 12:42:15 -0400",
+        "https://www.sec.gov/newsroom/press-releases/2026-96-sec-proposes-amendments-expand-responsible-retailization-private-markets",
+        "https://www.sec.gov/newsroom/press-releases/2026-97-sec-charges-two-individuals-orchestrating-fraud-scheme-targeted-veterans"
+      ]
     },
     {
       "name": "BIS FSI Briefs",
@@ -79,25 +95,83 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-04 19:58:31",
-      "changed_at": "2026-12-04 19:58:31",
-      "line_count": 3017,
+      "checked_at": "2026-12-05 12:28:31",
+      "changed_at": "2026-12-05 12:28:31",
+      "line_count": 3020,
       "added": [
-        "Dr Guillermo Ortiz (1)"
+        "04 Dec 2026",
+        "04 Dec 2026",
+        "AI firms’ FX borrowing",
+        "Adam Cap (3)",
+        "Adam Cap , Sebastian Doerr and Kumar Rishabh",
+        "Andreas Schrimpf (53)",
+        "Angelo Ranaldo (4)",
+        "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies; sma…",
+        "BIS Bulletin (142)",
+        "BIS Working Paper (1411)",
+        "Bank for International Settlements (2868)",
+        "Borrowing dollars through the foreign exchange (FX) swap market carries a premium over borrowing them directly in money markets — the familiar deviation from …",
+        "Cara Bordier (1)",
+        "Cara Bordier , Angelo Ranaldo and Andreas Schrimpf",
+        "Crisis management",
+        "Crisis management (37)",
+        "Displaying 1-10 of 5114",
+        "F30 (38)",
+        "F31 (113)",
+        "G12 (121)",
+        "G15 (134)",
+        "G21 (345)",
+        "Kumar Rishabh (8)",
+        "No 1404",
+        "No 142",
+        "Sebastian Doerr (56)",
+        "The term structure of dollar funding"
       ],
       "removed": [
-        "Guillermo Ortiz (1)"
+        "Adam Cap (2)",
+        "Andreas Schrimpf (52)",
+        "Angelo Ranaldo (3)",
+        "BIS Bulletin (141)",
+        "BIS Working Paper (1410)",
+        "BIS residential property price statistics, Q2 2026",
+        "Bank for International Settlements (2866)",
+        "Big tech",
+        "Crisis management (36)",
+        "Displaying 1-10 of 5112",
+        "F30 (37)",
+        "F31 (112)",
+        "FSI Insights",
+        "G12 (120)",
+        "G15 (133)",
+        "G21 (344)",
+        "Global real house prices fell by 1.7% year on year in Q2 2026, the largest decline since end 2023.",
+        "Innovation and fintech",
+        "Kumar Rishabh (7)",
+        "No 79",
+        "Open finance can play a significant role in transforming financial services by promoting competition, innovation, efficiency and financial inclusion through cus…",
+        "Pavle Avramović , Hakan Eroglu , Anatoly Gusto , Sanya Juneja , Teresa Lam , Jermy Prenio and Friederike Rühmann",
+        "Property prices",
+        "Sebastian Doerr (55)",
+        "The carrot, the stick and the yardstick: big techs’ implications for open finance"
       ]
     },
     {
       "name": "米財務省 プレスリリース",
       "url": "https://home.treasury.gov/news/press-releases",
       "note": "GENIUS法の規則・為替報告",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-04 19:58:31",
-      "changed_at": "2026-12-04 06:24:39",
-      "line_count": 380
+      "checked_at": "2026-12-05 12:28:31",
+      "changed_at": "2026-12-05 12:28:31",
+      "line_count": 380,
+      "added": [
+        "December 4, 2026",
+        "The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities"
+      ],
+      "removed": [
+        "November 18, 2026",
+        "Treasury’s Office of Cybersecurity and Critical Infrastructure Protection Issues Annual Consumer Advisory on Holiday Scams"
+      ]
     },
     {
       "name": "MAS メディアリリース",
@@ -105,12 +179,115 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-04 19:58:31",
+      "checked_at": "2026-12-05 12:28:31",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-05 12:28:31",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "December 4, 2026",
+        "The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities"
+      ],
+      "removed": [
+        "November 18, 2026",
+        "Treasury’s Office of Cybersecurity and Critical Infrastructure Protection Issues Annual Consumer Advisory on Holiday Scams"
+      ]
+    },
+    {
+      "at": "2026-12-05 12:28:31",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "04 Dec 2026",
+        "04 Dec 2026",
+        "AI firms’ FX borrowing",
+        "Adam Cap (3)",
+        "Adam Cap , Sebastian Doerr and Kumar Rishabh",
+        "Andreas Schrimpf (53)",
+        "Angelo Ranaldo (4)",
+        "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies; sma…",
+        "BIS Bulletin (142)",
+        "BIS Working Paper (1411)",
+        "Bank for International Settlements (2868)",
+        "Borrowing dollars through the foreign exchange (FX) swap market carries a premium over borrowing them directly in money markets — the familiar deviation from …",
+        "Cara Bordier (1)",
+        "Cara Bordier , Angelo Ranaldo and Andreas Schrimpf",
+        "Crisis management",
+        "Crisis management (37)",
+        "Displaying 1-10 of 5114",
+        "F30 (38)",
+        "F31 (113)",
+        "G12 (121)",
+        "G15 (134)",
+        "G21 (345)",
+        "Kumar Rishabh (8)",
+        "No 1404",
+        "No 142",
+        "Sebastian Doerr (56)",
+        "The term structure of dollar funding"
+      ],
+      "removed": [
+        "Adam Cap (2)",
+        "Andreas Schrimpf (52)",
+        "Angelo Ranaldo (3)",
+        "BIS Bulletin (141)",
+        "BIS Working Paper (1410)",
+        "BIS residential property price statistics, Q2 2026",
+        "Bank for International Settlements (2866)",
+        "Big tech",
+        "Crisis management (36)",
+        "Displaying 1-10 of 5112",
+        "F30 (37)",
+        "F31 (112)",
+        "FSI Insights",
+        "G12 (120)",
+        "G15 (133)",
+        "G21 (344)",
+        "Global real house prices fell by 1.7% year on year in Q2 2026, the largest decline since end 2023.",
+        "Innovation and fintech",
+        "Kumar Rishabh (7)",
+        "No 79",
+        "Open finance can play a significant role in transforming financial services by promoting competition, innovation, efficiency and financial inclusion through cus…",
+        "Pavle Avramović , Hakan Eroglu , Anatoly Gusto , Sanya Juneja , Teresa Lam , Jermy Prenio and Friederike Rühmann",
+        "Property prices",
+        "Sebastian Doerr (55)",
+        "The carrot, the stick and the yardstick: big techs’ implications for open finance"
+      ]
+    },
+    {
+      "at": "2026-12-05 12:28:31",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "13cd770b-0c0a-4ef7-929c-8d1de62ba0dc",
+        "Fri, 04 Dec 2026 06:47:02 -0500",
+        "Fri, 04 Dec 2026 08:55:00 -0500",
+        "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+        "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+        "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleadi…",
+        "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to…",
+        "e09e6854-984e-4e50-80c9-19bc7775864e",
+        "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+        "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
+      ],
+      "removed": [
+        "7842a15d-6b54-49f2-bd2a-043e63018972",
+        "8c473a64-7653-4e74-b264-a61f63a40439",
+        "SEC Charges Two Individuals With Orchestrating Fraud Scheme That Targeted Veterans",
+        "SEC Proposes Amendments to Expand Responsible Retailization of Private Markets",
+        "The Securities and Exchange Commission today announced charges against Christopher Kenji Dinelli and Jacob David “Kobe” Frankel for allegedly orchestrating …",
+        "The Securities and Exchange Commission today voted to propose rule amendments that would facilitate capital formation in the public and private markets by expan…",
+        "Wed, 30 Sep 2026 11:45:00 -0400",
+        "Wed, 30 Sep 2026 12:42:15 -0400",
+        "https://www.sec.gov/newsroom/press-releases/2026-96-sec-proposes-amendments-expand-responsible-retailization-private-markets",
+        "https://www.sec.gov/newsroom/press-releases/2026-97-sec-charges-two-individuals-orchestrating-fraud-scheme-targeted-veterans"
+      ]
+    },
     {
       "at": "2026-12-04 19:58:31",
       "name": "BIS FSI Briefs",
@@ -4599,131 +4776,6 @@
       "removed": [
         "2026年 9月 4日",
         "外国為替市況（9月4日） [PDF 61KB]"
-      ]
-    },
-    {
-      "at": "2026-09-11 08:53:26",
-      "name": "米財務省 プレスリリース",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "added": [
-        "Operation Economic Outcast Strikes Iran’s Global Terrorist Proxy Network",
-        "September 10, 2026",
-        "September 10, 2026",
-        "U.S. Mint Commemorates 25th Anniversary of September 11 with Half Dollar"
-      ],
-      "removed": [
-        "August 26, 2026",
-        "August 28, 2026",
-        "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
-        "Treasury Takes Action Against Violent Far-Left Terrorist Networks"
-      ]
-    },
-    {
-      "at": "2026-09-11 08:53:26",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "Americas office (153)",
-        "Asia Office (184)",
-        "Bank for International Settlements (2832)",
-        "C53 (15)",
-        "C8 (5)",
-        "C82 (7)",
-        "D14 (17)",
-        "D47 (6)",
-        "D53 (8)",
-        "D78 (3)",
-        "D82 (21)",
-        "D83 (11)",
-        "D84 (15)",
-        "E0 (5)",
-        "E02 (4)",
-        "E2 (12)",
-        "E21 (29)",
-        "E24 (14)",
-        "E3 (20)",
-        "E30 (24)",
-        "E31 (108)",
-        "E32 (88)",
-        "E37 (31)",
-        "E39 (2)",
-        "E4 (11)",
-        "E41 (13)",
-        "E42 (85)",
-        "E43 (103)",
-        "E44 (178)",
-        "E5 (45)",
-        "E50 (52)",
-        "E51 (79)",
-        "E52 (253)",
-        "E58 (261)",
-        "E59 (4)",
-        "E6 (15)",
-        "E61 (27)",
-        "E62 (29)",
-        "E63 (18)",
-        "E65 (8)"
-      ],
-      "removed": [
-        "Americas office (152)",
-        "Asia Office (183)",
-        "Bank for International Settlements (2840)",
-        "C53 (14)",
-        "C8 (4)",
-        "C82 (6)",
-        "D14 (14)",
-        "D47 (5)",
-        "D53 (6)",
-        "D78 (2)",
-        "D82 (20)",
-        "D83 (10)",
-        "D84 (14)",
-        "E0 (4)",
-        "E02 (3)",
-        "E2 (11)",
-        "E21 (24)",
-        "E24 (13)",
-        "E3 (19)",
-        "E30 (22)",
-        "E31 (103)",
-        "E32 (87)",
-        "E37 (29)",
-        "E39 (1)",
-        "E4 (8)",
-        "E41 (12)",
-        "E42 (78)",
-        "E43 (99)",
-        "E44 (166)",
-        "E5 (40)",
-        "E50 (48)",
-        "E51 (75)",
-        "E52 (228)",
-        "E58 (232)",
-        "E59 (3)",
-        "E6 (14)",
-        "E61 (22)",
-        "E62 (27)",
-        "E63 (16)",
-        "E65 (7)"
-      ]
-    },
-    {
-      "at": "2026-09-11 08:53:26",
-      "name": "米SEC プレスリリース",
-      "url": "https://www.sec.gov/news/pressreleases.rss",
-      "added": [
-        "SEC Charges Founder and His Two New Jersey-Based Companies in Alleged $16 Million Ponzi Scheme",
-        "The Securities and Exchange Commission today charged Ernest Ossei Boateng and two New Jersey-based companies he controls, Intercontinental Wealth Network LLC an…",
-        "Thu, 10 Sep 2026 13:45:22 -0400",
-        "c2889ff5-77c4-4858-b5ae-e2b94d15998e",
-        "https://www.sec.gov/newsroom/press-releases/2026-86-sec-charges-founder-his-two-new-jersey-based-companies-alleged-16-million-ponzi-scheme"
-      ],
-      "removed": [
-        "4f16a158-98c0-4ae3-b5e1-56a8243896b4",
-        "SEC Publishes Updated Market Statistics, Highlighting Increase in IPOs and Proceeds Raised",
-        "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segme…",
-        "Wed, 01 Jul 2026 08:47:58 -0400",
-        "https://www.sec.gov/newsroom/press-releases/2026-61-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised"
       ]
     }
   ]
