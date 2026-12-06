@@ -1,8 +1,7 @@
 {
-  "generated_at": "2026-12-05 12:28:31",
+  "generated_at": "2026-12-06 12:05:29",
   "summary": {
-    "changed": 3,
-    "same": 6
+    "same": 9
   },
   "items": [
     {
@@ -11,7 +10,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-05 12:28:31",
+      "checked_at": "2026-12-06 12:05:29",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +20,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-05 12:28:31",
+      "checked_at": "2026-12-06 12:05:29",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 123
     },
@@ -31,7 +30,7 @@
       "note": "毎営業日・17時レート",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-05 12:28:31",
+      "checked_at": "2026-12-06 12:05:29",
       "changed_at": "2026-12-04 19:58:31",
       "line_count": 406
     },
@@ -41,7 +40,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-05 12:28:31",
+      "checked_at": "2026-12-06 12:05:29",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -51,7 +50,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-05 12:28:31",
+      "checked_at": "2026-12-06 12:05:29",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -59,119 +58,31 @@
       "name": "米SEC プレスリリース",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "note": "規則案・採択（HTMLは403のためRSS）",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-05 12:28:31",
+      "checked_at": "2026-12-06 12:05:29",
       "changed_at": "2026-12-05 12:28:31",
-      "line_count": 129,
-      "added": [
-        "13cd770b-0c0a-4ef7-929c-8d1de62ba0dc",
-        "Fri, 04 Dec 2026 06:47:02 -0500",
-        "Fri, 04 Dec 2026 08:55:00 -0500",
-        "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-        "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-        "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleadi…",
-        "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to…",
-        "e09e6854-984e-4e50-80c9-19bc7775864e",
-        "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-        "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
-      ],
-      "removed": [
-        "7842a15d-6b54-49f2-bd2a-043e63018972",
-        "8c473a64-7653-4e74-b264-a61f63a40439",
-        "SEC Charges Two Individuals With Orchestrating Fraud Scheme That Targeted Veterans",
-        "SEC Proposes Amendments to Expand Responsible Retailization of Private Markets",
-        "The Securities and Exchange Commission today announced charges against Christopher Kenji Dinelli and Jacob David “Kobe” Frankel for allegedly orchestrating …",
-        "The Securities and Exchange Commission today voted to propose rule amendments that would facilitate capital formation in the public and private markets by expan…",
-        "Wed, 30 Sep 2026 11:45:00 -0400",
-        "Wed, 30 Sep 2026 12:42:15 -0400",
-        "https://www.sec.gov/newsroom/press-releases/2026-96-sec-proposes-amendments-expand-responsible-retailization-private-markets",
-        "https://www.sec.gov/newsroom/press-releases/2026-97-sec-charges-two-individuals-orchestrating-fraud-scheme-targeted-veterans"
-      ]
+      "line_count": 129
     },
     {
       "name": "BIS FSI Briefs",
       "url": "https://www.bis.org/publications/",
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-05 12:28:31",
+      "checked_at": "2026-12-06 12:05:29",
       "changed_at": "2026-12-05 12:28:31",
-      "line_count": 3020,
-      "added": [
-        "04 Dec 2026",
-        "04 Dec 2026",
-        "AI firms’ FX borrowing",
-        "Adam Cap (3)",
-        "Adam Cap , Sebastian Doerr and Kumar Rishabh",
-        "Andreas Schrimpf (53)",
-        "Angelo Ranaldo (4)",
-        "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies; sma…",
-        "BIS Bulletin (142)",
-        "BIS Working Paper (1411)",
-        "Bank for International Settlements (2868)",
-        "Borrowing dollars through the foreign exchange (FX) swap market carries a premium over borrowing them directly in money markets — the familiar deviation from …",
-        "Cara Bordier (1)",
-        "Cara Bordier , Angelo Ranaldo and Andreas Schrimpf",
-        "Crisis management",
-        "Crisis management (37)",
-        "Displaying 1-10 of 5114",
-        "F30 (38)",
-        "F31 (113)",
-        "G12 (121)",
-        "G15 (134)",
-        "G21 (345)",
-        "Kumar Rishabh (8)",
-        "No 1404",
-        "No 142",
-        "Sebastian Doerr (56)",
-        "The term structure of dollar funding"
-      ],
-      "removed": [
-        "Adam Cap (2)",
-        "Andreas Schrimpf (52)",
-        "Angelo Ranaldo (3)",
-        "BIS Bulletin (141)",
-        "BIS Working Paper (1410)",
-        "BIS residential property price statistics, Q2 2026",
-        "Bank for International Settlements (2866)",
-        "Big tech",
-        "Crisis management (36)",
-        "Displaying 1-10 of 5112",
-        "F30 (37)",
-        "F31 (112)",
-        "FSI Insights",
-        "G12 (120)",
-        "G15 (133)",
-        "G21 (344)",
-        "Global real house prices fell by 1.7% year on year in Q2 2026, the largest decline since end 2023.",
-        "Innovation and fintech",
-        "Kumar Rishabh (7)",
-        "No 79",
-        "Open finance can play a significant role in transforming financial services by promoting competition, innovation, efficiency and financial inclusion through cus…",
-        "Pavle Avramović , Hakan Eroglu , Anatoly Gusto , Sanya Juneja , Teresa Lam , Jermy Prenio and Friederike Rühmann",
-        "Property prices",
-        "Sebastian Doerr (55)",
-        "The carrot, the stick and the yardstick: big techs’ implications for open finance"
-      ]
+      "line_count": 3020
     },
     {
       "name": "米財務省 プレスリリース",
       "url": "https://home.treasury.gov/news/press-releases",
       "note": "GENIUS法の規則・為替報告",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-05 12:28:31",
+      "checked_at": "2026-12-06 12:05:29",
       "changed_at": "2026-12-05 12:28:31",
-      "line_count": 380,
-      "added": [
-        "December 4, 2026",
-        "The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities"
-      ],
-      "removed": [
-        "November 18, 2026",
-        "Treasury’s Office of Cybersecurity and Critical Infrastructure Protection Issues Annual Consumer Advisory on Holiday Scams"
-      ]
+      "line_count": 380
     },
     {
       "name": "MAS メディアリリース",
@@ -179,7 +90,7 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-05 12:28:31",
+      "checked_at": "2026-12-06 12:05:29",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
