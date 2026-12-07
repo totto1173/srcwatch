@@ -1,7 +1,7 @@
 {
   "https://home.treasury.gov/news/press-releases": {
     "hash": "550e43af6b937f1077d807cf8e43a9d29a8431bea47e550281cbd84b489f08cd",
-    "checked_at": "2026-12-06 12:05:29",
+    "checked_at": "2026-12-07 12:10:11",
     "changed_at": "2026-12-05 12:28:31",
     "lines": [
       "Press Releases | U.S. Department of the Treasury",
@@ -389,7 +389,7 @@
   },
   "https://www.bis.org/publications/": {
     "hash": "2d29f88e8a8e4ad428d5b929b665f5526f17a7b5d9874d342ac6184ab357eda7",
-    "checked_at": "2026-12-06 12:05:29",
+    "checked_at": "2026-12-07 12:10:11",
     "changed_at": "2026-12-05 12:28:31",
     "lines": [
       "Publications | Bank for International Settlements",
@@ -3417,7 +3417,7 @@
   },
   "https://www.boj.or.jp/mopo/mpmdeci/index.htm": {
     "hash": "602b4d245e765c49a9f314b7449e86e3fca98d29835f8c2b38770158fe4569f9",
-    "checked_at": "2026-12-06 12:05:29",
+    "checked_at": "2026-12-07 12:10:11",
     "changed_at": "2026-11-03 12:23:26",
     "lines": [
       "金融政策に関する決定事項等 : 日本銀行 Bank of Japan",
@@ -3686,7 +3686,7 @@
   },
   "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm": {
     "hash": "4f6b4d0728fd758f0682b35f99d462a39b012f125bea7ef6c533bef2fdb744b7",
-    "checked_at": "2026-12-06 12:05:29",
+    "checked_at": "2026-12-07 12:10:11",
     "changed_at": "2026-12-04 19:58:31",
     "lines": [
       "外国為替市況（日次） : 日本銀行 Bank of Japan",
@@ -4100,7 +4100,7 @@
   },
   "https://www.fsa.go.jp/news/index.html": {
     "hash": "ee8109996ad8737721659c7a88f1aa97b730a0348cea80a719087d6e7430e7ee",
-    "checked_at": "2026-12-06 12:05:29",
+    "checked_at": "2026-12-07 12:10:11",
     "changed_at": "2026-10-01 10:09:57",
     "lines": [
       "--\u003e",
@@ -4412,14 +4412,14 @@
   },
   "https://www.mas.gov.sg/news": {
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "checked_at": "2026-12-06 12:05:29",
+    "checked_at": "2026-12-07 12:10:11",
     "changed_at": "2026-09-07 16:35:42",
     "lines": null,
     "status": 200
   },
   "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html": {
     "hash": "45936cf71cf1d004d4cb8b39fe4a6bc077340e38758ed2517d819b3ef5da8749",
-    "checked_at": "2026-12-06 12:05:29",
+    "checked_at": "2026-12-07 12:10:11",
     "changed_at": "2026-12-01 19:31:03",
     "lines": [
       "﻿",
@@ -4545,9 +4545,9 @@
     "status": 200
   },
   "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/index.htm": {
-    "hash": "f38d9a290e71930b02833d94d64092db79cc59f78d9fb4b23911a279c257855c",
-    "checked_at": "2026-12-06 12:05:29",
-    "changed_at": "2026-12-01 19:31:03",
+    "hash": "163e36b901c4ed9487ff867030147a06d0f4cd5f1719cf44d77d5b2a2cb538da",
+    "checked_at": "2026-12-07 12:10:11",
+    "changed_at": "2026-12-07 12:10:11",
     "lines": [
       "﻿",
       "外貨準備等の状況 : 財務省",
@@ -4646,12 +4646,12 @@
       "公表予定",
       "日時",
       "内容",
-      "令和8年12月7日（月）午前8時50分",
-      "令和8年11月末",
       "令和9年1月1日～8日",
       "令和8年12月末",
       "令和9年2月1日～5日",
       "令和9年1月末",
+      "令和9年3月1日～5日",
+      "令和9年2月末",
       "（注）本表は予定をお知らせするものであり、変更がありえます。",
       "問い合わせ先",
       "国際局為替市場課資金管理室特別会計第３係",
@@ -4677,7 +4677,7 @@
   },
   "https://www.sec.gov/news/pressreleases.rss": {
     "hash": "2510a4de082750917772c87c602a515bbc63c54243783fe9af383bae8542f774",
-    "checked_at": "2026-12-06 12:05:29",
+    "checked_at": "2026-12-07 12:10:11",
     "changed_at": "2026-12-05 12:28:31",
     "lines": [
       "Press Releases",
