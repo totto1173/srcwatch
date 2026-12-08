@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07 12:10:11",
+  "generated_at": "2026-12-08 16:29:03",
   "summary": {
-    "changed": 1,
-    "same": 8
+    "changed": 4,
+    "same": 5
   },
   "items": [
     {
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-07 12:10:11",
+      "checked_at": "2026-12-08 16:29:03",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -19,29 +19,29 @@
       "name": "財務省 外貨準備等の状況",
       "url": "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/index.htm",
       "note": "毎月上旬更新",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-07 12:10:11",
+      "checked_at": "2026-12-08 16:29:03",
       "changed_at": "2026-12-07 12:10:11",
-      "line_count": 123,
-      "added": [
-        "令和9年2月末",
-        "令和9年3月1日～5日"
-      ],
-      "removed": [
-        "令和8年11月末",
-        "令和8年12月7日（月）午前8時50分"
-      ]
+      "line_count": 123
     },
     {
       "name": "日銀 外国為替市況（日次一覧）",
       "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
       "note": "毎営業日・17時レート",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-07 12:10:11",
-      "changed_at": "2026-12-04 19:58:31",
-      "line_count": 406
+      "checked_at": "2026-12-08 16:29:03",
+      "changed_at": "2026-12-08 16:29:03",
+      "line_count": 406,
+      "added": [
+        "2026年12月 7日",
+        "外国為替市況（12月7日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年11月30日",
+        "外国為替市況（11月30日） [PDF 61KB]"
+      ]
     },
     {
       "name": "日銀 金融政策決定会合",
@@ -49,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-07 12:10:11",
+      "checked_at": "2026-12-08 16:29:03",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-07 12:10:11",
+      "checked_at": "2026-12-08 16:29:03",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -67,31 +67,146 @@
       "name": "米SEC プレスリリース",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "note": "規則案・採択（HTMLは403のためRSS）",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-07 12:10:11",
-      "changed_at": "2026-12-05 12:28:31",
-      "line_count": 129
+      "checked_at": "2026-12-08 16:29:03",
+      "changed_at": "2026-12-08 16:29:03",
+      "line_count": 129,
+      "added": [
+        "255981b7-6e21-48eb-a4c4-8cc9ac6642f0",
+        "9d8c8159-ab02-4df6-b8c6-2bdf7ddd8331",
+        "Mon, 07 Dec 2026 12:09:00 -0500",
+        "Mon, 07 Dec 2026 12:58:00 -0500",
+        "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Priv…",
+        "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+        "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged r…",
+        "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey com…",
+        "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+        "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
+      ],
+      "removed": [
+        "352af6f8-9b2e-45ee-aa90-0806c18d18e5",
+        "5f4d2a6f-0fff-43fc-af68-532921744f75",
+        "SEC Charges Meyer Global Management and Its CEO With Defrauding Retail Investors in Private Funds That Held Interests in SpaceX and Other Pre-IPO Securities",
+        "SEC’s Division of Examinations Announces New Exam Handbook",
+        "The Securities and Exchange Commission today charged private fund adviser Meyer Global Management LLC (MGM) and its CEO, Owen E.H. Meyer, with defrauding invest…",
+        "The Securities and Exchange Commission’s Division of Examinations today published its new\u0026nbsp;handbook, “The SEC Exam Handbook: A Practical Guide on Proces…",
+        "Thu, 01 Oct 2026 11:03:35 -0400",
+        "Wed, 30 Sep 2026 14:30:01 -0400",
+        "https://www.sec.gov/newsroom/press-releases/2026-98-sec-charges-meyer-global-management-its-ceo-defrauding-retail-investors-private-funds-held-interests",
+        "https://www.sec.gov/newsroom/press-releases/2026-99-secs-division-examinations-announces-new-exam-handbook"
+      ]
     },
     {
       "name": "BIS FSI Briefs",
       "url": "https://www.bis.org/publications/",
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-07 12:10:11",
-      "changed_at": "2026-12-05 12:28:31",
-      "line_count": 3020
+      "checked_at": "2026-12-08 16:29:03",
+      "changed_at": "2026-12-08 16:29:03",
+      "line_count": 3016,
+      "added": [
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "Alejandro Parada (2)",
+        "Andreas Schrimpf (54)",
+        "Andrew Wong (1)",
+        "BIS Quarterly Review, December 2026",
+        "Bank for International Settlements (2872)",
+        "Central banks as buyers of last resort",
+        "Christian Upper (17)",
+        "Claudia Bruschi (1)",
+        "Claudia Bruschi , Francesco D’Acunto , Fiorella De Fiore , Damiano Sandri and Michael Weber",
+        "Damiano Sandri (18)",
+        "Deferring executive pay reduces risk, but the 2023 banking turmoil showed how weak governance can amplify risks even with deferrals.",
+        "Displaying 1-10 of 5120",
+        "Fiorella De Fiore (22)",
+        "Foreign issuance and investment in renminbi bonds shed light on the renminbi’s use as an international funding and investment currency.",
+        "Foreign participation in the renminbi bond market",
+        "Francesco D’Acunto (1)",
+        "Frank Smets (15)",
+        "Higher remittances can boost growth in lower-income economies, help stabilise the economy and contribute to greater financial inclusion.",
+        "Households’ views on digital innovation",
+        "Jesus Cañas (1)",
+        "Jesus Cañas , Miguel Flores , Rafael Guerra , Alejandro Parada , Pablo Tomasini and Christian Upper",
+        "Jimmy Shek (5)",
+        "Jimmy Shek , Andrew Wong , Philip Wooldridge and Sonya Zhu",
+        "Matthieu Chavaz (5)",
+        "Matthieu Chavaz , Andreas Schrimpf and Frank Smets",
+        "Michael Weber (3)",
+        "Miguel Flores (1)",
+        "New global survey results reveal how households perceive AI and stablecoins, including their expected economic effects, opportunities, risks and regulation.",
+        "Pablo Tomasini (3)",
+        "Philip Wooldridge (26)",
+        "Quarterly Review (121)",
+        "Rafael Guerra (11)",
+        "Remittances as macroeconomic stabilisers",
+        "Sonya Zhu (14)"
+      ],
+      "removed": [
+        "2027.",
+        "26 Nov 2026",
+        "27 Nov 2026",
+        "30 Nov 2026",
+        "30 Nov 2026",
+        "30 Nov 2026",
+        "Alejandro Parada (1)",
+        "Andreas Schrimpf (53)",
+        "Bank for International Settlements (2868)",
+        "Banking",
+        "Banking across borders: where to lend from differs by sector",
+        "Benjamín Álvarez and Gabriel Zelpo",
+        "Catherine Casanova , Eugenio M Cerutti and Swapan-Kumar Pradhan",
+        "Christian Upper (16)",
+        "Consultative",
+        "Counterparty credit risk (CCR) is the risk that a counterparty defaults before final settlement of a transaction’s cash flows.",
+        "Damiano Sandri (17)",
+        "Displaying 1-10 of 5114",
+        "FSI Executive Summaries",
+        "Fiorella De Fiore (21)",
+        "Frank Smets (14)",
+        "Governance",
+        "Guidelines on counterparty credit risk management – Executive Summary",
+        "Inflation",
+        "Jimmy Shek (4)",
+        "Liquidity risk",
+        "Matthieu Chavaz (4)",
+        "Michael Weber (2)",
+        "No 1400",
+        "No 1401",
+        "Operational resilience",
+        "Pablo Tomasini (2)",
+        "Philip Wooldridge (25)",
+        "Quarterly Review (120)",
+        "Rafael Guerra (10)",
+        "Risk weight for the Inter-American Investment Corporation",
+        "Sonya Zhu (13)",
+        "Standards",
+        "Technical amendment issued for comment by 14 January",
+        "This paper studies how structural shocks in China affect inflation across 56 economies over 2007–2025. We identify Chinese demand and supply shocks using a si…"
+      ],
+      "removed_more": 4
     },
     {
       "name": "米財務省 プレスリリース",
       "url": "https://home.treasury.gov/news/press-releases",
       "note": "GENIUS法の規則・為替報告",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-07 12:10:11",
-      "changed_at": "2026-12-05 12:28:31",
-      "line_count": 380
+      "checked_at": "2026-12-08 16:29:03",
+      "changed_at": "2026-12-08 16:29:03",
+      "line_count": 380,
+      "added": [
+        "December 7, 2026",
+        "Treasury Announces Fourth Round of Sanctions Modernization Actions"
+      ],
+      "removed": [
+        "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia"
+      ]
     },
     {
       "name": "MAS メディアリリース",
@@ -99,12 +214,154 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-07 12:10:11",
+      "checked_at": "2026-12-08 16:29:03",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-08 16:29:03",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "December 7, 2026",
+        "Treasury Announces Fourth Round of Sanctions Modernization Actions"
+      ],
+      "removed": [
+        "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia"
+      ]
+    },
+    {
+      "at": "2026-12-08 16:29:03",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "Alejandro Parada (2)",
+        "Andreas Schrimpf (54)",
+        "Andrew Wong (1)",
+        "BIS Quarterly Review, December 2026",
+        "Bank for International Settlements (2872)",
+        "Central banks as buyers of last resort",
+        "Christian Upper (17)",
+        "Claudia Bruschi (1)",
+        "Claudia Bruschi , Francesco D’Acunto , Fiorella De Fiore , Damiano Sandri and Michael Weber",
+        "Damiano Sandri (18)",
+        "Deferring executive pay reduces risk, but the 2023 banking turmoil showed how weak governance can amplify risks even with deferrals.",
+        "Displaying 1-10 of 5120",
+        "Fiorella De Fiore (22)",
+        "Foreign issuance and investment in renminbi bonds shed light on the renminbi’s use as an international funding and investment currency.",
+        "Foreign participation in the renminbi bond market",
+        "Francesco D’Acunto (1)",
+        "Frank Smets (15)",
+        "Higher remittances can boost growth in lower-income economies, help stabilise the economy and contribute to greater financial inclusion.",
+        "Households’ views on digital innovation",
+        "Jesus Cañas (1)",
+        "Jesus Cañas , Miguel Flores , Rafael Guerra , Alejandro Parada , Pablo Tomasini and Christian Upper",
+        "Jimmy Shek (5)",
+        "Jimmy Shek , Andrew Wong , Philip Wooldridge and Sonya Zhu",
+        "Matthieu Chavaz (5)",
+        "Matthieu Chavaz , Andreas Schrimpf and Frank Smets",
+        "Michael Weber (3)",
+        "Miguel Flores (1)",
+        "New global survey results reveal how households perceive AI and stablecoins, including their expected economic effects, opportunities, risks and regulation.",
+        "Pablo Tomasini (3)",
+        "Philip Wooldridge (26)",
+        "Quarterly Review (121)",
+        "Rafael Guerra (11)",
+        "Remittances as macroeconomic stabilisers",
+        "Sonya Zhu (14)"
+      ],
+      "removed": [
+        "2027.",
+        "26 Nov 2026",
+        "27 Nov 2026",
+        "30 Nov 2026",
+        "30 Nov 2026",
+        "30 Nov 2026",
+        "Alejandro Parada (1)",
+        "Andreas Schrimpf (53)",
+        "Bank for International Settlements (2868)",
+        "Banking",
+        "Banking across borders: where to lend from differs by sector",
+        "Benjamín Álvarez and Gabriel Zelpo",
+        "Catherine Casanova , Eugenio M Cerutti and Swapan-Kumar Pradhan",
+        "Christian Upper (16)",
+        "Consultative",
+        "Counterparty credit risk (CCR) is the risk that a counterparty defaults before final settlement of a transaction’s cash flows.",
+        "Damiano Sandri (17)",
+        "Displaying 1-10 of 5114",
+        "FSI Executive Summaries",
+        "Fiorella De Fiore (21)",
+        "Frank Smets (14)",
+        "Governance",
+        "Guidelines on counterparty credit risk management – Executive Summary",
+        "Inflation",
+        "Jimmy Shek (4)",
+        "Liquidity risk",
+        "Matthieu Chavaz (4)",
+        "Michael Weber (2)",
+        "No 1400",
+        "No 1401",
+        "Operational resilience",
+        "Pablo Tomasini (2)",
+        "Philip Wooldridge (25)",
+        "Quarterly Review (120)",
+        "Rafael Guerra (10)",
+        "Risk weight for the Inter-American Investment Corporation",
+        "Sonya Zhu (13)",
+        "Standards",
+        "Technical amendment issued for comment by 14 January",
+        "This paper studies how structural shocks in China affect inflation across 56 economies over 2007–2025. We identify Chinese demand and supply shocks using a si…"
+      ]
+    },
+    {
+      "at": "2026-12-08 16:29:03",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "255981b7-6e21-48eb-a4c4-8cc9ac6642f0",
+        "9d8c8159-ab02-4df6-b8c6-2bdf7ddd8331",
+        "Mon, 07 Dec 2026 12:09:00 -0500",
+        "Mon, 07 Dec 2026 12:58:00 -0500",
+        "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Priv…",
+        "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+        "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged r…",
+        "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey com…",
+        "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+        "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
+      ],
+      "removed": [
+        "352af6f8-9b2e-45ee-aa90-0806c18d18e5",
+        "5f4d2a6f-0fff-43fc-af68-532921744f75",
+        "SEC Charges Meyer Global Management and Its CEO With Defrauding Retail Investors in Private Funds That Held Interests in SpaceX and Other Pre-IPO Securities",
+        "SEC’s Division of Examinations Announces New Exam Handbook",
+        "The Securities and Exchange Commission today charged private fund adviser Meyer Global Management LLC (MGM) and its CEO, Owen E.H. Meyer, with defrauding invest…",
+        "The Securities and Exchange Commission’s Division of Examinations today published its new\u0026nbsp;handbook, “The SEC Exam Handbook: A Practical Guide on Proces…",
+        "Thu, 01 Oct 2026 11:03:35 -0400",
+        "Wed, 30 Sep 2026 14:30:01 -0400",
+        "https://www.sec.gov/newsroom/press-releases/2026-98-sec-charges-meyer-global-management-its-ceo-defrauding-retail-investors-private-funds-held-interests",
+        "https://www.sec.gov/newsroom/press-releases/2026-99-secs-division-examinations-announces-new-exam-handbook"
+      ]
+    },
+    {
+      "at": "2026-12-08 16:29:03",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月 7日",
+        "外国為替市況（12月7日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年11月30日",
+        "外国為替市況（11月30日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-07 12:10:11",
       "name": "財務省 外貨準備等の状況",
@@ -4631,71 +4888,6 @@
       "removed": [
         "2026年 9月 7日",
         "外国為替市況（9月7日） [PDF 61KB]"
-      ]
-    },
-    {
-      "at": "2026-09-12 09:00:06",
-      "name": "米財務省 プレスリリース",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "added": [
-        "September 11, 2026",
-        "Treasury Welcomes the Revised GloBE Information Return Implementing President Trump’s Day One Executive Order"
-      ],
-      "removed": [
-        "August 30, 2026",
-        "READOUT: Secretary of the Treasury Scott Bessent's Meeting with Bank of Japan Governor Kazuo Ueda"
-      ]
-    },
-    {
-      "at": "2026-09-12 09:00:06",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "Bank for International Settlements (2833)",
-        "Displaying 1-10 of 4961",
-        "The BIS",
-        "The amount of central bank reserves to supply has become a highly contentious policy issue for many central banks that shrink their balance sheets which were bu…"
-      ],
-      "removed": [
-        "27 Aug 2026",
-        "Adrien Currat , Johannes Ehrentraud and Denise Garcia Ocampo",
-        "Bank for International Settlements (2832)",
-        "Displaying 1-10 of 4960",
-        "FSI Briefs",
-        "No 33",
-        "Regulating stablecoin issuance: permissible entities and activities",
-        "Regulatory approaches for stablecoin issuance differ significantly, particularly in terms of the types of entities allowed to issue them and the scope of activi…"
-      ]
-    },
-    {
-      "at": "2026-09-12 09:00:06",
-      "name": "米SEC プレスリリース",
-      "url": "https://www.sec.gov/news/pressreleases.rss",
-      "added": [
-        "937571b2-423b-4228-905f-4034e7af3766",
-        "Fri, 11 Sep 2026 11:00:00 -0400",
-        "Joint Readout of Principals’ Meeting of U.S. and UK Authorities Regarding Central Counterparty Resolution",
-        "Senior officials from the Securities and Exchange Commission, Federal Deposit Insurance Corporation, Commodity Futures Trading Commission, Federal Reserve Board…",
-        "https://www.sec.gov/newsroom/press-releases/2026-87-joint-readout-principals-meeting-us-uk-authorities-regarding-central-counterparty-resolution"
-      ],
-      "removed": [
-        "98aba654-0cbf-40d1-ae3f-3963adf94318",
-        "Mon, 06 Jul 2026 15:10:00 -0400",
-        "SEC Names Paul Knight as Chief Operating Officer",
-        "The Securities and Exchange Commission today announced that Paul Knight has been named as the agency’s Chief Operating Officer (COO).As COO, Mr. Knight will o…",
-        "https://www.sec.gov/newsroom/press-releases/2026-62-sec-names-paul-knight-chief-operating-officer"
-      ]
-    },
-    {
-      "at": "2026-09-12 09:00:06",
-      "name": "金融庁 報道発表",
-      "url": "https://www.fsa.go.jp/news/index.html",
-      "added": [
-        "「保険会社向けの総合的な監督指針」の一部改正（案）の公表",
-        "「金融サービス利用者相談室」における相談等の受付状況等（期間：令和８年４月１日～同年６月30日）の公表",
-        "令和８年熊本地震による金融機関等の報告の提出期限等に係る措置に関する公表",
-        "令和８年９月11日",
-        "無登録で貸金業を行っている者等（Bit Hills Inc.）に対する警告書の発出の公表"
       ]
     }
   ]
