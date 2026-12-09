@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 16:29:03",
+  "generated_at": "2026-12-09 15:32:14",
   "summary": {
     "changed": 4,
     "same": 5
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-08 16:29:03",
+      "checked_at": "2026-12-09 15:32:14",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-08 16:29:03",
+      "checked_at": "2026-12-09 15:32:14",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -31,16 +31,16 @@
       "note": "毎営業日・17時レート",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-08 16:29:03",
-      "changed_at": "2026-12-08 16:29:03",
+      "checked_at": "2026-12-09 15:32:14",
+      "changed_at": "2026-12-09 15:32:14",
       "line_count": 406,
       "added": [
-        "2026年12月 7日",
-        "外国為替市況（12月7日） [PDF 61KB]"
+        "2026年12月 8日",
+        "外国為替市況（12月8日） [PDF 62KB]"
       ],
       "removed": [
-        "2026年11月30日",
-        "外国為替市況（11月30日） [PDF 61KB]"
+        "2026年12月 1日",
+        "外国為替市況（12月1日） [PDF 61KB]"
       ]
     },
     {
@@ -49,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-08 16:29:03",
+      "checked_at": "2026-12-09 15:32:14",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-08 16:29:03",
+      "checked_at": "2026-12-09 15:32:14",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -69,32 +69,32 @@
       "note": "規則案・採択（HTMLは403のためRSS）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-08 16:29:03",
-      "changed_at": "2026-12-08 16:29:03",
+      "checked_at": "2026-12-09 15:32:14",
+      "changed_at": "2026-12-09 15:32:14",
       "line_count": 129,
       "added": [
-        "255981b7-6e21-48eb-a4c4-8cc9ac6642f0",
-        "9d8c8159-ab02-4df6-b8c6-2bdf7ddd8331",
-        "Mon, 07 Dec 2026 12:09:00 -0500",
-        "Mon, 07 Dec 2026 12:58:00 -0500",
-        "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Priv…",
-        "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-        "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged r…",
-        "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey com…",
-        "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-        "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
+        "8dcce9c3-ee0d-4ba4-8eeb-c6c0cdfbe30b",
+        "932ba271-9a95-4551-b7a8-1e0ac9114e3f",
+        "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+        "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+        "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross…",
+        "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the applicat…",
+        "Tue, 08 Dec 2026 07:10:05 -0500",
+        "Tue, 08 Dec 2026 09:06:33 -0500",
+        "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+        "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
       ],
       "removed": [
-        "352af6f8-9b2e-45ee-aa90-0806c18d18e5",
-        "5f4d2a6f-0fff-43fc-af68-532921744f75",
-        "SEC Charges Meyer Global Management and Its CEO With Defrauding Retail Investors in Private Funds That Held Interests in SpaceX and Other Pre-IPO Securities",
-        "SEC’s Division of Examinations Announces New Exam Handbook",
-        "The Securities and Exchange Commission today charged private fund adviser Meyer Global Management LLC (MGM) and its CEO, Owen E.H. Meyer, with defrauding invest…",
-        "The Securities and Exchange Commission’s Division of Examinations today published its new\u0026nbsp;handbook, “The SEC Exam Handbook: A Practical Guide on Proces…",
-        "Thu, 01 Oct 2026 11:03:35 -0400",
-        "Wed, 30 Sep 2026 14:30:01 -0400",
-        "https://www.sec.gov/newsroom/press-releases/2026-98-sec-charges-meyer-global-management-its-ceo-defrauding-retail-investors-private-funds-held-interests",
-        "https://www.sec.gov/newsroom/press-releases/2026-99-secs-division-examinations-announces-new-exam-handbook"
+        "Mon, 05 Oct 2026 08:47:36 -0400",
+        "SEC Coordinates with Global Financial Regulators to Raise Fraud Awareness During World Investor Week",
+        "SEC Proposal Would Address How Investment Advisers and Funds Can Custody Crypto Assets Under the Federal Securities Laws",
+        "The Securities and Exchange Commission today proposed new rules and amendments to provide a tailored framework for the custody of crypto assets for registered i…",
+        "The Securities and Exchange Commission, in coordination with other U.S. and global financial regulators, today issued a\u0026nbsp;joint investor bulletin as part of …",
+        "Thu, 01 Oct 2026 12:16:07 -0400",
+        "a6418b36-75ad-41ac-8303-10a13eb4073b",
+        "d98289b2-8878-4992-a095-78344cad2f75",
+        "https://www.sec.gov/newsroom/press-releases/2026-100-sec-proposal-would-address-how-investment-advisers-funds-can-custody-crypto-assets-under-federal",
+        "https://www.sec.gov/newsroom/press-releases/2026-101-sec-coordinates-global-financial-regulators-raise-fraud-awareness-during-world-investor-week"
       ]
     },
     {
@@ -103,93 +103,31 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-08 16:29:03",
-      "changed_at": "2026-12-08 16:29:03",
-      "line_count": 3016,
+      "checked_at": "2026-12-09 15:32:14",
+      "changed_at": "2026-12-09 15:32:14",
+      "line_count": 3011,
       "added": [
-        "07 Dec 2026",
-        "07 Dec 2026",
-        "07 Dec 2026",
-        "07 Dec 2026",
-        "07 Dec 2026",
-        "Alejandro Parada (2)",
-        "Andreas Schrimpf (54)",
-        "Andrew Wong (1)",
-        "BIS Quarterly Review, December 2026",
-        "Bank for International Settlements (2872)",
-        "Central banks as buyers of last resort",
-        "Christian Upper (17)",
-        "Claudia Bruschi (1)",
-        "Claudia Bruschi , Francesco D’Acunto , Fiorella De Fiore , Damiano Sandri and Michael Weber",
-        "Damiano Sandri (18)",
-        "Deferring executive pay reduces risk, but the 2023 banking turmoil showed how weak governance can amplify risks even with deferrals.",
-        "Displaying 1-10 of 5120",
-        "Fiorella De Fiore (22)",
-        "Foreign issuance and investment in renminbi bonds shed light on the renminbi’s use as an international funding and investment currency.",
-        "Foreign participation in the renminbi bond market",
-        "Francesco D’Acunto (1)",
-        "Frank Smets (15)",
-        "Higher remittances can boost growth in lower-income economies, help stabilise the economy and contribute to greater financial inclusion.",
-        "Households’ views on digital innovation",
-        "Jesus Cañas (1)",
-        "Jesus Cañas , Miguel Flores , Rafael Guerra , Alejandro Parada , Pablo Tomasini and Christian Upper",
-        "Jimmy Shek (5)",
-        "Jimmy Shek , Andrew Wong , Philip Wooldridge and Sonya Zhu",
-        "Matthieu Chavaz (5)",
-        "Matthieu Chavaz , Andreas Schrimpf and Frank Smets",
-        "Michael Weber (3)",
-        "Miguel Flores (1)",
-        "New global survey results reveal how households perceive AI and stablecoins, including their expected economic effects, opportunities, risks and regulation.",
-        "Pablo Tomasini (3)",
-        "Philip Wooldridge (26)",
-        "Quarterly Review (121)",
-        "Rafael Guerra (11)",
-        "Remittances as macroeconomic stabilisers",
-        "Sonya Zhu (14)"
+        "08 Dec 2026",
+        "BCBS (819)",
+        "Consultative",
+        "Consultative (198)",
+        "Displaying 1-10 of 5121",
+        "Liquidity – Targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
+        "Open (3)"
       ],
       "removed": [
-        "2027.",
-        "26 Nov 2026",
-        "27 Nov 2026",
-        "30 Nov 2026",
-        "30 Nov 2026",
-        "30 Nov 2026",
-        "Alejandro Parada (1)",
-        "Andreas Schrimpf (53)",
-        "Bank for International Settlements (2868)",
-        "Banking",
-        "Banking across borders: where to lend from differs by sector",
-        "Benjamín Álvarez and Gabriel Zelpo",
-        "Catherine Casanova , Eugenio M Cerutti and Swapan-Kumar Pradhan",
-        "Christian Upper (16)",
-        "Consultative",
-        "Counterparty credit risk (CCR) is the risk that a counterparty defaults before final settlement of a transaction’s cash flows.",
-        "Damiano Sandri (17)",
-        "Displaying 1-10 of 5114",
-        "FSI Executive Summaries",
-        "Fiorella De Fiore (21)",
-        "Frank Smets (14)",
-        "Governance",
-        "Guidelines on counterparty credit risk management – Executive Summary",
-        "Inflation",
-        "Jimmy Shek (4)",
-        "Liquidity risk",
-        "Matthieu Chavaz (4)",
-        "Michael Weber (2)",
-        "No 1400",
-        "No 1401",
-        "Operational resilience",
-        "Pablo Tomasini (2)",
-        "Philip Wooldridge (25)",
-        "Quarterly Review (120)",
-        "Rafael Guerra (10)",
-        "Risk weight for the Inter-American Investment Corporation",
-        "Sonya Zhu (13)",
-        "Standards",
-        "Technical amendment issued for comment by 14 January",
-        "This paper studies how structural shocks in China affect inflation across 56 economies over 2007–2025. We identify Chinese demand and supply shocks using a si…"
-      ],
-      "removed_more": 4
+        "01 Dec 2026",
+        "A global long-run quarterly GDP database: sources, construction and validation",
+        "Author:",
+        "BCBS (818)",
+        "Consultative (197)",
+        "Displaying 1-10 of 5120",
+        "Macroeconomic analysis",
+        "No 1402",
+        "Open (2)",
+        "Raphael Auer",
+        "This paper assembles a long-run database of seasonally adjusted quarterly real GDP growth for 148 economies, comprising 21,944 observations over 1947Q2–2026Q3…"
+      ]
     },
     {
       "name": "米財務省 プレスリリース",
@@ -197,15 +135,20 @@
       "note": "GENIUS法の規則・為替報告",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-08 16:29:03",
-      "changed_at": "2026-12-08 16:29:03",
-      "line_count": 380,
+      "checked_at": "2026-12-09 15:32:14",
+      "changed_at": "2026-12-09 15:32:14",
+      "line_count": 381,
       "added": [
-        "December 7, 2026",
-        "Treasury Announces Fourth Round of Sanctions Modernization Actions"
+        "December 8, 2026",
+        "December 8, 2026",
+        "Operation Economic Outcast Targets Major Oil Network",
+        "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast"
       ],
       "removed": [
-        "Treasury Targets Cyber Scam Operators and Armed Group Facilitators in Southeast Asia"
+        "November 19, 2026",
+        "November 20, 2026",
+        "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran’s Oil Sector for Personal Gain",
+        "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels"
       ]
     },
     {
@@ -214,12 +157,98 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-08 16:29:03",
+      "checked_at": "2026-12-09 15:32:14",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-09 15:32:14",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "December 8, 2026",
+        "December 8, 2026",
+        "Operation Economic Outcast Targets Major Oil Network",
+        "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast"
+      ],
+      "removed": [
+        "November 19, 2026",
+        "November 20, 2026",
+        "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran’s Oil Sector for Personal Gain",
+        "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels"
+      ]
+    },
+    {
+      "at": "2026-12-09 15:32:14",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "08 Dec 2026",
+        "BCBS (819)",
+        "Consultative",
+        "Consultative (198)",
+        "Displaying 1-10 of 5121",
+        "Liquidity – Targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
+        "Open (3)"
+      ],
+      "removed": [
+        "01 Dec 2026",
+        "A global long-run quarterly GDP database: sources, construction and validation",
+        "Author:",
+        "BCBS (818)",
+        "Consultative (197)",
+        "Displaying 1-10 of 5120",
+        "Macroeconomic analysis",
+        "No 1402",
+        "Open (2)",
+        "Raphael Auer",
+        "This paper assembles a long-run database of seasonally adjusted quarterly real GDP growth for 148 economies, comprising 21,944 observations over 1947Q2–2026Q3…"
+      ]
+    },
+    {
+      "at": "2026-12-09 15:32:14",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "8dcce9c3-ee0d-4ba4-8eeb-c6c0cdfbe30b",
+        "932ba271-9a95-4551-b7a8-1e0ac9114e3f",
+        "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+        "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+        "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross…",
+        "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the applicat…",
+        "Tue, 08 Dec 2026 07:10:05 -0500",
+        "Tue, 08 Dec 2026 09:06:33 -0500",
+        "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+        "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+      ],
+      "removed": [
+        "Mon, 05 Oct 2026 08:47:36 -0400",
+        "SEC Coordinates with Global Financial Regulators to Raise Fraud Awareness During World Investor Week",
+        "SEC Proposal Would Address How Investment Advisers and Funds Can Custody Crypto Assets Under the Federal Securities Laws",
+        "The Securities and Exchange Commission today proposed new rules and amendments to provide a tailored framework for the custody of crypto assets for registered i…",
+        "The Securities and Exchange Commission, in coordination with other U.S. and global financial regulators, today issued a\u0026nbsp;joint investor bulletin as part of …",
+        "Thu, 01 Oct 2026 12:16:07 -0400",
+        "a6418b36-75ad-41ac-8303-10a13eb4073b",
+        "d98289b2-8878-4992-a095-78344cad2f75",
+        "https://www.sec.gov/newsroom/press-releases/2026-100-sec-proposal-would-address-how-investment-advisers-funds-can-custody-crypto-assets-under-federal",
+        "https://www.sec.gov/newsroom/press-releases/2026-101-sec-coordinates-global-financial-regulators-raise-fraud-awareness-during-world-investor-week"
+      ]
+    },
+    {
+      "at": "2026-12-09 15:32:14",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月 8日",
+        "外国為替市況（12月8日） [PDF 62KB]"
+      ],
+      "removed": [
+        "2026年12月 1日",
+        "外国為替市況（12月1日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-08 16:29:03",
       "name": "米財務省 プレスリリース",
@@ -4759,135 +4788,6 @@
       "removed": [
         "2026年 9月 8日",
         "外国為替市況（9月8日） [PDF 62KB]"
-      ]
-    },
-    {
-      "at": "2026-09-15 09:25:07",
-      "name": "米財務省 プレスリリース",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "added": [
-        "Operation Economic Outcast Sanctions Major Bank Helping Iran Evade Sanctions",
-        "September 14, 2026"
-      ],
-      "removed": [
-        "August 31, 2026",
-        "Preliminary Annual Report on U.S. Portfolio Holdings of Foreign Securities at Year-End 2025"
-      ]
-    },
-    {
-      "at": "2026-09-15 09:25:07",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "14 Sep 2026",
-        "14 Sep 2026",
-        "14 Sep 2026",
-        "14 Sep 2026",
-        "14 Sep 2026",
-        "14 Sep 2026",
-        "Alejandrina Salcedo (3)",
-        "BIS Quarterly Review, September 2026",
-        "Bank executive compensation and risk-taking",
-        "Bank for International Settlements (2838)",
-        "Bertrand Rime (2)",
-        "Bryan Hardy (35)",
-        "Bryan Hardy , Swapan-Kumar Pradhan and Előd Takáts",
-        "Central banks have increased mentions of core inflation and the variety of its metrics to better gauge underlying price pressures.",
-        "Core inflation communication in practice",
-        "Deferring executive pay reduces risk, but the 2023 banking turmoil showed how weak governance can amplify risks even with deferrals.",
-        "Displaying 1-10 of 4968",
-        "Eduardo Amaral (5)",
-        "Eduardo Amaral , Alejandrina Salcedo , Ilhyock Shim and Mark Wynne",
-        "Előd Takáts (28)",
-        "Financing the digital economy: the role of private credit",
-        "Gaston Gelos (6)",
-        "Gaston Gelos , Bertrand Rime and Kevin Tracol",
-        "Ilhyock Shim (43)",
-        "International credit to Africa",
-        "International credit to Africa has grown rapidly, driven by new lenders, borrowers and bond markets.",
-        "Iñaki Aldasoro (62)",
-        "Kevin Tracol (2)",
-        "Mark Wynne (1)",
-        "Private credit helped finance the post-2020 shift to the digital economy by lending against cash flows and intangible assets.",
-        "Puriya Abbassi , Iñaki Aldasoro and Sebastian Doerr",
-        "Quarterly Review (119)",
-        "Sebastian Doerr (53)",
-        "Swapan-Kumar Pradhan (11)",
-        "Yields climb, yet risk appetite holds firm"
-      ],
-      "removed": [
-        "01 Sep 2026",
-        "01 Sep 2026",
-        "02 Sep 2026",
-        "03 Sep 2026",
-        "03 Sep 2026",
-        "31 Aug 2026",
-        "Alejandrina Salcedo (2)",
-        "Bank for International Settlements (2833)",
-        "Bertrand Rime (1)",
-        "Boris Hofmann , Xiaoxi Liu and Ilhyock Shim",
-        "Bryan Hardy (34)",
-        "Displaying 1-10 of 4961",
-        "Eduardo Amaral (4)",
-        "Előd Takáts (27)",
-        "FSI Insights",
-        "Gaston Gelos (5)",
-        "IFC Bulletin",
-        "Ilhyock Shim (42)",
-        "Inflation",
-        "Innovation and fintech",
-        "International organisations including the Bank for International Settlements (BIS) have adopted SDMx (Statistical Data and Metadata) as the standard for exchang…",
-        "Iñaki Aldasoro (61)",
-        "Jonathan Beissinger , Rodrigo Coelho and Raihan Zamil",
-        "Kevin Tracol (1)",
-        "Mario Rusev , Rafael Schmidt , Edward Lambe , Christian Schmieder and Glenn Philip Tice",
-        "No 1374",
-        "No 1375",
-        "No 68",
-        "No 78",
-        "Proceedings of the IFC Satellite Seminar on \"Sustainability data issues and central banks' experience\", co-organised by De Nederlandsche Bank and the Irving Fis…",
-        "Quarterly Review (118)",
-        "Sebastian Doerr (52)",
-        "Simple, resilient and proportional: revisiting regulation for small banks",
-        "Small banks are the backbone of local economies but have distinct business models and risk profiles compared to larger banks. Recognising these differences, the…",
-        "Statement of account",
-        "Statement of account as at 31 August 2026",
-        "Sustainability data issues and central banks' experience",
-        "Swapan-Kumar Pradhan (10)",
-        "The BIS",
-        "This document is an overview of the Bank's assets, liabilities and equity as at 31 August 2026."
-      ]
-    },
-    {
-      "at": "2026-09-15 09:25:07",
-      "name": "米SEC プレスリリース",
-      "url": "https://www.sec.gov/news/pressreleases.rss",
-      "added": [
-        "Mon, 14 Sep 2026 12:47:00 -0400",
-        "SEC Grants Exemptive Relief from Certain Inline XBRL Filing or Submission Requirements",
-        "The Securities and Exchange Commission issued an order granting exemptive relief from certain Inline XBRL requirements adopted on Dec. 16, 2024. More specifical…",
-        "e311a18a-b7e8-4bad-8c06-c8e60e484bcc",
-        "https://www.sec.gov/newsroom/press-releases/2026-88-sec-grants-exemptive-relief-certain-inline-xbrl-filing-or-submission-requirements"
-      ],
-      "removed": [
-        "3388fa23-2d0f-4c22-be8d-e186f08fd964",
-        "SEC Forms New Retail Fraud Working Group",
-        "The Securities and Exchange Commission today announced the creation of the Retail Fraud Working Group designed to strengthen the Division of Enforcement’s eff…",
-        "Tue, 07 Jul 2026 10:39:57 -0400",
-        "https://www.sec.gov/newsroom/press-releases/2026-63-sec-forms-new-retail-fraud-working-group"
-      ]
-    },
-    {
-      "at": "2026-09-15 09:25:07",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月14日",
-        "外国為替市況（9月14日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年 9月 7日",
-        "外国為替市況（9月7日） [PDF 61KB]"
       ]
     }
   ]
