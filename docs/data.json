@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09 15:32:14",
+  "generated_at": "2026-12-10 19:15:21",
   "summary": {
-    "changed": 4,
-    "same": 5
+    "changed": 3,
+    "same": 6
   },
   "items": [
     {
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-09 15:32:14",
+      "checked_at": "2026-12-10 19:15:21",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-09 15:32:14",
+      "checked_at": "2026-12-10 19:15:21",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -31,16 +31,20 @@
       "note": "毎営業日・17時レート",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-09 15:32:14",
-      "changed_at": "2026-12-09 15:32:14",
+      "checked_at": "2026-12-10 19:15:21",
+      "changed_at": "2026-12-10 19:15:21",
       "line_count": 406,
       "added": [
-        "2026年12月 8日",
-        "外国為替市況（12月8日） [PDF 62KB]"
+        "2026年12月10日",
+        "2026年12月 9日",
+        "外国為替市況（12月10日） [PDF 61KB]",
+        "外国為替市況（12月9日） [PDF 61KB]"
       ],
       "removed": [
-        "2026年12月 1日",
-        "外国為替市況（12月1日） [PDF 61KB]"
+        "2026年12月 2日",
+        "2026年12月 3日",
+        "外国為替市況（12月2日） [PDF 61KB]",
+        "外国為替市況（12月3日） [PDF 62KB]"
       ]
     },
     {
@@ -49,7 +53,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-09 15:32:14",
+      "checked_at": "2026-12-10 19:15:21",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +63,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-09 15:32:14",
+      "checked_at": "2026-12-10 19:15:21",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -67,35 +71,11 @@
       "name": "米SEC プレスリリース",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "note": "規則案・採択（HTMLは403のためRSS）",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-09 15:32:14",
+      "checked_at": "2026-12-10 19:15:21",
       "changed_at": "2026-12-09 15:32:14",
-      "line_count": 129,
-      "added": [
-        "8dcce9c3-ee0d-4ba4-8eeb-c6c0cdfbe30b",
-        "932ba271-9a95-4551-b7a8-1e0ac9114e3f",
-        "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-        "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-        "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross…",
-        "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the applicat…",
-        "Tue, 08 Dec 2026 07:10:05 -0500",
-        "Tue, 08 Dec 2026 09:06:33 -0500",
-        "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-        "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
-      ],
-      "removed": [
-        "Mon, 05 Oct 2026 08:47:36 -0400",
-        "SEC Coordinates with Global Financial Regulators to Raise Fraud Awareness During World Investor Week",
-        "SEC Proposal Would Address How Investment Advisers and Funds Can Custody Crypto Assets Under the Federal Securities Laws",
-        "The Securities and Exchange Commission today proposed new rules and amendments to provide a tailored framework for the custody of crypto assets for registered i…",
-        "The Securities and Exchange Commission, in coordination with other U.S. and global financial regulators, today issued a\u0026nbsp;joint investor bulletin as part of …",
-        "Thu, 01 Oct 2026 12:16:07 -0400",
-        "a6418b36-75ad-41ac-8303-10a13eb4073b",
-        "d98289b2-8878-4992-a095-78344cad2f75",
-        "https://www.sec.gov/newsroom/press-releases/2026-100-sec-proposal-would-address-how-investment-advisers-funds-can-custody-crypto-assets-under-federal",
-        "https://www.sec.gov/newsroom/press-releases/2026-101-sec-coordinates-global-financial-regulators-raise-fraud-awareness-during-world-investor-week"
-      ]
+      "line_count": 129
     },
     {
       "name": "BIS FSI Briefs",
@@ -103,30 +83,16 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-09 15:32:14",
-      "changed_at": "2026-12-09 15:32:14",
+      "checked_at": "2026-12-10 19:15:21",
+      "changed_at": "2026-12-10 19:15:21",
       "line_count": 3011,
       "added": [
-        "08 Dec 2026",
-        "BCBS (819)",
-        "Consultative",
-        "Consultative (198)",
-        "Displaying 1-10 of 5121",
-        "Liquidity – Targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
-        "Open (3)"
+        "Displaying 1-10 of 5122",
+        "Statement of account (248)"
       ],
       "removed": [
-        "01 Dec 2026",
-        "A global long-run quarterly GDP database: sources, construction and validation",
-        "Author:",
-        "BCBS (818)",
-        "Consultative (197)",
-        "Displaying 1-10 of 5120",
-        "Macroeconomic analysis",
-        "No 1402",
-        "Open (2)",
-        "Raphael Auer",
-        "This paper assembles a long-run database of seasonally adjusted quarterly real GDP growth for 148 economies, comprising 21,944 observations over 1947Q2–2026Q3…"
+        "Displaying 1-10 of 5121",
+        "Statement of account (247)"
       ]
     },
     {
@@ -135,20 +101,20 @@
       "note": "GENIUS法の規則・為替報告",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-09 15:32:14",
-      "changed_at": "2026-12-09 15:32:14",
+      "checked_at": "2026-12-10 19:15:21",
+      "changed_at": "2026-12-10 19:15:21",
       "line_count": 381,
       "added": [
-        "December 8, 2026",
-        "December 8, 2026",
-        "Operation Economic Outcast Targets Major Oil Network",
-        "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast"
+        "December 9, 2026",
+        "December 9, 2026",
+        "FATF Report Recognizes U.S. Leadership in Combating Illicit Finance",
+        "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network"
       ],
       "removed": [
-        "November 19, 2026",
-        "November 20, 2026",
-        "Operation Economic Outcast Targets Corrupt Regime Insiders Exploiting Iran’s Oil Sector for Personal Gain",
-        "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels"
+        "November 23, 2026",
+        "November 23, 2026",
+        "Operation Economic Outcast Disrupts Iran’s Global Shadow Banking Networks",
+        "Treasury Identifies Nearly $15 Billion in Potential Iranian Shadow Banking"
       ]
     },
     {
@@ -157,12 +123,59 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-09 15:32:14",
+      "checked_at": "2026-12-10 19:15:21",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-10 19:15:21",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "December 9, 2026",
+        "December 9, 2026",
+        "FATF Report Recognizes U.S. Leadership in Combating Illicit Finance",
+        "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network"
+      ],
+      "removed": [
+        "November 23, 2026",
+        "November 23, 2026",
+        "Operation Economic Outcast Disrupts Iran’s Global Shadow Banking Networks",
+        "Treasury Identifies Nearly $15 Billion in Potential Iranian Shadow Banking"
+      ]
+    },
+    {
+      "at": "2026-12-10 19:15:21",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "Displaying 1-10 of 5122",
+        "Statement of account (248)"
+      ],
+      "removed": [
+        "Displaying 1-10 of 5121",
+        "Statement of account (247)"
+      ]
+    },
+    {
+      "at": "2026-12-10 19:15:21",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月10日",
+        "2026年12月 9日",
+        "外国為替市況（12月10日） [PDF 61KB]",
+        "外国為替市況（12月9日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年12月 2日",
+        "2026年12月 3日",
+        "外国為替市況（12月2日） [PDF 61KB]",
+        "外国為替市況（12月3日） [PDF 62KB]"
+      ]
+    },
     {
       "at": "2026-12-09 15:32:14",
       "name": "米財務省 プレスリリース",
@@ -4722,72 +4735,6 @@
       "removed": [
         "G20 Chair’s Statement",
         "September 1, 2026"
-      ]
-    },
-    {
-      "at": "2026-09-16 09:04:16",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "15 Sep 2026",
-        "BIS Working Paper (1386)",
-        "C81 (6)",
-        "Decentralised finance data presents a distinctive paradox: while every data point is publicly recorded and accessible, deriving meaningful insights is obscured …",
-        "E42 (86)",
-        "G15 (128)",
-        "G23 (120)",
-        "Hidden by complexity? Measuring stablecoin, crypto and decentralised finance ecosystems",
-        "Innovation and fintech",
-        "Innovation and fintech (7)",
-        "Jan Paulick (4)",
-        "Kevin Warsh (1)",
-        "No 1377",
-        "Ronald Heijmans (2)",
-        "Timothy Aerts (1)",
-        "Timothy Aerts , Ronald Heijmans , Jan Paulick and Violeta Vuletic",
-        "Violeta Vuletic (1)"
-      ],
-      "removed": [
-        "07 Sep 2026",
-        "BIS Working Paper (1385)",
-        "C81 (5)",
-        "E42 (85)",
-        "G15 (127)",
-        "G23 (119)",
-        "Innovation and fintech (6)",
-        "Jan Paulick (3)",
-        "Kevin M Warsh (1)",
-        "No 1376",
-        "Per Asberg-Sommar , Mathias Drehmann , Denise Hansson and Vatsala Shreeti",
-        "Ronald Heijmans (1)",
-        "The amount of central bank reserves to supply has become a highly contentious policy issue for many central banks that shrink their balance sheets which were bu…",
-        "What determines banks' excess demand for reserves?"
-      ]
-    },
-    {
-      "at": "2026-09-16 09:04:16",
-      "name": "金融庁 報道発表",
-      "url": "https://www.fsa.go.jp/news/index.html",
-      "added": [
-        "2026事務年度金融行政方針の公表",
-        "「企業内容等の開示に関する内閣府令第十九条の九第五項に規定するサステナビリティ開示基準を指定する件の一部を�…",
-        "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令（案）」等に対するパブリックコメ�…",
-        "「金融商品取引法第二条に規定する定義に関する内閣府令の一部を改正する内閣府令」等の公布及びパブリックコメン�…",
-        "令和８年９月15日",
-        "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第１回）議事次第の公表"
-      ]
-    },
-    {
-      "at": "2026-09-16 09:04:16",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月15日",
-        "外国為替市況（9月15日） [PDF 62KB]"
-      ],
-      "removed": [
-        "2026年 9月 8日",
-        "外国為替市況（9月8日） [PDF 62KB]"
       ]
     }
   ]

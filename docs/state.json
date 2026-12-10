@@ -1,8 +1,8 @@
 {
   "https://home.treasury.gov/news/press-releases": {
-    "hash": "a98b8c0c451388c56b1329b8d8d6bb947eb9bbdf5007eceaed577230278c2277",
-    "checked_at": "2026-12-09 15:32:14",
-    "changed_at": "2026-12-09 15:32:14",
+    "hash": "346e57952bbb72bc8a7a2b3854f42efbf7d35b0df58abd6d718fffd9aa24e818",
+    "checked_at": "2026-12-10 19:15:21",
+    "changed_at": "2026-12-10 19:15:21",
     "lines": [
       "Press Releases | U.S. Department of the Treasury",
       "Skip to main content",
@@ -305,6 +305,10 @@
       "Webcasts",
       "Press Contacts",
       "Press Releases",
+      "December 9, 2026",
+      "FATF Report Recognizes U.S. Leadership in Combating Illicit Finance",
+      "December 9, 2026",
+      "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network",
       "December 8, 2026",
       "Statements \u0026 Remarks",
       "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast",
@@ -324,10 +328,6 @@
       "November 30, 2026",
       "Readouts",
       "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
-      "November 23, 2026",
-      "Operation Economic Outcast Disrupts Iran’s Global Shadow Banking Networks",
-      "November 23, 2026",
-      "Treasury Identifies Nearly $15 Billion in Potential Iranian Shadow Banking",
       "Pagination",
       "Current page 1",
       "Page 2",
@@ -389,9 +389,9 @@
     "status": 200
   },
   "https://www.bis.org/publications/": {
-    "hash": "675ed4c84fd4b3dd880a1d7db6de8d2ba0d3812f6710ccc50d5ea9eac59a2ef1",
-    "checked_at": "2026-12-09 15:32:14",
-    "changed_at": "2026-12-09 15:32:14",
+    "hash": "2ef78df303216d02d04ef0334d084d16eccfafadde331409c735b9a0d8547732",
+    "checked_at": "2026-12-10 19:15:21",
+    "changed_at": "2026-12-10 19:15:21",
     "lines": [
       "Publications | Bank for International Settlements",
       "Skip to main content",
@@ -3254,7 +3254,7 @@
       "Quarterly Review (121)",
       "Sound practices (48)",
       "Standards (94)",
-      "Statement of account (247)",
+      "Statement of account (248)",
       "Statistical bulletin (19)",
       "Triennial survey (16)",
       "Status",
@@ -3302,7 +3302,7 @@
       "Suptech and regtech (11)",
       "Suptech and regtech (1)",
       "Technological innovation (1)",
-      "Displaying 1-10 of 5121",
+      "Displaying 1-10 of 5122",
       "Publication",
       "Consultative",
       "08 Dec 2026",
@@ -3409,7 +3409,7 @@
   },
   "https://www.boj.or.jp/mopo/mpmdeci/index.htm": {
     "hash": "602b4d245e765c49a9f314b7449e86e3fca98d29835f8c2b38770158fe4569f9",
-    "checked_at": "2026-12-09 15:32:14",
+    "checked_at": "2026-12-10 19:15:21",
     "changed_at": "2026-11-03 12:23:26",
     "lines": [
       "金融政策に関する決定事項等 : 日本銀行 Bank of Japan",
@@ -3677,9 +3677,9 @@
     "status": 200
   },
   "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm": {
-    "hash": "6ac8584d158e3e599c36763cd91641d8ad50b9047bec189884454de47cc37514",
-    "checked_at": "2026-12-09 15:32:14",
-    "changed_at": "2026-12-09 15:32:14",
+    "hash": "658e1e51349141e15a0ed1ca983d195a18cfc87c8c73f5502eae643057998e6f",
+    "checked_at": "2026-12-10 19:15:21",
+    "changed_at": "2026-12-10 19:15:21",
     "lines": [
       "外国為替市況（日次） : 日本銀行 Bank of Japan",
       "このページの本文へ移動",
@@ -3929,16 +3929,16 @@
       "表 公表データ",
       "掲載日",
       "データ",
+      "2026年12月10日",
+      "外国為替市況（12月10日） [PDF 61KB]",
+      "2026年12月 9日",
+      "外国為替市況（12月9日） [PDF 61KB]",
       "2026年12月 8日",
       "外国為替市況（12月8日） [PDF 62KB]",
       "2026年12月 7日",
       "外国為替市況（12月7日） [PDF 61KB]",
       "2026年12月 4日",
       "外国為替市況（12月4日） [PDF 61KB]",
-      "2026年12月 3日",
-      "外国為替市況（12月3日） [PDF 62KB]",
-      "2026年12月 2日",
-      "外国為替市況（12月2日） [PDF 61KB]",
       "外国為替市況（日次）一覧",
       "参考計数（東京外為市場における取引状況）",
       "表 参考計数（東京外為市場における取引状況）",
@@ -4092,7 +4092,7 @@
   },
   "https://www.fsa.go.jp/news/index.html": {
     "hash": "ee8109996ad8737721659c7a88f1aa97b730a0348cea80a719087d6e7430e7ee",
-    "checked_at": "2026-12-09 15:32:14",
+    "checked_at": "2026-12-10 19:15:21",
     "changed_at": "2026-10-01 10:09:57",
     "lines": [
       "--\u003e",
@@ -4404,14 +4404,14 @@
   },
   "https://www.mas.gov.sg/news": {
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "checked_at": "2026-12-09 15:32:14",
+    "checked_at": "2026-12-10 19:15:21",
     "changed_at": "2026-09-07 16:35:42",
     "lines": null,
     "status": 200
   },
   "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html": {
     "hash": "45936cf71cf1d004d4cb8b39fe4a6bc077340e38758ed2517d819b3ef5da8749",
-    "checked_at": "2026-12-09 15:32:14",
+    "checked_at": "2026-12-10 19:15:21",
     "changed_at": "2026-12-01 19:31:03",
     "lines": [
       "﻿",
@@ -4538,7 +4538,7 @@
   },
   "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/index.htm": {
     "hash": "163e36b901c4ed9487ff867030147a06d0f4cd5f1719cf44d77d5b2a2cb538da",
-    "checked_at": "2026-12-09 15:32:14",
+    "checked_at": "2026-12-10 19:15:21",
     "changed_at": "2026-12-07 12:10:11",
     "lines": [
       "﻿",
@@ -4669,7 +4669,7 @@
   },
   "https://www.sec.gov/news/pressreleases.rss": {
     "hash": "aa6458c4133b8ce18dc9feb2f59ce11cfe10d17e33648b087d1ffa5e806532d2",
-    "checked_at": "2026-12-09 15:32:14",
+    "checked_at": "2026-12-10 19:15:21",
     "changed_at": "2026-12-09 15:32:14",
     "lines": [
       "Press Releases",
