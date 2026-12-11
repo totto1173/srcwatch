@@ -1,8 +1,8 @@
 {
   "https://home.treasury.gov/news/press-releases": {
-    "hash": "346e57952bbb72bc8a7a2b3854f42efbf7d35b0df58abd6d718fffd9aa24e818",
-    "checked_at": "2026-12-10 19:15:21",
-    "changed_at": "2026-12-10 19:15:21",
+    "hash": "687eb0c4e83316503953af3468fe5dcec6082040b41f5357ef1e845913e937b3",
+    "checked_at": "2026-12-11 20:27:47",
+    "changed_at": "2026-12-11 20:27:47",
     "lines": [
       "Press Releases | U.S. Department of the Treasury",
       "Skip to main content",
@@ -305,6 +305,8 @@
       "Webcasts",
       "Press Contacts",
       "Press Releases",
+      "December 10, 2026",
+      "Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report",
       "December 9, 2026",
       "FATF Report Recognizes U.S. Leadership in Combating Illicit Finance",
       "December 9, 2026",
@@ -325,9 +327,6 @@
       "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
       "December 2, 2026",
       "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
-      "November 30, 2026",
-      "Readouts",
-      "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
       "Pagination",
       "Current page 1",
       "Page 2",
@@ -389,9 +388,9 @@
     "status": 200
   },
   "https://www.bis.org/publications/": {
-    "hash": "2ef78df303216d02d04ef0334d084d16eccfafadde331409c735b9a0d8547732",
-    "checked_at": "2026-12-10 19:15:21",
-    "changed_at": "2026-12-10 19:15:21",
+    "hash": "c380558a21ae7b72f527f4efa74df2b8712efd896704f4753f208c4b31fdd132",
+    "checked_at": "2026-12-11 20:27:47",
+    "changed_at": "2026-12-11 20:27:47",
     "lines": [
       "Publications | Bank for International Settlements",
       "Skip to main content",
@@ -2445,6 +2444,7 @@
       "Sebastián Claro (1)",
       "Sebastian Doerr (56)",
       "Sebastian M Deininger (1)",
+      "Sebastian Paz (1)",
       "Sebastian Rast (1)",
       "Sebastian Schmidt (1)",
       "Sebastian von Dahlen (2)",
@@ -3209,7 +3209,7 @@
       "CGFS (81)",
       "CPMI (280)",
       "FSI (246)",
-      "IFC (133)",
+      "IFC (134)",
       "Markets Committee (26)",
       "Series",
       "Annual Economic Report (62)",
@@ -3241,7 +3241,7 @@
       "IFC Bulletin (68)",
       "IFC guidance note (6)",
       "IFC Report (19)",
-      "IFC Working Papers (24)",
+      "IFC Working Papers (25)",
       "Implementation reports (149)",
       "Innovation Hub project report (52)",
       "Markets Committee Papers (19)",
@@ -3302,7 +3302,15 @@
       "Suptech and regtech (11)",
       "Suptech and regtech (1)",
       "Technological innovation (1)",
-      "Displaying 1-10 of 5122",
+      "Displaying 1-10 of 5123",
+      "Publication",
+      "IFC Working Papers",
+      "No 25",
+      "11 Dec 2026",
+      "The distributional credit channel of monetary policy: microevidence from consumer loans in Peru",
+      "This paper examines the heterogeneous transmission of monetary policy to consumer credit in Peru, matching individual-level records from the credit registry with household income data from the national household survey.",
+      "Author:",
+      "Sebastian Paz",
       "Publication",
       "Consultative",
       "08 Dec 2026",
@@ -3360,15 +3368,6 @@
       "Dollar stablecoins are held and used mostly outside the United States: available estimates place two thirds to three quarters of holdings abroad, mainly in emerging market and developing economies.",
       "Authors:",
       "Rashad Ahmed and Iñaki Aldasoro",
-      "Publication",
-      "BIS Working Paper",
-      "No 1403",
-      "02 Dec 2026",
-      "Monetary policy in a world of high debt: the role of the central bank’s balance sheet",
-      "Public debt is large across countries, and a sizable part of it is held by leveraged financial intermediaries. Its default risk is low, but its duration risk tightens intermediaries’ leverage constraints.",
-      "Authors:",
-      "Timothy Jackson and Giovanni Lombardo",
-      "Monetary policy",
       "Current page",
       "Page",
       "Page",
@@ -3409,7 +3408,7 @@
   },
   "https://www.boj.or.jp/mopo/mpmdeci/index.htm": {
     "hash": "602b4d245e765c49a9f314b7449e86e3fca98d29835f8c2b38770158fe4569f9",
-    "checked_at": "2026-12-10 19:15:21",
+    "checked_at": "2026-12-11 20:27:47",
     "changed_at": "2026-11-03 12:23:26",
     "lines": [
       "金融政策に関する決定事項等 : 日本銀行 Bank of Japan",
@@ -3677,9 +3676,9 @@
     "status": 200
   },
   "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm": {
-    "hash": "658e1e51349141e15a0ed1ca983d195a18cfc87c8c73f5502eae643057998e6f",
-    "checked_at": "2026-12-10 19:15:21",
-    "changed_at": "2026-12-10 19:15:21",
+    "hash": "a1696336617b0e5b54111f773a185927cffe39bed38b54ed7ba0e3314846fcb4",
+    "checked_at": "2026-12-11 20:27:47",
+    "changed_at": "2026-12-11 20:27:47",
     "lines": [
       "外国為替市況（日次） : 日本銀行 Bank of Japan",
       "このページの本文へ移動",
@@ -3929,6 +3928,8 @@
       "表 公表データ",
       "掲載日",
       "データ",
+      "2026年12月11日",
+      "外国為替市況（12月11日） [PDF 61KB]",
       "2026年12月10日",
       "外国為替市況（12月10日） [PDF 61KB]",
       "2026年12月 9日",
@@ -3937,8 +3938,6 @@
       "外国為替市況（12月8日） [PDF 62KB]",
       "2026年12月 7日",
       "外国為替市況（12月7日） [PDF 61KB]",
-      "2026年12月 4日",
-      "外国為替市況（12月4日） [PDF 61KB]",
       "外国為替市況（日次）一覧",
       "参考計数（東京外為市場における取引状況）",
       "表 参考計数（東京外為市場における取引状況）",
@@ -4092,7 +4091,7 @@
   },
   "https://www.fsa.go.jp/news/index.html": {
     "hash": "ee8109996ad8737721659c7a88f1aa97b730a0348cea80a719087d6e7430e7ee",
-    "checked_at": "2026-12-10 19:15:21",
+    "checked_at": "2026-12-11 20:27:47",
     "changed_at": "2026-10-01 10:09:57",
     "lines": [
       "--\u003e",
@@ -4404,14 +4403,14 @@
   },
   "https://www.mas.gov.sg/news": {
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "checked_at": "2026-12-10 19:15:21",
+    "checked_at": "2026-12-11 20:27:47",
     "changed_at": "2026-09-07 16:35:42",
     "lines": null,
     "status": 200
   },
   "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html": {
     "hash": "45936cf71cf1d004d4cb8b39fe4a6bc077340e38758ed2517d819b3ef5da8749",
-    "checked_at": "2026-12-10 19:15:21",
+    "checked_at": "2026-12-11 20:27:47",
     "changed_at": "2026-12-01 19:31:03",
     "lines": [
       "﻿",
@@ -4538,7 +4537,7 @@
   },
   "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/index.htm": {
     "hash": "163e36b901c4ed9487ff867030147a06d0f4cd5f1719cf44d77d5b2a2cb538da",
-    "checked_at": "2026-12-10 19:15:21",
+    "checked_at": "2026-12-11 20:27:47",
     "changed_at": "2026-12-07 12:10:11",
     "lines": [
       "﻿",
@@ -4668,14 +4667,19 @@
     "status": 200
   },
   "https://www.sec.gov/news/pressreleases.rss": {
-    "hash": "aa6458c4133b8ce18dc9feb2f59ce11cfe10d17e33648b087d1ffa5e806532d2",
-    "checked_at": "2026-12-10 19:15:21",
-    "changed_at": "2026-12-09 15:32:14",
+    "hash": "ef5ff16eebdddfa7c2b50e1e8bc30138bdb4fa92c2dd5486755336b7071228fa",
+    "checked_at": "2026-12-11 20:27:47",
+    "changed_at": "2026-12-11 20:27:47",
     "lines": [
       "Press Releases",
       "https://www.sec.gov/",
       "Official announcements highlighting recent actions taken by the SEC and other newsworthy information.",
       "en",
+      "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+      "Thu, 10 Dec 2026 09:57:00 -0500",
+      "e831043c-2f3b-4c9b-bb62-371f914a6865",
       "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
       "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
@@ -4795,12 +4799,7 @@
       "https://www.sec.gov/newsroom/press-releases/2026-103-sec-seeks-final-judgment-against-former-western-asset-co-cio-ken-leech-cherry-picking-case",
       "The Securities and Exchange Commission today moved for entry of a final judgment by consent against Stephen Kenneth Leech II, the former co-chief investment officer of registered investment adviser Western Asset Management Company LLC, whom the SEC…",
       "Tue, 06 Oct 2026 16:30:24 -0400",
-      "82690e0c-d5c7-464f-8bc1-8c24a30d8c52",
-      "SEC to Host Virtual National Compliance Outreach Seminar for Investment Companies and Investment Advisers",
-      "https://www.sec.gov/newsroom/press-releases/2026-102-sec-host-virtual-national-compliance-outreach-seminar-investment-companies-investment-advisers",
-      "The Securities and Exchange Commission’s Compliance Outreach Program announced today that it will host a virtual national seminar for investment companies and investment advisers on November 19, 2026. The purpose of the event is to help chief compliance…",
-      "Tue, 06 Oct 2026 10:37:55 -0400",
-      "2ea8acb0-c6db-410b-b125-c594a5cf42fa"
+      "82690e0c-d5c7-464f-8bc1-8c24a30d8c52"
     ],
     "status": 200
   }

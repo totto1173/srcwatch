@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10 19:15:21",
+  "generated_at": "2026-12-11 20:27:47",
   "summary": {
-    "changed": 3,
-    "same": 6
+    "changed": 4,
+    "same": 5
   },
   "items": [
     {
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-10 19:15:21",
+      "checked_at": "2026-12-11 20:27:47",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-10 19:15:21",
+      "checked_at": "2026-12-11 20:27:47",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -31,20 +31,16 @@
       "note": "毎営業日・17時レート",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-10 19:15:21",
-      "changed_at": "2026-12-10 19:15:21",
+      "checked_at": "2026-12-11 20:27:47",
+      "changed_at": "2026-12-11 20:27:47",
       "line_count": 406,
       "added": [
-        "2026年12月10日",
-        "2026年12月 9日",
-        "外国為替市況（12月10日） [PDF 61KB]",
-        "外国為替市況（12月9日） [PDF 61KB]"
+        "2026年12月11日",
+        "外国為替市況（12月11日） [PDF 61KB]"
       ],
       "removed": [
-        "2026年12月 2日",
-        "2026年12月 3日",
-        "外国為替市況（12月2日） [PDF 61KB]",
-        "外国為替市況（12月3日） [PDF 62KB]"
+        "2026年12月 4日",
+        "外国為替市況（12月4日） [PDF 61KB]"
       ]
     },
     {
@@ -53,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-10 19:15:21",
+      "checked_at": "2026-12-11 20:27:47",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -63,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-10 19:15:21",
+      "checked_at": "2026-12-11 20:27:47",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -71,11 +67,25 @@
       "name": "米SEC プレスリリース",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "note": "規則案・採択（HTMLは403のためRSS）",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-10 19:15:21",
-      "changed_at": "2026-12-09 15:32:14",
-      "line_count": 129
+      "checked_at": "2026-12-11 20:27:47",
+      "changed_at": "2026-12-11 20:27:47",
+      "line_count": 129,
+      "added": [
+        "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Ot…",
+        "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect…",
+        "Thu, 10 Dec 2026 09:57:00 -0500",
+        "e831043c-2f3b-4c9b-bb62-371f914a6865",
+        "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+      ],
+      "removed": [
+        "2ea8acb0-c6db-410b-b125-c594a5cf42fa",
+        "SEC to Host Virtual National Compliance Outreach Seminar for Investment Companies and Investment Advisers",
+        "The Securities and Exchange Commission’s Compliance Outreach Program announced today that it will host a virtual national seminar for investment companies and…",
+        "Tue, 06 Oct 2026 10:37:55 -0400",
+        "https://www.sec.gov/newsroom/press-releases/2026-102-sec-host-virtual-national-compliance-outreach-seminar-investment-companies-investment-advisers"
+      ]
     },
     {
       "name": "BIS FSI Briefs",
@@ -83,16 +93,32 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-10 19:15:21",
-      "changed_at": "2026-12-10 19:15:21",
+      "checked_at": "2026-12-11 20:27:47",
+      "changed_at": "2026-12-11 20:27:47",
       "line_count": 3011,
       "added": [
-        "Displaying 1-10 of 5122",
-        "Statement of account (248)"
+        "11 Dec 2026",
+        "Author:",
+        "Displaying 1-10 of 5123",
+        "IFC (134)",
+        "IFC Working Papers",
+        "IFC Working Papers (25)",
+        "No 25",
+        "Sebastian Paz",
+        "Sebastian Paz (1)",
+        "The distributional credit channel of monetary policy: microevidence from consumer loans in Peru",
+        "This paper examines the heterogeneous transmission of monetary policy to consumer credit in Peru, matching individual-level records from the credit registry wit…"
       ],
       "removed": [
-        "Displaying 1-10 of 5121",
-        "Statement of account (247)"
+        "02 Dec 2026",
+        "Displaying 1-10 of 5122",
+        "IFC (133)",
+        "IFC Working Papers (24)",
+        "Monetary policy",
+        "Monetary policy in a world of high debt: the role of the central bank’s balance sheet",
+        "No 1403",
+        "Public debt is large across countries, and a sizable part of it is held by leveraged financial intermediaries. Its default risk is low, but its duration risk ti…",
+        "Timothy Jackson and Giovanni Lombardo"
       ]
     },
     {
@@ -101,20 +127,16 @@
       "note": "GENIUS法の規則・為替報告",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-10 19:15:21",
-      "changed_at": "2026-12-10 19:15:21",
-      "line_count": 381,
+      "checked_at": "2026-12-11 20:27:47",
+      "changed_at": "2026-12-11 20:27:47",
+      "line_count": 380,
       "added": [
-        "December 9, 2026",
-        "December 9, 2026",
-        "FATF Report Recognizes U.S. Leadership in Combating Illicit Finance",
-        "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network"
+        "December 10, 2026",
+        "Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report"
       ],
       "removed": [
-        "November 23, 2026",
-        "November 23, 2026",
-        "Operation Economic Outcast Disrupts Iran’s Global Shadow Banking Networks",
-        "Treasury Identifies Nearly $15 Billion in Potential Iranian Shadow Banking"
+        "November 30, 2026",
+        "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey"
       ]
     },
     {
@@ -123,12 +145,86 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-10 19:15:21",
+      "checked_at": "2026-12-11 20:27:47",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-11 20:27:47",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "December 10, 2026",
+        "Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report"
+      ],
+      "removed": [
+        "November 30, 2026",
+        "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey"
+      ]
+    },
+    {
+      "at": "2026-12-11 20:27:47",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "11 Dec 2026",
+        "Author:",
+        "Displaying 1-10 of 5123",
+        "IFC (134)",
+        "IFC Working Papers",
+        "IFC Working Papers (25)",
+        "No 25",
+        "Sebastian Paz",
+        "Sebastian Paz (1)",
+        "The distributional credit channel of monetary policy: microevidence from consumer loans in Peru",
+        "This paper examines the heterogeneous transmission of monetary policy to consumer credit in Peru, matching individual-level records from the credit registry wit…"
+      ],
+      "removed": [
+        "02 Dec 2026",
+        "Displaying 1-10 of 5122",
+        "IFC (133)",
+        "IFC Working Papers (24)",
+        "Monetary policy",
+        "Monetary policy in a world of high debt: the role of the central bank’s balance sheet",
+        "No 1403",
+        "Public debt is large across countries, and a sizable part of it is held by leveraged financial intermediaries. Its default risk is low, but its duration risk ti…",
+        "Timothy Jackson and Giovanni Lombardo"
+      ]
+    },
+    {
+      "at": "2026-12-11 20:27:47",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Ot…",
+        "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect…",
+        "Thu, 10 Dec 2026 09:57:00 -0500",
+        "e831043c-2f3b-4c9b-bb62-371f914a6865",
+        "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+      ],
+      "removed": [
+        "2ea8acb0-c6db-410b-b125-c594a5cf42fa",
+        "SEC to Host Virtual National Compliance Outreach Seminar for Investment Companies and Investment Advisers",
+        "The Securities and Exchange Commission’s Compliance Outreach Program announced today that it will host a virtual national seminar for investment companies and…",
+        "Tue, 06 Oct 2026 10:37:55 -0400",
+        "https://www.sec.gov/newsroom/press-releases/2026-102-sec-host-virtual-national-compliance-outreach-seminar-investment-companies-investment-advisers"
+      ]
+    },
+    {
+      "at": "2026-12-11 20:27:47",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月11日",
+        "外国為替市況（12月11日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年12月 4日",
+        "外国為替市況（12月4日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-10 19:15:21",
       "name": "米財務省 プレスリリース",
@@ -4681,60 +4777,6 @@
         "Markets Committee (24)",
         "Quarterly Review (119)",
         "Research networks"
-      ]
-    },
-    {
-      "at": "2026-09-17 09:14:23",
-      "name": "米SEC プレスリリース",
-      "url": "https://www.sec.gov/news/pressreleases.rss",
-      "added": [
-        "SEC Proposes Rescission of Shareholder Proposal Rule and Reforms to Proxy Solicitation Process",
-        "The Securities and Exchange Commission today proposed to rescind Rule 14a-8 under the Securities Exchange Act of 1934, which exceeds the scope of the Commission…",
-        "Wed, 16 Sep 2026 10:00:00 -0400",
-        "b3074906-964e-4cc4-81f3-1162a1036f7e",
-        "https://www.sec.gov/newsroom/press-releases/2026-89-sec-proposes-rescission-shareholder-proposal-rule-reforms-proxy-solicitation-process"
-      ],
-      "removed": [
-        "SEC Small Business Advisory Committee to Explore Modernizing Market Access",
-        "The\u0026nbsp;Securities and Exchange Commission’s\u0026nbsp;Small Business Capital Formation Advisory Committee announced that it will hold a meeting on Tuesday, July\u0026…",
-        "Wed, 08 Jul 2026 09:01:01 -0400",
-        "e5d5fa52-28e4-4225-934c-4bdd94093e65",
-        "https://www.sec.gov/newsroom/press-releases/2026-64-sec-small-business-advisory-committee-explore-modernizing-market-access"
-      ]
-    },
-    {
-      "at": "2026-09-17 09:14:23",
-      "name": "金融庁 報道発表",
-      "url": "https://www.fsa.go.jp/news/index.html",
-      "added": [
-        "令和５年金融商品取引法等改正及び社債、株式等の振替に関する法律等改正（３年６月以内施行）に係る内閣府令の公�…",
-        "令和８年９月16日"
-      ]
-    },
-    {
-      "at": "2026-09-17 09:14:23",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月16日",
-        "外国為替市況（9月16日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年 9月 9日",
-        "外国為替市況（9月9日） [PDF 61KB]"
-      ]
-    },
-    {
-      "at": "2026-09-16 09:04:16",
-      "name": "米財務省 プレスリリース",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "added": [
-        "September 15, 2026",
-        "Statement from Secretary of the Treasury Scott Bessent Before the United States House Committee on Financial Services"
-      ],
-      "removed": [
-        "G20 Chair’s Statement",
-        "September 1, 2026"
       ]
     }
   ]
