@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11 20:27:47",
+  "generated_at": "2026-12-12 20:46:29",
   "summary": {
-    "changed": 4,
-    "same": 5
+    "changed": 2,
+    "same": 7
   },
   "items": [
     {
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-11 20:27:47",
+      "checked_at": "2026-12-12 20:46:29",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-11 20:27:47",
+      "checked_at": "2026-12-12 20:46:29",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -29,19 +29,11 @@
       "name": "日銀 外国為替市況（日次一覧）",
       "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
       "note": "毎営業日・17時レート",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-11 20:27:47",
+      "checked_at": "2026-12-12 20:46:29",
       "changed_at": "2026-12-11 20:27:47",
-      "line_count": 406,
-      "added": [
-        "2026年12月11日",
-        "外国為替市況（12月11日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年12月 4日",
-        "外国為替市況（12月4日） [PDF 61KB]"
-      ]
+      "line_count": 406
     },
     {
       "name": "日銀 金融政策決定会合",
@@ -49,7 +41,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-11 20:27:47",
+      "checked_at": "2026-12-12 20:46:29",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +51,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-11 20:27:47",
+      "checked_at": "2026-12-12 20:46:29",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -69,22 +61,52 @@
       "note": "規則案・採択（HTMLは403のためRSS）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-11 20:27:47",
-      "changed_at": "2026-12-11 20:27:47",
+      "checked_at": "2026-12-12 20:46:29",
+      "changed_at": "2026-12-12 20:46:29",
       "line_count": 129,
       "added": [
-        "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Ot…",
-        "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect…",
-        "Thu, 10 Dec 2026 09:57:00 -0500",
-        "e831043c-2f3b-4c9b-bb62-371f914a6865",
-        "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+        "82ea2f12-16c0-4444-86f4-077b8e8b50a9",
+        "96e70380-afeb-4533-b5a3-3d2b1499cfb4",
+        "9eacc4cb-46f1-407a-9d31-78a0dfb8efc2",
+        "Fri, 11 Dec 2026 10:20:46 -0500",
+        "Fri, 11 Dec 2026 11:18:00 -0500",
+        "Fri, 11 Dec 2026 12:39:07 -0500",
+        "Fri, 11 Dec 2026 14:00:00 -0500",
+        "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+        "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+        "SEC Publishes Staff Report on Capital-Raising Dynamics",
+        "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+        "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s\u0026nbsp;Investor Advisory Committee, established pursuant to…",
+        "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting…",
+        "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting inform…",
+        "The Securities and Exchange Commission’s\u0026nbsp;Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its\u0026nbsp;2…",
+        "a24d1e04-a55d-40e3-a35d-fdc6ce67fe7b",
+        "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+        "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+        "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+        "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
       ],
       "removed": [
-        "2ea8acb0-c6db-410b-b125-c594a5cf42fa",
-        "SEC to Host Virtual National Compliance Outreach Seminar for Investment Companies and Investment Advisers",
-        "The Securities and Exchange Commission’s Compliance Outreach Program announced today that it will host a virtual national seminar for investment companies and…",
-        "Tue, 06 Oct 2026 10:37:55 -0400",
-        "https://www.sec.gov/newsroom/press-releases/2026-102-sec-host-virtual-national-compliance-outreach-seminar-investment-companies-investment-advisers"
+        "24cedc35-40a2-45f1-a64e-40656c3ddcbf",
+        "49929b67-2d92-41e8-bc80-0fd87e9a4681",
+        "82690e0c-d5c7-464f-8bc1-8c24a30d8c52",
+        "Fri, 09 Oct 2026 10:59:00 -0400",
+        "Mon, 19 Oct 2026 13:19:43 -0400",
+        "SEC Announces Roundtable on Machine-Understandable Data in the Age of Super Intelligence",
+        "SEC Proposes Expanding Securities Eligible for Cross Trading by Registered Funds",
+        "SEC Seeks Final Judgment Against Former Western Asset Co-CIO Ken Leech in Cherry Picking Case",
+        "SEC Small Business Advisory Committee to Discuss IPO Modernization and Regulation Crowdfunding",
+        "The Securities and Exchange Commission announced today that it will host a roundtable on November 9, 2026, to discuss the use of machine-understandable data and…",
+        "The Securities and Exchange Commission today moved for entry of a final judgment by consent against Stephen Kenneth Leech II, the former co-chief investment off…",
+        "The Securities and Exchange Commission today proposed amendments to the Investment Company Act “cross-trading rule,” which permits transactions in securitie…",
+        "The\u0026nbsp;Securities and Exchange Commission’s\u0026nbsp;Small Business Capital Formation Advisory Committee announced that it will hold a meeting on Tuesday, Octob…",
+        "Tue, 06 Oct 2026 16:30:24 -0400",
+        "Wed, 14 Oct 2026 10:30:47 -0400",
+        "d1fd3bfa-e932-4aa7-a7ee-8ca856f3e27a",
+        "https://www.sec.gov/newsroom/press-releases/2026-103-sec-seeks-final-judgment-against-former-western-asset-co-cio-ken-leech-cherry-picking-case",
+        "https://www.sec.gov/newsroom/press-releases/2026-104-sec-proposes-expanding-securities-eligible-cross-trading-registered-funds",
+        "https://www.sec.gov/newsroom/press-releases/2026-105-sec-small-business-advisory-committee-discuss-ipo-modernization-regulation-crowdfunding",
+        "https://www.sec.gov/newsroom/press-releases/2026-106-sec-announces-roundtable-machine-understandable-data-age-super-intelligence"
       ]
     },
     {
@@ -93,51 +115,51 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-11 20:27:47",
-      "changed_at": "2026-12-11 20:27:47",
-      "line_count": 3011,
+      "checked_at": "2026-12-12 20:46:29",
+      "changed_at": "2026-12-12 20:46:29",
+      "line_count": 3012,
       "added": [
-        "11 Dec 2026",
-        "Author:",
-        "Displaying 1-10 of 5123",
-        "IFC (134)",
-        "IFC Working Papers",
-        "IFC Working Papers (25)",
-        "No 25",
-        "Sebastian Paz",
-        "Sebastian Paz (1)",
-        "The distributional credit channel of monetary policy: microevidence from consumer loans in Peru",
-        "This paper examines the heterogeneous transmission of monetary policy to consumer credit in Peru, matching individual-level records from the credit registry wit…"
+        "AI misalignment and the limits of market discipline",
+        "BIS Working Paper (1412)",
+        "Bank for International Settlements (2873)",
+        "D52 (3)",
+        "D62 (12)",
+        "D86 (5)",
+        "Displaying 1-10 of 5124",
+        "Gabor Pinter",
+        "Gabor Pinter (13)",
+        "Innovation and fintech",
+        "Innovation and fintech (15)",
+        "No 1405",
+        "O33 (50)",
+        "We develop a general equilibrium model of misalignment between human and artificial intelligence (AI) objectives."
       ],
       "removed": [
-        "02 Dec 2026",
-        "Displaying 1-10 of 5122",
-        "IFC (133)",
-        "IFC Working Papers (24)",
-        "Monetary policy",
-        "Monetary policy in a world of high debt: the role of the central bank’s balance sheet",
-        "No 1403",
-        "Public debt is large across countries, and a sizable part of it is held by leveraged financial intermediaries. Its default risk is low, but its duration risk ti…",
-        "Timothy Jackson and Giovanni Lombardo"
+        "03 Dec 2026",
+        "BIS Working Paper (1411)",
+        "Bank for International Settlements (2872)",
+        "D52 (2)",
+        "D62 (11)",
+        "D86 (4)",
+        "Displaying 1-10 of 5123",
+        "Dollar stablecoins are held and used mostly outside the United States: available estimates place two thirds to three quarters of holdings abroad, mainly in emer…",
+        "Foreign demand for stablecoins and the US dollar",
+        "Gabor Pinter (12)",
+        "Innovation and fintech (14)",
+        "No 141",
+        "O33 (49)",
+        "Rashad Ahmed and Iñaki Aldasoro"
       ]
     },
     {
       "name": "米財務省 プレスリリース",
       "url": "https://home.treasury.gov/news/press-releases",
       "note": "GENIUS法の規則・為替報告",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-11 20:27:47",
+      "checked_at": "2026-12-12 20:46:29",
       "changed_at": "2026-12-11 20:27:47",
-      "line_count": 380,
-      "added": [
-        "December 10, 2026",
-        "Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report"
-      ],
-      "removed": [
-        "November 30, 2026",
-        "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey"
-      ]
+      "line_count": 380
     },
     {
       "name": "MAS メディアリリース",
@@ -145,12 +167,98 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-11 20:27:47",
+      "checked_at": "2026-12-12 20:46:29",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-12 20:46:29",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "AI misalignment and the limits of market discipline",
+        "BIS Working Paper (1412)",
+        "Bank for International Settlements (2873)",
+        "D52 (3)",
+        "D62 (12)",
+        "D86 (5)",
+        "Displaying 1-10 of 5124",
+        "Gabor Pinter",
+        "Gabor Pinter (13)",
+        "Innovation and fintech",
+        "Innovation and fintech (15)",
+        "No 1405",
+        "O33 (50)",
+        "We develop a general equilibrium model of misalignment between human and artificial intelligence (AI) objectives."
+      ],
+      "removed": [
+        "03 Dec 2026",
+        "BIS Working Paper (1411)",
+        "Bank for International Settlements (2872)",
+        "D52 (2)",
+        "D62 (11)",
+        "D86 (4)",
+        "Displaying 1-10 of 5123",
+        "Dollar stablecoins are held and used mostly outside the United States: available estimates place two thirds to three quarters of holdings abroad, mainly in emer…",
+        "Foreign demand for stablecoins and the US dollar",
+        "Gabor Pinter (12)",
+        "Innovation and fintech (14)",
+        "No 141",
+        "O33 (49)",
+        "Rashad Ahmed and Iñaki Aldasoro"
+      ]
+    },
+    {
+      "at": "2026-12-12 20:46:29",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "82ea2f12-16c0-4444-86f4-077b8e8b50a9",
+        "96e70380-afeb-4533-b5a3-3d2b1499cfb4",
+        "9eacc4cb-46f1-407a-9d31-78a0dfb8efc2",
+        "Fri, 11 Dec 2026 10:20:46 -0500",
+        "Fri, 11 Dec 2026 11:18:00 -0500",
+        "Fri, 11 Dec 2026 12:39:07 -0500",
+        "Fri, 11 Dec 2026 14:00:00 -0500",
+        "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+        "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+        "SEC Publishes Staff Report on Capital-Raising Dynamics",
+        "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+        "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s\u0026nbsp;Investor Advisory Committee, established pursuant to…",
+        "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting…",
+        "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting inform…",
+        "The Securities and Exchange Commission’s\u0026nbsp;Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its\u0026nbsp;2…",
+        "a24d1e04-a55d-40e3-a35d-fdc6ce67fe7b",
+        "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+        "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+        "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+        "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+      ],
+      "removed": [
+        "24cedc35-40a2-45f1-a64e-40656c3ddcbf",
+        "49929b67-2d92-41e8-bc80-0fd87e9a4681",
+        "82690e0c-d5c7-464f-8bc1-8c24a30d8c52",
+        "Fri, 09 Oct 2026 10:59:00 -0400",
+        "Mon, 19 Oct 2026 13:19:43 -0400",
+        "SEC Announces Roundtable on Machine-Understandable Data in the Age of Super Intelligence",
+        "SEC Proposes Expanding Securities Eligible for Cross Trading by Registered Funds",
+        "SEC Seeks Final Judgment Against Former Western Asset Co-CIO Ken Leech in Cherry Picking Case",
+        "SEC Small Business Advisory Committee to Discuss IPO Modernization and Regulation Crowdfunding",
+        "The Securities and Exchange Commission announced today that it will host a roundtable on November 9, 2026, to discuss the use of machine-understandable data and…",
+        "The Securities and Exchange Commission today moved for entry of a final judgment by consent against Stephen Kenneth Leech II, the former co-chief investment off…",
+        "The Securities and Exchange Commission today proposed amendments to the Investment Company Act “cross-trading rule,” which permits transactions in securitie…",
+        "The\u0026nbsp;Securities and Exchange Commission’s\u0026nbsp;Small Business Capital Formation Advisory Committee announced that it will hold a meeting on Tuesday, Octob…",
+        "Tue, 06 Oct 2026 16:30:24 -0400",
+        "Wed, 14 Oct 2026 10:30:47 -0400",
+        "d1fd3bfa-e932-4aa7-a7ee-8ca856f3e27a",
+        "https://www.sec.gov/newsroom/press-releases/2026-103-sec-seeks-final-judgment-against-former-western-asset-co-cio-ken-leech-cherry-picking-case",
+        "https://www.sec.gov/newsroom/press-releases/2026-104-sec-proposes-expanding-securities-eligible-cross-trading-registered-funds",
+        "https://www.sec.gov/newsroom/press-releases/2026-105-sec-small-business-advisory-committee-discuss-ipo-modernization-regulation-crowdfunding",
+        "https://www.sec.gov/newsroom/press-releases/2026-106-sec-announces-roundtable-machine-understandable-data-age-super-intelligence"
+      ]
+    },
     {
       "at": "2026-12-11 20:27:47",
       "name": "米財務省 プレスリリース",
@@ -4719,64 +4827,6 @@
       "removed": [
         "2026年 9月10日",
         "外国為替市況（9月10日） [PDF 61KB]"
-      ]
-    },
-    {
-      "at": "2026-09-17 09:14:23",
-      "name": "米財務省 プレスリリース",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "added": [
-        "September 16, 2026",
-        "Treasury International Capital Data for July 2026"
-      ],
-      "removed": [
-        "September 3, 2026",
-        "Treasury, IRS Move to End Tax-Exempt Status for Discriminatory Practices in Private Schools"
-      ]
-    },
-    {
-      "at": "2026-09-17 09:14:23",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "16 Sep 2026",
-        "16 Sep 2026",
-        "Andreas Barth (2)",
-        "BIS Paper (174)",
-        "BIS Research Fellowship Programme",
-        "BIS Working Paper (1385)",
-        "Bank for International Settlements (2841)",
-        "Central Bank Research Fellowship Programme",
-        "Displaying 1-10 of 4974",
-        "E51 (78)",
-        "G21 (296)",
-        "G28 (201)",
-        "G32 (53)",
-        "Iñaki Aldasoro (61)",
-        "Laura Comino Suarez (1)",
-        "Markets Committee (26)",
-        "Quarterly Review (120)",
-        "Research for the Americas"
-      ],
-      "removed": [
-        "08 Sep 2026",
-        "08 Sep 2026",
-        "Andreas Barth (3)",
-        "BIS Paper (173)",
-        "BIS Working Paper (1386)",
-        "Bank for International Settlements (2838)",
-        "Cyber resilience toolkit: practical considerations for FMIs – consultative report",
-        "Displaying 1-10 of 4968",
-        "E51 (79)",
-        "FMIs’ reliance on third-party service providers: challenges and risks – discussion paper",
-        "G21 (297)",
-        "G28 (202)",
-        "G32 (54)",
-        "Iñaki Aldasoro (62)",
-        "Laura Comino Suarez (2)",
-        "Markets Committee (24)",
-        "Quarterly Review (119)",
-        "Research networks"
       ]
     }
   ]
