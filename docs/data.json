@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-12-13 18:30:31",
+  "generated_at": "2026-12-14 18:55:02",
   "summary": {
-    "same": 9
+    "changed": 1,
+    "same": 8
   },
   "items": [
     {
@@ -10,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-13 18:30:31",
+      "checked_at": "2026-12-14 18:55:02",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -20,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-13 18:30:31",
+      "checked_at": "2026-12-14 18:55:02",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -28,11 +29,19 @@
       "name": "日銀 外国為替市況（日次一覧）",
       "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
       "note": "毎営業日・17時レート",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-13 18:30:31",
-      "changed_at": "2026-12-11 20:27:47",
-      "line_count": 406
+      "checked_at": "2026-12-14 18:55:02",
+      "changed_at": "2026-12-14 18:55:02",
+      "line_count": 406,
+      "added": [
+        "2026年12月14日",
+        "外国為替市況（12月14日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年12月 7日",
+        "外国為替市況（12月7日） [PDF 61KB]"
+      ]
     },
     {
       "name": "日銀 金融政策決定会合",
@@ -40,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-13 18:30:31",
+      "checked_at": "2026-12-14 18:55:02",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -50,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-13 18:30:31",
+      "checked_at": "2026-12-14 18:55:02",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -60,7 +69,7 @@
       "note": "規則案・採択（HTMLは403のためRSS）",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-13 18:30:31",
+      "checked_at": "2026-12-14 18:55:02",
       "changed_at": "2026-12-12 20:46:29",
       "line_count": 129
     },
@@ -70,7 +79,7 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-13 18:30:31",
+      "checked_at": "2026-12-14 18:55:02",
       "changed_at": "2026-12-12 20:46:29",
       "line_count": 3012
     },
@@ -80,7 +89,7 @@
       "note": "GENIUS法の規則・為替報告",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-13 18:30:31",
+      "checked_at": "2026-12-14 18:55:02",
       "changed_at": "2026-12-11 20:27:47",
       "line_count": 380
     },
@@ -90,12 +99,25 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-13 18:30:31",
+      "checked_at": "2026-12-14 18:55:02",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-14 18:55:02",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月14日",
+        "外国為替市況（12月14日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年12月 7日",
+        "外国為替市況（12月7日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-12 20:46:29",
       "name": "BIS FSI Briefs",
@@ -4737,19 +4759,6 @@
         "公開買付け等に係る株式発行者役員からの情報受領者による（株）グッドスピード株式に係る内部者取引に対する課徴�…",
         "（株）Ｉ－ｎｅにおける有価証券報告書の不記載に対する課徴金納付命令の決定",
         "ＥＮＥＣＨＡＮＧＥ（株）における四半期報告書等の虚偽記載に対する課徴金納付命令の決定"
-      ]
-    },
-    {
-      "at": "2026-09-18 09:00:35",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月17日",
-        "外国為替市況（9月17日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年 9月10日",
-        "外国為替市況（9月10日） [PDF 61KB]"
       ]
     }
   ]
