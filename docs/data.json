@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14 18:55:02",
+  "generated_at": "2026-12-16 00:57:46",
   "summary": {
-    "changed": 1,
-    "same": 8
+    "changed": 4,
+    "same": 5
   },
   "items": [
     {
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-14 18:55:02",
+      "checked_at": "2026-12-16 00:57:46",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-14 18:55:02",
+      "checked_at": "2026-12-16 00:57:46",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -31,16 +31,16 @@
       "note": "毎営業日・17時レート",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-14 18:55:02",
-      "changed_at": "2026-12-14 18:55:02",
+      "checked_at": "2026-12-16 00:57:46",
+      "changed_at": "2026-12-16 00:57:46",
       "line_count": 406,
       "added": [
-        "2026年12月14日",
-        "外国為替市況（12月14日） [PDF 61KB]"
+        "2026年12月15日",
+        "外国為替市況（12月15日） [PDF 62KB]"
       ],
       "removed": [
-        "2026年12月 7日",
-        "外国為替市況（12月7日） [PDF 61KB]"
+        "2026年12月 8日",
+        "外国為替市況（12月8日） [PDF 62KB]"
       ]
     },
     {
@@ -49,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-14 18:55:02",
+      "checked_at": "2026-12-16 00:57:46",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-14 18:55:02",
+      "checked_at": "2026-12-16 00:57:46",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -67,31 +67,124 @@
       "name": "米SEC プレスリリース",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "note": "規則案・採択（HTMLは403のためRSS）",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-14 18:55:02",
-      "changed_at": "2026-12-12 20:46:29",
-      "line_count": 129
+      "checked_at": "2026-12-16 00:57:46",
+      "changed_at": "2026-12-16 00:57:46",
+      "line_count": 129,
+      "added": [
+        "60b74fee-1c67-4ae9-9f7a-ffc8c3d46455",
+        "Mon, 14 Dec 2026 11:45:00 -0500",
+        "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+        "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting suppo…",
+        "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+      ],
+      "removed": [
+        "SEC, FSA Hold Autumn Financial Regulatory Dialogue",
+        "The U.S. Securities and Exchange Commission (SEC) and the Financial Services Agency of Japan (FSA) convened the Autumn SEC-FSA Financial Regulatory Dialogue in …",
+        "Tue, 20 Oct 2026 08:51:00 -0400",
+        "ef7a94bf-a371-4220-949a-66298ffe9db7",
+        "https://www.sec.gov/newsroom/press-releases/2026-107-sec-fsa-hold-autumn-financial-regulatory-dialogue"
+      ]
     },
     {
       "name": "BIS FSI Briefs",
       "url": "https://www.bis.org/publications/",
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-14 18:55:02",
-      "changed_at": "2026-12-12 20:46:29",
-      "line_count": 3012
+      "checked_at": "2026-12-16 00:57:46",
+      "changed_at": "2026-12-16 00:57:46",
+      "line_count": 3013,
+      "added": [
+        "14 Dec 2026",
+        "15 Dec 2026",
+        "15 Dec 2026",
+        "BCBS (820)",
+        "BIS Working Paper (1414)",
+        "Bank for International Settlements (2875)",
+        "Current (304)",
+        "Damiano Sandri (19)",
+        "Displaying 1-10 of 5127",
+        "E31 (115)",
+        "E5 (46)",
+        "F13 (7)",
+        "F31 (114)",
+        "Fiorella De Fiore (23)",
+        "Francesco D'Acunto (2)",
+        "Francesco D'Acunto , Fiorella De Fiore , Damiano Sandri and Michael Weber",
+        "Frank Westermann (2)",
+        "G15 (135)",
+        "Implementation reports",
+        "Implementation reports (150)",
+        "Inflation, households, and central banks around the world",
+        "Juliana Robbert (2)",
+        "Juliana Robbert , Vladyslav Sushko and Frank Westermann",
+        "Macroeconomic analysis",
+        "Macroeconomic analysis (4)",
+        "Michael Weber (4)",
+        "No 1406",
+        "No 1407",
+        "Regulatory Consistency Assessment Programme (RCAP): Assessment of Basel III credit and operational risk weighted asset standards – Hong Kong SAR",
+        "Supervisory cooperation",
+        "Supervisory cooperation (77)",
+        "Vladyslav Sushko (32)",
+        "We use event study methodologies to study how trading volumes across currency pairs responded to the 2 April 2025 “Liberation Day” announcement and whether …",
+        "When a tariff announcement is not a trade shock: evidence from FX trading around the “Liberation Day”",
+        "Which facts about households’ inflation expectations are universal across countries and demographic groups? Using homogeneous survey data from 32,000 responde…"
+      ],
+      "removed": [
+        "04 Dec 2026",
+        "04 Dec 2026",
+        "AI firms’ FX borrowing",
+        "Adam Cap , Sebastian Doerr and Kumar Rishabh",
+        "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies; sma…",
+        "BCBS (819)",
+        "BIS Bulletin",
+        "BIS Quarterly Review, December 2026",
+        "BIS Working Paper (1412)",
+        "Bank for International Settlements (2873)",
+        "Borrowing dollars through the foreign exchange (FX) swap market carries a premium over borrowing them directly in money markets — the familiar deviation from …",
+        "Cara Bordier , Angelo Ranaldo and Andreas Schrimpf",
+        "Crisis management",
+        "Current (303)",
+        "Damiano Sandri (18)",
+        "Displaying 1-10 of 5124",
+        "E31 (114)",
+        "E5 (45)",
+        "F13 (6)",
+        "F31 (113)",
+        "Fiorella De Fiore (22)",
+        "Francesco D'Acunto (1)",
+        "Frank Westermann (1)",
+        "G15 (134)",
+        "Implementation reports (149)",
+        "Juliana Robbert (1)",
+        "Macroeconomic analysis (3)",
+        "Michael Weber (3)",
+        "No 1404",
+        "No 142",
+        "Supervisory cooperation (76)",
+        "The term structure of dollar funding",
+        "Vladyslav Sushko (31)"
+      ]
     },
     {
       "name": "米財務省 プレスリリース",
       "url": "https://home.treasury.gov/news/press-releases",
       "note": "GENIUS法の規則・為替報告",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-14 18:55:02",
-      "changed_at": "2026-12-11 20:27:47",
-      "line_count": 380
+      "checked_at": "2026-12-16 00:57:46",
+      "changed_at": "2026-12-16 00:57:46",
+      "line_count": 380,
+      "added": [
+        "December 15, 2026",
+        "Treasury Targets Enablers of Human Trafficking and Scam Compounds"
+      ],
+      "removed": [
+        "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime"
+      ]
     },
     {
       "name": "MAS メディアリリース",
@@ -99,12 +192,133 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-14 18:55:02",
+      "checked_at": "2026-12-16 00:57:46",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-16 00:57:46",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "December 15, 2026",
+        "Treasury Targets Enablers of Human Trafficking and Scam Compounds"
+      ],
+      "removed": [
+        "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime"
+      ]
+    },
+    {
+      "at": "2026-12-16 00:57:46",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "14 Dec 2026",
+        "15 Dec 2026",
+        "15 Dec 2026",
+        "BCBS (820)",
+        "BIS Working Paper (1414)",
+        "Bank for International Settlements (2875)",
+        "Current (304)",
+        "Damiano Sandri (19)",
+        "Displaying 1-10 of 5127",
+        "E31 (115)",
+        "E5 (46)",
+        "F13 (7)",
+        "F31 (114)",
+        "Fiorella De Fiore (23)",
+        "Francesco D'Acunto (2)",
+        "Francesco D'Acunto , Fiorella De Fiore , Damiano Sandri and Michael Weber",
+        "Frank Westermann (2)",
+        "G15 (135)",
+        "Implementation reports",
+        "Implementation reports (150)",
+        "Inflation, households, and central banks around the world",
+        "Juliana Robbert (2)",
+        "Juliana Robbert , Vladyslav Sushko and Frank Westermann",
+        "Macroeconomic analysis",
+        "Macroeconomic analysis (4)",
+        "Michael Weber (4)",
+        "No 1406",
+        "No 1407",
+        "Regulatory Consistency Assessment Programme (RCAP): Assessment of Basel III credit and operational risk weighted asset standards – Hong Kong SAR",
+        "Supervisory cooperation",
+        "Supervisory cooperation (77)",
+        "Vladyslav Sushko (32)",
+        "We use event study methodologies to study how trading volumes across currency pairs responded to the 2 April 2025 “Liberation Day” announcement and whether …",
+        "When a tariff announcement is not a trade shock: evidence from FX trading around the “Liberation Day”",
+        "Which facts about households’ inflation expectations are universal across countries and demographic groups? Using homogeneous survey data from 32,000 responde…"
+      ],
+      "removed": [
+        "04 Dec 2026",
+        "04 Dec 2026",
+        "AI firms’ FX borrowing",
+        "Adam Cap , Sebastian Doerr and Kumar Rishabh",
+        "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies; sma…",
+        "BCBS (819)",
+        "BIS Bulletin",
+        "BIS Quarterly Review, December 2026",
+        "BIS Working Paper (1412)",
+        "Bank for International Settlements (2873)",
+        "Borrowing dollars through the foreign exchange (FX) swap market carries a premium over borrowing them directly in money markets — the familiar deviation from …",
+        "Cara Bordier , Angelo Ranaldo and Andreas Schrimpf",
+        "Crisis management",
+        "Current (303)",
+        "Damiano Sandri (18)",
+        "Displaying 1-10 of 5124",
+        "E31 (114)",
+        "E5 (45)",
+        "F13 (6)",
+        "F31 (113)",
+        "Fiorella De Fiore (22)",
+        "Francesco D'Acunto (1)",
+        "Frank Westermann (1)",
+        "G15 (134)",
+        "Implementation reports (149)",
+        "Juliana Robbert (1)",
+        "Macroeconomic analysis (3)",
+        "Michael Weber (3)",
+        "No 1404",
+        "No 142",
+        "Supervisory cooperation (76)",
+        "The term structure of dollar funding",
+        "Vladyslav Sushko (31)"
+      ]
+    },
+    {
+      "at": "2026-12-16 00:57:46",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "60b74fee-1c67-4ae9-9f7a-ffc8c3d46455",
+        "Mon, 14 Dec 2026 11:45:00 -0500",
+        "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+        "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting suppo…",
+        "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+      ],
+      "removed": [
+        "SEC, FSA Hold Autumn Financial Regulatory Dialogue",
+        "The U.S. Securities and Exchange Commission (SEC) and the Financial Services Agency of Japan (FSA) convened the Autumn SEC-FSA Financial Regulatory Dialogue in …",
+        "Tue, 20 Oct 2026 08:51:00 -0400",
+        "ef7a94bf-a371-4220-949a-66298ffe9db7",
+        "https://www.sec.gov/newsroom/press-releases/2026-107-sec-fsa-hold-autumn-financial-regulatory-dialogue"
+      ]
+    },
+    {
+      "at": "2026-12-16 00:57:46",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月15日",
+        "外国為替市況（12月15日） [PDF 62KB]"
+      ],
+      "removed": [
+        "2026年12月 8日",
+        "外国為替市況（12月8日） [PDF 62KB]"
+      ]
+    },
     {
       "at": "2026-12-14 18:55:02",
       "name": "日銀 外国為替市況（日次一覧）",
@@ -4702,63 +4916,6 @@
         "令和８年９月18日",
         "金融事業者リスト（令和８年９月18日公表）、投資信託・外貨建保険の共通ＫＰＩに関する分析結果（令和８年３月末��…",
         "金融経済教育推進機構（J-FLEC）「家計の見える化検討会議」報告書の公表"
-      ]
-    },
-    {
-      "at": "2026-09-19 09:02:23",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月18日",
-        "外国為替市況（9月18日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年 9月11日",
-        "外国為替市況（9月11日） [PDF 61KB]"
-      ]
-    },
-    {
-      "at": "2026-09-18 09:00:35",
-      "name": "米財務省 プレスリリース",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "added": [
-        "Operation Economic Outcast Disrupts Digital Asset Exchange Enabling the Iranian Regime",
-        "September 17, 2026"
-      ],
-      "removed": [
-        "September 4, 2026",
-        "Treasury Severs Iranian Regime’s Financial Lifelines in Türkiye"
-      ]
-    },
-    {
-      "at": "2026-09-18 09:00:35",
-      "name": "米SEC プレスリリース",
-      "url": "https://www.sec.gov/news/pressreleases.rss",
-      "added": [
-        "29d9b3fa-0eed-432e-850c-0978c0f4c49b",
-        "SEC Issues “Innovation Exemption” to Facilitate the Trading of Tokenized NMS Stock and Request for Comment",
-        "The Securities and Exchange Commission today issued an order granting temporary, conditional exemptive relief to Tokenized Securities Venues each a “TSV” fr…",
-        "Thu, 17 Sep 2026 08:55:00 -0400",
-        "https://www.sec.gov/newsroom/press-releases/2026-90-sec-issues-innovation-exemption-facilitate-trading-tokenized-nms-stock-request-comment"
-      ],
-      "removed": [
-        "9e170181-d0ad-4ef0-b393-72cba97dd35e",
-        "SEC to Host Virtual Roundtable on Modernizing IPOs and Expanding Access to Public Markets",
-        "The Securities and Exchange Commission’s\u0026nbsp;Office of the Advocate for Small Business Capital Formation\u0026nbsp;and the\u0026nbsp;Division of Corporation Finance\u0026nb…",
-        "Wed, 08 Jul 2026 13:54:26 -0400",
-        "https://www.sec.gov/newsroom/press-releases/2026-65-sec-host-virtual-roundtable-modernizing-ipos-expanding-access-public-markets"
-      ]
-    },
-    {
-      "at": "2026-09-18 09:00:35",
-      "name": "金融庁 報道発表",
-      "url": "https://www.fsa.go.jp/news/index.html",
-      "added": [
-        "ベースフード（株）株式外２銘柄に係る相場操縦に対する課徴金納付命令の決定",
-        "令和８年９月17日",
-        "公開買付け等に係る株式発行者役員からの情報受領者による（株）グッドスピード株式に係る内部者取引に対する課徴�…",
-        "（株）Ｉ－ｎｅにおける有価証券報告書の不記載に対する課徴金納付命令の決定",
-        "ＥＮＥＣＨＡＮＧＥ（株）における四半期報告書等の虚偽記載に対する課徴金納付命令の決定"
       ]
     }
   ]
