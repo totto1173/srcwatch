@@ -1,8 +1,8 @@
 {
   "https://home.treasury.gov/news/press-releases": {
-    "hash": "5a980d8db09634f7f69a33dd648c8b072846e38c8c5890025c3cca3a58b32731",
-    "checked_at": "2026-12-16 00:57:46",
-    "changed_at": "2026-12-16 00:57:46",
+    "hash": "660e6b2b677888444d6ad7bb1a62ef0cb6a60965929400053e1614b20dd6a255",
+    "checked_at": "2026-12-16 18:44:32",
+    "changed_at": "2026-12-16 18:44:32",
     "lines": [
       "Press Releases | U.S. Department of the Treasury",
       "Skip to main content",
@@ -306,6 +306,11 @@
       "Press Contacts",
       "Press Releases",
       "December 15, 2026",
+      "Readouts",
+      "READOUT: Secretary Bessent’s Meeting with Argentina Minister of Economy Luis Caputo",
+      "December 15, 2026",
+      "Treasury International Capital Data for October",
+      "December 15, 2026",
       "Treasury Targets Enablers of Human Trafficking and Scam Compounds",
       "December 10, 2026",
       "Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report",
@@ -322,11 +327,6 @@
       "Treasury Announces Fourth Round of Sanctions Modernization Actions",
       "December 4, 2026",
       "The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities",
-      "December 3, 2026",
-      "Readouts",
-      "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama",
-      "December 2, 2026",
-      "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
       "Pagination",
       "Current page 1",
       "Page 2",
@@ -388,9 +388,9 @@
     "status": 200
   },
   "https://www.bis.org/publications/": {
-    "hash": "c96c9649ef35b57e4e1a4101ca664db8bb14cc2b3dcb6258f0bf97e15a53e66e",
-    "checked_at": "2026-12-16 00:57:46",
-    "changed_at": "2026-12-16 00:57:46",
+    "hash": "f95894c7cbcac9325f9e81b010fa4e6830adb50e884ba56841f6f849c598af01",
+    "checked_at": "2026-12-16 18:44:32",
+    "changed_at": "2026-12-16 18:44:32",
     "lines": [
       "Publications | Bank for International Settlements",
       "Skip to main content",
@@ -3304,6 +3304,11 @@
       "Technological innovation (1)",
       "Displaying 1-10 of 5127",
       "Publication",
+      "Implementation reports",
+      "15 Dec 2026",
+      "Regulatory Consistency Assessment Programme (RCAP): Assessment of Basel III credit and operational risk weighted asset standards – Hong Kong SAR",
+      "Supervisory cooperation",
+      "Publication",
       "BIS Working Paper",
       "No 1407",
       "15 Dec 2026",
@@ -3312,11 +3317,6 @@
       "Authors:",
       "Francesco D'Acunto , Fiorella De Fiore , Damiano Sandri and Michael Weber",
       "Macroeconomic analysis",
-      "Publication",
-      "Implementation reports",
-      "15 Dec 2026",
-      "Regulatory Consistency Assessment Programme (RCAP): Assessment of Basel III credit and operational risk weighted asset standards – Hong Kong SAR",
-      "Supervisory cooperation",
       "Publication",
       "BIS Working Paper",
       "No 1406",
@@ -3410,7 +3410,7 @@
   },
   "https://www.boj.or.jp/mopo/mpmdeci/index.htm": {
     "hash": "602b4d245e765c49a9f314b7449e86e3fca98d29835f8c2b38770158fe4569f9",
-    "checked_at": "2026-12-16 00:57:46",
+    "checked_at": "2026-12-16 18:44:32",
     "changed_at": "2026-11-03 12:23:26",
     "lines": [
       "金融政策に関する決定事項等 : 日本銀行 Bank of Japan",
@@ -3678,9 +3678,9 @@
     "status": 200
   },
   "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm": {
-    "hash": "83a15f6ad648c64cf47df0b9b955aa4e3f9da68754bf7b9a893c36722efba266",
-    "checked_at": "2026-12-16 00:57:46",
-    "changed_at": "2026-12-16 00:57:46",
+    "hash": "c236ff56bdd61ea84d04ff3f0a0b625519838127fc60134c6267d535bab3b248",
+    "checked_at": "2026-12-16 18:44:32",
+    "changed_at": "2026-12-16 18:44:32",
     "lines": [
       "外国為替市況（日次） : 日本銀行 Bank of Japan",
       "このページの本文へ移動",
@@ -3930,6 +3930,8 @@
       "表 公表データ",
       "掲載日",
       "データ",
+      "2026年12月16日",
+      "外国為替市況（12月16日） [PDF 61KB]",
       "2026年12月15日",
       "外国為替市況（12月15日） [PDF 62KB]",
       "2026年12月14日",
@@ -3938,8 +3940,6 @@
       "外国為替市況（12月11日） [PDF 61KB]",
       "2026年12月10日",
       "外国為替市況（12月10日） [PDF 61KB]",
-      "2026年12月 9日",
-      "外国為替市況（12月9日） [PDF 61KB]",
       "外国為替市況（日次）一覧",
       "参考計数（東京外為市場における取引状況）",
       "表 参考計数（東京外為市場における取引状況）",
@@ -4093,7 +4093,7 @@
   },
   "https://www.fsa.go.jp/news/index.html": {
     "hash": "ee8109996ad8737721659c7a88f1aa97b730a0348cea80a719087d6e7430e7ee",
-    "checked_at": "2026-12-16 00:57:46",
+    "checked_at": "2026-12-16 18:44:32",
     "changed_at": "2026-10-01 10:09:57",
     "lines": [
       "--\u003e",
@@ -4405,14 +4405,14 @@
   },
   "https://www.mas.gov.sg/news": {
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "checked_at": "2026-12-16 00:57:46",
+    "checked_at": "2026-12-16 18:44:32",
     "changed_at": "2026-09-07 16:35:42",
     "lines": null,
     "status": 200
   },
   "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html": {
     "hash": "45936cf71cf1d004d4cb8b39fe4a6bc077340e38758ed2517d819b3ef5da8749",
-    "checked_at": "2026-12-16 00:57:46",
+    "checked_at": "2026-12-16 18:44:32",
     "changed_at": "2026-12-01 19:31:03",
     "lines": [
       "﻿",
@@ -4539,7 +4539,7 @@
   },
   "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/index.htm": {
     "hash": "163e36b901c4ed9487ff867030147a06d0f4cd5f1719cf44d77d5b2a2cb538da",
-    "checked_at": "2026-12-16 00:57:46",
+    "checked_at": "2026-12-16 18:44:32",
     "changed_at": "2026-12-07 12:10:11",
     "lines": [
       "﻿",
@@ -4669,14 +4669,19 @@
     "status": 200
   },
   "https://www.sec.gov/news/pressreleases.rss": {
-    "hash": "62cd7b2667a43adc0ffa7694f0ff666ec0dcf6848738737ad6c25f34555287d6",
-    "checked_at": "2026-12-16 00:57:46",
-    "changed_at": "2026-12-16 00:57:46",
+    "hash": "481b38680ae6307a86bfcbca765ca930e38b9ad9e75664d1ef9267e4ce50ab12",
+    "checked_at": "2026-12-16 18:44:32",
+    "changed_at": "2026-12-16 18:44:32",
     "lines": [
       "Press Releases",
       "https://www.sec.gov/",
       "Official announcements highlighting recent actions taken by the SEC and other newsworthy information.",
       "en",
+      "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
+      "Tue, 15 Dec 2026 13:00:14 -0500",
+      "5377967a-c019-4caa-80c8-8dfc661b2b86",
       "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
       "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
       "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
@@ -4796,12 +4801,7 @@
       "https://www.sec.gov/newsroom/press-releases/2026-109-sec-announces-fiscal-year-2027-examination-priorities",
       "The Securities and Exchange Commission today announced the Division of Examinations’ Fiscal Year 2027 examination priorities. The annual report identifies key areas of focus as the Division carries out its mission to promote compliance, prevent fraud,…",
       "Fri, 23 Oct 2026 10:10:00 -0400",
-      "131a2c47-83da-4baf-9d99-1ae02a0232a3",
-      "SEC and AMF Announce Supervisory MOU To Enhance Cooperation for Investment Advisers and Investment Service Providers",
-      "https://www.sec.gov/newsroom/press-releases/2026-108-sec-amf-announce-supervisory-mou-enhance-cooperation-investment-advisers-investment-service",
-      "The U.S. Securities and Exchange Commission (SEC) and the French Autorité des Marchés Financiers (AMF) announced that they have entered into a Memorandum of Understanding (MOU) designed to facilitate consultation and information-sharing in the…",
-      "Tue, 20 Oct 2026 09:25:16 -0400",
-      "44a0baea-4550-40e0-a829-123bea4072d6"
+      "131a2c47-83da-4baf-9d99-1ae02a0232a3"
     ],
     "status": 200
   }

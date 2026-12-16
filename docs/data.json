@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 00:57:46",
+  "generated_at": "2026-12-16 18:44:32",
   "summary": {
     "changed": 4,
     "same": 5
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-16 00:57:46",
+      "checked_at": "2026-12-16 18:44:32",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-16 00:57:46",
+      "checked_at": "2026-12-16 18:44:32",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -31,16 +31,16 @@
       "note": "毎営業日・17時レート",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-16 00:57:46",
-      "changed_at": "2026-12-16 00:57:46",
+      "checked_at": "2026-12-16 18:44:32",
+      "changed_at": "2026-12-16 18:44:32",
       "line_count": 406,
       "added": [
-        "2026年12月15日",
-        "外国為替市況（12月15日） [PDF 62KB]"
+        "2026年12月16日",
+        "外国為替市況（12月16日） [PDF 61KB]"
       ],
       "removed": [
-        "2026年12月 8日",
-        "外国為替市況（12月8日） [PDF 62KB]"
+        "2026年12月 9日",
+        "外国為替市況（12月9日） [PDF 61KB]"
       ]
     },
     {
@@ -49,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-16 00:57:46",
+      "checked_at": "2026-12-16 18:44:32",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-16 00:57:46",
+      "checked_at": "2026-12-16 18:44:32",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -69,22 +69,22 @@
       "note": "規則案・採択（HTMLは403のためRSS）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-16 00:57:46",
-      "changed_at": "2026-12-16 00:57:46",
+      "checked_at": "2026-12-16 18:44:32",
+      "changed_at": "2026-12-16 18:44:32",
       "line_count": 129,
       "added": [
-        "60b74fee-1c67-4ae9-9f7a-ffc8c3d46455",
-        "Mon, 14 Dec 2026 11:45:00 -0500",
-        "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
-        "The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting suppo…",
-        "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+        "5377967a-c019-4caa-80c8-8dfc661b2b86",
+        "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission …",
+        "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+        "Tue, 15 Dec 2026 13:00:14 -0500",
+        "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
       ],
       "removed": [
-        "SEC, FSA Hold Autumn Financial Regulatory Dialogue",
-        "The U.S. Securities and Exchange Commission (SEC) and the Financial Services Agency of Japan (FSA) convened the Autumn SEC-FSA Financial Regulatory Dialogue in …",
-        "Tue, 20 Oct 2026 08:51:00 -0400",
-        "ef7a94bf-a371-4220-949a-66298ffe9db7",
-        "https://www.sec.gov/newsroom/press-releases/2026-107-sec-fsa-hold-autumn-financial-regulatory-dialogue"
+        "44a0baea-4550-40e0-a829-123bea4072d6",
+        "SEC and AMF Announce Supervisory MOU To Enhance Cooperation for Investment Advisers and Investment Service Providers",
+        "The U.S. Securities and Exchange Commission (SEC) and the French Autorité des Marchés Financiers (AMF) announced that they have entered into a Memorandum of U…",
+        "Tue, 20 Oct 2026 09:25:16 -0400",
+        "https://www.sec.gov/newsroom/press-releases/2026-108-sec-amf-announce-supervisory-mou-enhance-cooperation-investment-advisers-investment-service"
       ]
     },
     {
@@ -93,81 +93,9 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-16 00:57:46",
-      "changed_at": "2026-12-16 00:57:46",
-      "line_count": 3013,
-      "added": [
-        "14 Dec 2026",
-        "15 Dec 2026",
-        "15 Dec 2026",
-        "BCBS (820)",
-        "BIS Working Paper (1414)",
-        "Bank for International Settlements (2875)",
-        "Current (304)",
-        "Damiano Sandri (19)",
-        "Displaying 1-10 of 5127",
-        "E31 (115)",
-        "E5 (46)",
-        "F13 (7)",
-        "F31 (114)",
-        "Fiorella De Fiore (23)",
-        "Francesco D'Acunto (2)",
-        "Francesco D'Acunto , Fiorella De Fiore , Damiano Sandri and Michael Weber",
-        "Frank Westermann (2)",
-        "G15 (135)",
-        "Implementation reports",
-        "Implementation reports (150)",
-        "Inflation, households, and central banks around the world",
-        "Juliana Robbert (2)",
-        "Juliana Robbert , Vladyslav Sushko and Frank Westermann",
-        "Macroeconomic analysis",
-        "Macroeconomic analysis (4)",
-        "Michael Weber (4)",
-        "No 1406",
-        "No 1407",
-        "Regulatory Consistency Assessment Programme (RCAP): Assessment of Basel III credit and operational risk weighted asset standards – Hong Kong SAR",
-        "Supervisory cooperation",
-        "Supervisory cooperation (77)",
-        "Vladyslav Sushko (32)",
-        "We use event study methodologies to study how trading volumes across currency pairs responded to the 2 April 2025 “Liberation Day” announcement and whether …",
-        "When a tariff announcement is not a trade shock: evidence from FX trading around the “Liberation Day”",
-        "Which facts about households’ inflation expectations are universal across countries and demographic groups? Using homogeneous survey data from 32,000 responde…"
-      ],
-      "removed": [
-        "04 Dec 2026",
-        "04 Dec 2026",
-        "AI firms’ FX borrowing",
-        "Adam Cap , Sebastian Doerr and Kumar Rishabh",
-        "Artificial intelligence (AI) firms are rapidly expanding their foreign currency (FX) borrowing; larger firms increasingly issue bonds in several currencies; sma…",
-        "BCBS (819)",
-        "BIS Bulletin",
-        "BIS Quarterly Review, December 2026",
-        "BIS Working Paper (1412)",
-        "Bank for International Settlements (2873)",
-        "Borrowing dollars through the foreign exchange (FX) swap market carries a premium over borrowing them directly in money markets — the familiar deviation from …",
-        "Cara Bordier , Angelo Ranaldo and Andreas Schrimpf",
-        "Crisis management",
-        "Current (303)",
-        "Damiano Sandri (18)",
-        "Displaying 1-10 of 5124",
-        "E31 (114)",
-        "E5 (45)",
-        "F13 (6)",
-        "F31 (113)",
-        "Fiorella De Fiore (22)",
-        "Francesco D'Acunto (1)",
-        "Frank Westermann (1)",
-        "G15 (134)",
-        "Implementation reports (149)",
-        "Juliana Robbert (1)",
-        "Macroeconomic analysis (3)",
-        "Michael Weber (3)",
-        "No 1404",
-        "No 142",
-        "Supervisory cooperation (76)",
-        "The term structure of dollar funding",
-        "Vladyslav Sushko (31)"
-      ]
+      "checked_at": "2026-12-16 18:44:32",
+      "changed_at": "2026-12-16 18:44:32",
+      "line_count": 3013
     },
     {
       "name": "米財務省 プレスリリース",
@@ -175,15 +103,18 @@
       "note": "GENIUS法の規則・為替報告",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-16 00:57:46",
-      "changed_at": "2026-12-16 00:57:46",
+      "checked_at": "2026-12-16 18:44:32",
+      "changed_at": "2026-12-16 18:44:32",
       "line_count": 380,
       "added": [
-        "December 15, 2026",
-        "Treasury Targets Enablers of Human Trafficking and Scam Compounds"
+        "READOUT: Secretary Bessent’s Meeting with Argentina Minister of Economy Luis Caputo",
+        "Treasury International Capital Data for October"
       ],
       "removed": [
-        "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime"
+        "December 2, 2026",
+        "December 3, 2026",
+        "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+        "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama"
       ]
     },
     {
@@ -192,12 +123,64 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-16 00:57:46",
+      "checked_at": "2026-12-16 18:44:32",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-16 18:44:32",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "READOUT: Secretary Bessent’s Meeting with Argentina Minister of Economy Luis Caputo",
+        "Treasury International Capital Data for October"
+      ],
+      "removed": [
+        "December 2, 2026",
+        "December 3, 2026",
+        "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
+        "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama"
+      ]
+    },
+    {
+      "at": "2026-12-16 18:44:32",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/"
+    },
+    {
+      "at": "2026-12-16 18:44:32",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "5377967a-c019-4caa-80c8-8dfc661b2b86",
+        "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission …",
+        "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+        "Tue, 15 Dec 2026 13:00:14 -0500",
+        "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
+      ],
+      "removed": [
+        "44a0baea-4550-40e0-a829-123bea4072d6",
+        "SEC and AMF Announce Supervisory MOU To Enhance Cooperation for Investment Advisers and Investment Service Providers",
+        "The U.S. Securities and Exchange Commission (SEC) and the French Autorité des Marchés Financiers (AMF) announced that they have entered into a Memorandum of U…",
+        "Tue, 20 Oct 2026 09:25:16 -0400",
+        "https://www.sec.gov/newsroom/press-releases/2026-108-sec-amf-announce-supervisory-mou-enhance-cooperation-investment-advisers-investment-service"
+      ]
+    },
+    {
+      "at": "2026-12-16 18:44:32",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月16日",
+        "外国為替市況（12月16日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年12月 9日",
+        "外国為替市況（12月9日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-16 00:57:46",
       "name": "米財務省 プレスリリース",
@@ -4829,93 +4812,6 @@
       "removed": [
         "September 8, 2026",
         "Treasury Grounds Iranian Airlines with Sweeping Sanctions Action"
-      ]
-    },
-    {
-      "at": "2026-09-23 09:11:32",
-      "name": "米SEC プレスリリース",
-      "url": "https://www.sec.gov/news/pressreleases.rss",
-      "added": [
-        "18593a6f-56eb-420e-9422-c536d03eaae1",
-        "SEC Censures OTC Link LLC for Repeated Compliance Failures Related to Regulation SCI",
-        "The Securities and Exchange Commission today censured New York-based broker dealer OTC Link LLC and ordered it to pay a $575,000 civil penalty for longstanding …",
-        "Tue, 22 Sep 2026 12:41:11 -0400",
-        "https://www.sec.gov/newsroom/press-releases/2026-91-sec-censures-otc-link-llc-repeated-compliance-failures-related-regulation-sci"
-      ],
-      "removed": [
-        "Fri, 10 Jul 2026 12:00:32 -0400",
-        "SEC Office of Municipal Securities Updates FAQs for Registration of Municipal Advisors",
-        "The Securities and Exchange Commission’s Office of Municipal Securities today announced it has updated its Registration of Municipal Advisors FAQs webpage to …",
-        "c7c7a4d6-a90a-42e7-b0f3-4854c15efe00",
-        "https://www.sec.gov/newsroom/press-releases/2026-66-sec-office-municipal-securities-updates-faqs-registration-municipal-advisors"
-      ]
-    },
-    {
-      "at": "2026-09-19 09:02:23",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "17 Sep 2026",
-        "Author:",
-        "BIS Working Paper (1386)",
-        "Bank for International Settlements (2842)",
-        "Displaying 1-10 of 4975",
-        "E23 (12)",
-        "E24 (15)",
-        "E31 (109)",
-        "E32 (89)",
-        "E52 (254)",
-        "Enisse Kharroubi",
-        "Enisse Kharroubi (33)",
-        "J64 (5)",
-        "Maritime chokepoints and the global economy: evidence from the Strait of Hormuz",
-        "No 1378",
-        "The conflict in the Middle East and the subsequent disruption of traffic in the Strait of Hormuz have triggered an unprecedented shock to the global economy. Us…"
-      ],
-      "removed": [
-        "09 Sep 2026",
-        "BIS Working Paper (1385)",
-        "Bank for International Settlements (2841)",
-        "Banking",
-        "Displaying 1-10 of 4974",
-        "E23 (11)",
-        "E24 (14)",
-        "E31 (108)",
-        "E32 (88)",
-        "E52 (253)",
-        "Enisse Kharroubi (32)",
-        "FSI Occasional Papers",
-        "Frontier artificial intelligence (AI) models are a game changer in the cyber threat landscape. Unlike earlier generations of AI models, they can autonomously id…",
-        "Insurance",
-        "J64 (4)",
-        "Juan Carlos Crisanto , Adrien Currat and Jeffery Yong",
-        "No 28",
-        "Operational resilience",
-        "When machines attack: frontier AI cyber threats and policy responses in the financial sector"
-      ]
-    },
-    {
-      "at": "2026-09-19 09:02:23",
-      "name": "米SEC プレスリリース",
-      "url": "https://www.sec.gov/news/pressreleases.rss",
-      "added": [
-        "The SEC is taking a significant step forward, within its statutory authority, to bring America’s capital markets into the digital age by facilitating onchain …"
-      ],
-      "removed": [
-        "The Securities and Exchange Commission today issued an order granting temporary, conditional exemptive relief to Tokenized Securities Venues each a “TSV” fr…"
-      ]
-    },
-    {
-      "at": "2026-09-19 09:02:23",
-      "name": "金融庁 報道発表",
-      "url": "https://www.fsa.go.jp/news/index.html",
-      "added": [
-        "「主要行等向けの総合的な監督指針」等の一部改正（案）に対するパブリックコメントの結果等の公表",
-        "「投資信託及び投資法人に関する法律施行規則の一部を改正する内閣府令」の公布及びパブリックコメントの結果の公�…",
-        "人事異動（令和８年９月17日付幹部名簿の更新）の公表",
-        "令和８年９月18日",
-        "金融事業者リスト（令和８年９月18日公表）、投資信託・外貨建保険の共通ＫＰＩに関する分析結果（令和８年３月末��…",
-        "金融経済教育推進機構（J-FLEC）「家計の見える化検討会議」報告書の公表"
       ]
     }
   ]
