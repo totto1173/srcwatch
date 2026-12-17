@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16 18:44:32",
+  "generated_at": "2026-12-17 11:07:22",
   "summary": {
-    "changed": 4,
-    "same": 5
+    "changed": 3,
+    "same": 6
   },
   "items": [
     {
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-16 18:44:32",
+      "checked_at": "2026-12-17 11:07:22",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-16 18:44:32",
+      "checked_at": "2026-12-17 11:07:22",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -29,19 +29,11 @@
       "name": "日銀 外国為替市況（日次一覧）",
       "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
       "note": "毎営業日・17時レート",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-16 18:44:32",
+      "checked_at": "2026-12-17 11:07:22",
       "changed_at": "2026-12-16 18:44:32",
-      "line_count": 406,
-      "added": [
-        "2026年12月16日",
-        "外国為替市況（12月16日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年12月 9日",
-        "外国為替市況（12月9日） [PDF 61KB]"
-      ]
+      "line_count": 406
     },
     {
       "name": "日銀 金融政策決定会合",
@@ -49,7 +41,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-16 18:44:32",
+      "checked_at": "2026-12-17 11:07:22",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +51,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-16 18:44:32",
+      "checked_at": "2026-12-17 11:07:22",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -69,22 +61,22 @@
       "note": "規則案・採択（HTMLは403のためRSS）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-16 18:44:32",
-      "changed_at": "2026-12-16 18:44:32",
+      "checked_at": "2026-12-17 11:07:22",
+      "changed_at": "2026-12-17 11:07:22",
       "line_count": 129,
       "added": [
-        "5377967a-c019-4caa-80c8-8dfc661b2b86",
-        "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission …",
-        "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
-        "Tue, 15 Dec 2026 13:00:14 -0500",
-        "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
+        "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+        "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose sign…",
+        "Wed, 16 Dec 2026 09:30:24 -0500",
+        "b5ce61d0-63af-4ec1-ab36-2c25ff324668",
+        "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
       ],
       "removed": [
-        "44a0baea-4550-40e0-a829-123bea4072d6",
-        "SEC and AMF Announce Supervisory MOU To Enhance Cooperation for Investment Advisers and Investment Service Providers",
-        "The U.S. Securities and Exchange Commission (SEC) and the French Autorité des Marchés Financiers (AMF) announced that they have entered into a Memorandum of U…",
-        "Tue, 20 Oct 2026 09:25:16 -0400",
-        "https://www.sec.gov/newsroom/press-releases/2026-108-sec-amf-announce-supervisory-mou-enhance-cooperation-investment-advisers-investment-service"
+        "131a2c47-83da-4baf-9d99-1ae02a0232a3",
+        "Fri, 23 Oct 2026 10:10:00 -0400",
+        "SEC Announces Fiscal Year 2027 Examination Priorities",
+        "The Securities and Exchange Commission today announced the Division of Examinations’ Fiscal Year 2027 examination priorities. The annual report identifies key…",
+        "https://www.sec.gov/newsroom/press-releases/2026-109-sec-announces-fiscal-year-2027-examination-priorities"
       ]
     },
     {
@@ -93,9 +85,34 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-16 18:44:32",
-      "changed_at": "2026-12-16 18:44:32",
-      "line_count": 3013
+      "checked_at": "2026-12-17 11:07:22",
+      "changed_at": "2026-12-17 11:07:22",
+      "line_count": 3015,
+      "added": [
+        "16 Dec 2026",
+        "AI debt is widely dispersed: banks and private credit funds hold an estimated 30%, insurers 18%, investment funds 16% and other investors about a fifth – yet …",
+        "BIS Bulletin",
+        "BIS Bulletin (143)",
+        "Bank for International Settlements (2876)",
+        "Christian Schmieder (14)",
+        "Displaying 1-10 of 5128",
+        "No 143",
+        "Tomas Stastny (3)",
+        "Ulf Lewrick (28)",
+        "Ulf Lewrick , Christian Schmieder and Tomas Stastny",
+        "Who is funding the AI build-out and who bears the risk?"
+      ],
+      "removed": [
+        "BIS Bulletin (142)",
+        "Bank for International Settlements (2875)",
+        "Christian Schmieder (13)",
+        "Claudia Bruschi , Francesco D’Acunto , Fiorella De Fiore , Damiano Sandri and Michael Weber",
+        "Displaying 1-10 of 5127",
+        "Households’ views on digital innovation",
+        "New global survey results reveal how households perceive AI and stablecoins, including their expected economic effects, opportunities, risks and regulation.",
+        "Tomas Stastny (2)",
+        "Ulf Lewrick (27)"
+      ]
     },
     {
       "name": "米財務省 プレスリリース",
@@ -103,18 +120,28 @@
       "note": "GENIUS法の規則・為替報告",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-16 18:44:32",
-      "changed_at": "2026-12-16 18:44:32",
-      "line_count": 380,
+      "checked_at": "2026-12-17 11:07:22",
+      "changed_at": "2026-12-17 11:07:22",
+      "line_count": 381,
       "added": [
-        "READOUT: Secretary Bessent’s Meeting with Argentina Minister of Economy Luis Caputo",
-        "Treasury International Capital Data for October"
+        "December 16, 2026",
+        "December 16, 2026",
+        "December 16, 2026",
+        "December 16, 2026",
+        "READOUT: Secretary Bessent’s Meeting with French President Emmanuel Macron",
+        "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
+        "Treasury Announces Draft IRA Provider Criteria For TrumpIRA.gov",
+        "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States"
       ],
       "removed": [
-        "December 2, 2026",
-        "December 3, 2026",
-        "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
-        "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama"
+        "December 4, 2026",
+        "December 7, 2026",
+        "December 8, 2026",
+        "December 8, 2026",
+        "Operation Economic Outcast Targets Major Oil Network",
+        "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast",
+        "The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities",
+        "Treasury Announces Fourth Round of Sanctions Modernization Actions"
       ]
     },
     {
@@ -123,12 +150,86 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-16 18:44:32",
+      "checked_at": "2026-12-17 11:07:22",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-17 11:07:22",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "December 16, 2026",
+        "December 16, 2026",
+        "December 16, 2026",
+        "December 16, 2026",
+        "READOUT: Secretary Bessent’s Meeting with French President Emmanuel Macron",
+        "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
+        "Treasury Announces Draft IRA Provider Criteria For TrumpIRA.gov",
+        "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States"
+      ],
+      "removed": [
+        "December 4, 2026",
+        "December 7, 2026",
+        "December 8, 2026",
+        "December 8, 2026",
+        "Operation Economic Outcast Targets Major Oil Network",
+        "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast",
+        "The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities",
+        "Treasury Announces Fourth Round of Sanctions Modernization Actions"
+      ]
+    },
+    {
+      "at": "2026-12-17 11:07:22",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "16 Dec 2026",
+        "AI debt is widely dispersed: banks and private credit funds hold an estimated 30%, insurers 18%, investment funds 16% and other investors about a fifth – yet …",
+        "BIS Bulletin",
+        "BIS Bulletin (143)",
+        "Bank for International Settlements (2876)",
+        "Christian Schmieder (14)",
+        "Displaying 1-10 of 5128",
+        "No 143",
+        "Tomas Stastny (3)",
+        "Ulf Lewrick (28)",
+        "Ulf Lewrick , Christian Schmieder and Tomas Stastny",
+        "Who is funding the AI build-out and who bears the risk?"
+      ],
+      "removed": [
+        "BIS Bulletin (142)",
+        "Bank for International Settlements (2875)",
+        "Christian Schmieder (13)",
+        "Claudia Bruschi , Francesco D’Acunto , Fiorella De Fiore , Damiano Sandri and Michael Weber",
+        "Displaying 1-10 of 5127",
+        "Households’ views on digital innovation",
+        "New global survey results reveal how households perceive AI and stablecoins, including their expected economic effects, opportunities, risks and regulation.",
+        "Tomas Stastny (2)",
+        "Ulf Lewrick (27)"
+      ]
+    },
+    {
+      "at": "2026-12-17 11:07:22",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+        "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose sign…",
+        "Wed, 16 Dec 2026 09:30:24 -0500",
+        "b5ce61d0-63af-4ec1-ab36-2c25ff324668",
+        "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
+      ],
+      "removed": [
+        "131a2c47-83da-4baf-9d99-1ae02a0232a3",
+        "Fri, 23 Oct 2026 10:10:00 -0400",
+        "SEC Announces Fiscal Year 2027 Examination Priorities",
+        "The Securities and Exchange Commission today announced the Division of Examinations’ Fiscal Year 2027 examination priorities. The annual report identifies key…",
+        "https://www.sec.gov/newsroom/press-releases/2026-109-sec-announces-fiscal-year-2027-examination-priorities"
+      ]
+    },
     {
       "at": "2026-12-16 18:44:32",
       "name": "米財務省 プレスリリース",
@@ -4712,106 +4813,6 @@
       "removed": [
         "2026年 9月14日",
         "外国為替市況（9月14日） [PDF 61KB]"
-      ]
-    },
-    {
-      "at": "2026-09-24 09:20:40",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "23 Sep 2026",
-        "23 Sep 2026",
-        "Annual Report (90)",
-        "BCBS (802)",
-        "BIS Working Paper (1387)",
-        "Bank for International Settlements (2844)",
-        "Basel III monitoring report",
-        "CCA report (6)",
-        "Conference Paper (10)",
-        "Displaying 1-10 of 5042",
-        "F1 (7)",
-        "F3 (31)",
-        "F4 (20)",
-        "G15 (129)",
-        "IFC Annual Report (14)",
-        "Kristin J Forbes (2)",
-        "Marjorie Santos (3)",
-        "No 1379",
-        "QIS",
-        "QIS (48)",
-        "Stefan Avdjiev (37)",
-        "Stefan Avdjiev , Kristin J Forbes , Tsvetelina Nenova and Marjorie Santos",
-        "Superseded (222)",
-        "This paper analyses the evolution and drivers of the stock of global imbalances in order to assess associated vulnerabilities and potential adjustment scenarios…",
-        "This report summarises the results of the Basel III monitoring exercise as of 31 December 2025.",
-        "Tsvetelina Nenova (3)",
-        "Unraveling the cobweb of global imbalances: drivers, vulnerabilities, and adjustment scenarios"
-      ],
-      "removed": [
-        "Annual Report (27)",
-        "BCBS (801)",
-        "BIS Working Paper (1386)",
-        "Bank for International Settlements (2842)",
-        "CCA report (5)",
-        "Central banks have increased mentions of core inflation and the variety of its metrics to better gauge underlying price pressures.",
-        "Conference Paper (9)",
-        "Core inflation communication in practice",
-        "Displaying 1-10 of 4975",
-        "Eduardo Amaral , Alejandrina Salcedo , Ilhyock Shim and Mark Wynne",
-        "F1 (6)",
-        "F3 (30)",
-        "F4 (19)",
-        "G15 (128)",
-        "IFC Annual Report (13)",
-        "Kristin J Forbes (1)",
-        "Marjorie Santos (2)",
-        "QIS (47)",
-        "Stefan Avdjiev (36)",
-        "Superseded (221)",
-        "Tsvetelina Nenova (2)",
-        "Yields climb, yet risk appetite holds firm"
-      ]
-    },
-    {
-      "at": "2026-09-24 09:20:40",
-      "name": "米SEC プレスリリース",
-      "url": "https://www.sec.gov/news/pressreleases.rss",
-      "added": [
-        "6cc659ac-93f2-4e3b-87d1-ebfbb4f2421f",
-        "SEC Charges South Florida Resident and His Company for Alleged Investment Scheme Defrauding Law Enforcement",
-        "SEC Publishes Updated Market Statistics, Highlighting Increase in IPOs and Proceeds Raised",
-        "The Securities and Exchange Commission today charged CMI Capital LLC and its founder and manager, Michael D. Williams, for an alleged fraudulent investment sche…",
-        "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segme…",
-        "Wed, 23 Sep 2026 12:00:00 -0400",
-        "Wed, 23 Sep 2026 14:27:00 -0400",
-        "fb47e924-a7a1-41a4-92c3-a177cb83af75",
-        "https://www.sec.gov/newsroom/press-releases/2026-92-sec-charges-south-florida-resident-his-company-alleged-investment-scheme-defrauding-law-enforcement",
-        "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised"
-      ],
-      "removed": [
-        "1cba3a68-748d-4949-a422-89805543be57",
-        "SEC Announces Departure of Principal Deputy Director of Enforcement Sam Waldon",
-        "SEC Proposes New E-Delivery Approach to Make Information More Readily Accessible and Useful for Investors",
-        "The Securities and Exchange Commission today announced that Sam Waldon, Principal Deputy Director of the Division of Enforcement, will depart the agency on July…",
-        "The Securities and Exchange Commission today\u0026nbsp;proposed Regulation E-Delivery, a new rule that would expand the ability of issuers, broker-dealers, investmen…",
-        "Thu, 16 Jul 2026 08:57:00 -0400",
-        "Wed, 22 Jul 2026 09:45:25 -0400",
-        "faef21cd-fd8b-472b-95f2-7559ed5be292",
-        "https://www.sec.gov/newsroom/press-releases/2026-67-sec-proposes-new-e-delivery-approach-make-information-more-readily-accessible-useful-investors",
-        "https://www.sec.gov/newsroom/press-releases/2026-68-sec-announces-departure-principal-deputy-director-enforcement-sam-waldon"
-      ]
-    },
-    {
-      "at": "2026-09-23 09:11:32",
-      "name": "米財務省 プレスリリース",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "added": [
-        "Remarks by Deputy Secretary of the Treasury Francis Brooke before the Treasury Market Conference",
-        "September 22, 2026"
-      ],
-      "removed": [
-        "September 8, 2026",
-        "Treasury Grounds Iranian Airlines with Sweeping Sanctions Action"
       ]
     }
   ]
