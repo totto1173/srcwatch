@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17 11:07:22",
+  "generated_at": "2026-12-18 10:17:54",
   "summary": {
-    "changed": 3,
-    "same": 6
+    "changed": 2,
+    "same": 7
   },
   "items": [
     {
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-17 11:07:22",
+      "checked_at": "2026-12-18 10:17:54",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-17 11:07:22",
+      "checked_at": "2026-12-18 10:17:54",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -29,11 +29,19 @@
       "name": "日銀 外国為替市況（日次一覧）",
       "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
       "note": "毎営業日・17時レート",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-17 11:07:22",
-      "changed_at": "2026-12-16 18:44:32",
-      "line_count": 406
+      "checked_at": "2026-12-18 10:17:54",
+      "changed_at": "2026-12-18 10:17:54",
+      "line_count": 406,
+      "added": [
+        "2026年12月17日",
+        "外国為替市況（12月17日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年12月10日",
+        "外国為替市況（12月10日） [PDF 61KB]"
+      ]
     },
     {
       "name": "日銀 金融政策決定会合",
@@ -41,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-17 11:07:22",
+      "checked_at": "2026-12-18 10:17:54",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -51,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-17 11:07:22",
+      "checked_at": "2026-12-18 10:17:54",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -59,25 +67,11 @@
       "name": "米SEC プレスリリース",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "note": "規則案・採択（HTMLは403のためRSS）",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-17 11:07:22",
+      "checked_at": "2026-12-18 10:17:54",
       "changed_at": "2026-12-17 11:07:22",
-      "line_count": 129,
-      "added": [
-        "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-        "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose sign…",
-        "Wed, 16 Dec 2026 09:30:24 -0500",
-        "b5ce61d0-63af-4ec1-ab36-2c25ff324668",
-        "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
-      ],
-      "removed": [
-        "131a2c47-83da-4baf-9d99-1ae02a0232a3",
-        "Fri, 23 Oct 2026 10:10:00 -0400",
-        "SEC Announces Fiscal Year 2027 Examination Priorities",
-        "The Securities and Exchange Commission today announced the Division of Examinations’ Fiscal Year 2027 examination priorities. The annual report identifies key…",
-        "https://www.sec.gov/newsroom/press-releases/2026-109-sec-announces-fiscal-year-2027-examination-priorities"
-      ]
+      "line_count": 129
     },
     {
       "name": "BIS FSI Briefs",
@@ -85,64 +79,65 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-17 11:07:22",
-      "changed_at": "2026-12-17 11:07:22",
-      "line_count": 3015,
+      "checked_at": "2026-12-18 10:17:54",
+      "changed_at": "2026-12-18 10:17:54",
+      "line_count": 422,
       "added": [
-        "16 Dec 2026",
-        "AI debt is widely dispersed: banks and private credit funds hold an estimated 30%, insurers 18%, investment funds 16% and other investors about a fifth – yet …",
-        "BIS Bulletin",
-        "BIS Bulletin (143)",
-        "Bank for International Settlements (2876)",
-        "Christian Schmieder (14)",
-        "Displaying 1-10 of 5128",
-        "No 143",
-        "Tomas Stastny (3)",
-        "Ulf Lewrick (28)",
-        "Ulf Lewrick , Christian Schmieder and Tomas Stastny",
-        "Who is funding the AI build-out and who bears the risk?"
+        "There are no results matching your search criteria. Please refine your search."
       ],
       "removed": [
-        "BIS Bulletin (142)",
-        "Bank for International Settlements (2875)",
-        "Christian Schmieder (13)",
-        "Claudia Bruschi , Francesco D’Acunto , Fiorella De Fiore , Damiano Sandri and Michael Weber",
-        "Displaying 1-10 of 5127",
-        "Households’ views on digital innovation",
-        "New global survey results reveal how households perceive AI and stablecoins, including their expected economic effects, opportunities, risks and regulation.",
-        "Tomas Stastny (2)",
-        "Ulf Lewrick (27)"
-      ]
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "08 Dec 2026",
+        "11 Dec 2026",
+        "11 Dec 2026",
+        "14 Dec 2026",
+        "15 Dec 2026",
+        "15 Dec 2026",
+        "16 Dec 2026",
+        "A11 (1)",
+        "A12 (1)",
+        "AI debt is widely dispersed: banks and private credit funds hold an estimated 30%, insurers 18%, investment funds 16% and other investors about a fifth – yet …",
+        "AI misalignment and the limits of market discipline",
+        "Aakriti Mathur (2)",
+        "Aaron Mehrotra (24)",
+        "Aatman Vakil (1)",
+        "Abhishek Kumar (1)",
+        "Accounting and auditing (50)",
+        "Adam Cap (3)",
+        "Adam Geršl (1)",
+        "Adam S Posen (1)",
+        "Adam Shapiro (1)",
+        "Adonis Antoniades (2)",
+        "Adrian Van Rixtel (7)",
+        "Adrien Currat (4)",
+        "Adám Banai (1)",
+        "Agne Subelyte (2)",
+        "Agustín Carstens (4)",
+        "Agustín S Bénétrix (1)",
+        "Ahmed Ahmed (2)",
+        "Ahmed Faragallah (1)",
+        "Ahmet Adnan Eken (1)",
+        "Ahmet Degerli (1)",
+        "Aidan Lawson (4)",
+        "Aitor Erce (1)",
+        "Ajit Desai (2)",
+        "Akash Deep (1)",
+        "Akinari Horii (1)",
+        "Alain Chaboud (2)"
+      ],
+      "removed_more": 2554
     },
     {
       "name": "米財務省 プレスリリース",
       "url": "https://home.treasury.gov/news/press-releases",
       "note": "GENIUS法の規則・為替報告",
-      "result": "changed",
+      "result": "same",
       "status": 200,
-      "checked_at": "2026-12-17 11:07:22",
+      "checked_at": "2026-12-18 10:17:54",
       "changed_at": "2026-12-17 11:07:22",
-      "line_count": 381,
-      "added": [
-        "December 16, 2026",
-        "December 16, 2026",
-        "December 16, 2026",
-        "December 16, 2026",
-        "READOUT: Secretary Bessent’s Meeting with French President Emmanuel Macron",
-        "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
-        "Treasury Announces Draft IRA Provider Criteria For TrumpIRA.gov",
-        "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States"
-      ],
-      "removed": [
-        "December 4, 2026",
-        "December 7, 2026",
-        "December 8, 2026",
-        "December 8, 2026",
-        "Operation Economic Outcast Targets Major Oil Network",
-        "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast",
-        "The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities",
-        "Treasury Announces Fourth Round of Sanctions Modernization Actions"
-      ]
+      "line_count": 381
     },
     {
       "name": "MAS メディアリリース",
@@ -150,12 +145,75 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-17 11:07:22",
+      "checked_at": "2026-12-18 10:17:54",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-18 10:17:54",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "There are no results matching your search criteria. Please refine your search."
+      ],
+      "removed": [
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "07 Dec 2026",
+        "08 Dec 2026",
+        "11 Dec 2026",
+        "11 Dec 2026",
+        "14 Dec 2026",
+        "15 Dec 2026",
+        "15 Dec 2026",
+        "16 Dec 2026",
+        "A11 (1)",
+        "A12 (1)",
+        "AI debt is widely dispersed: banks and private credit funds hold an estimated 30%, insurers 18%, investment funds 16% and other investors about a fifth – yet …",
+        "AI misalignment and the limits of market discipline",
+        "Aakriti Mathur (2)",
+        "Aaron Mehrotra (24)",
+        "Aatman Vakil (1)",
+        "Abhishek Kumar (1)",
+        "Accounting and auditing (50)",
+        "Adam Cap (3)",
+        "Adam Geršl (1)",
+        "Adam S Posen (1)",
+        "Adam Shapiro (1)",
+        "Adonis Antoniades (2)",
+        "Adrian Van Rixtel (7)",
+        "Adrien Currat (4)",
+        "Adám Banai (1)",
+        "Agne Subelyte (2)",
+        "Agustín Carstens (4)",
+        "Agustín S Bénétrix (1)",
+        "Ahmed Ahmed (2)",
+        "Ahmed Faragallah (1)",
+        "Ahmet Adnan Eken (1)",
+        "Ahmet Degerli (1)",
+        "Aidan Lawson (4)",
+        "Aitor Erce (1)",
+        "Ajit Desai (2)",
+        "Akash Deep (1)",
+        "Akinari Horii (1)",
+        "Alain Chaboud (2)"
+      ]
+    },
+    {
+      "at": "2026-12-18 10:17:54",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月17日",
+        "外国為替市況（12月17日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年12月10日",
+        "外国為替市況（12月10日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-17 11:07:22",
       "name": "米財務省 プレスリリース",
@@ -4788,31 +4846,6 @@
         "International credit to Africa has grown rapidly, driven by new lenders, borrowers and bond markets.",
         "Iñaki Aldasoro (61)",
         "Sebastian Doerr (53)"
-      ]
-    },
-    {
-      "at": "2026-09-25 09:22:43",
-      "name": "金融庁 報道発表",
-      "url": "https://www.fsa.go.jp/news/index.html",
-      "added": [
-        "MUデジタルバンク設立準備株式会社に対する銀行業の免許の付与の公表",
-        "人事異動（令和８年９月18日付幹部名簿の更新）の公表",
-        "令和８年台風第25号に伴う災害等に対する金融上の措置の公表",
-        "令和８年９月24日",
-        "金融審議会「保険制度ワーキング・グループ」（第１回）の開催の公表"
-      ]
-    },
-    {
-      "at": "2026-09-25 09:22:43",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月24日",
-        "外国為替市況（9月24日） [PDF 62KB]"
-      ],
-      "removed": [
-        "2026年 9月14日",
-        "外国為替市況（9月14日） [PDF 61KB]"
       ]
     }
   ]
