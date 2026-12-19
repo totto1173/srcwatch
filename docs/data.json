@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18 10:17:54",
+  "generated_at": "2026-12-19 10:05:35",
   "summary": {
-    "changed": 2,
-    "same": 7
+    "changed": 4,
+    "same": 5
   },
   "items": [
     {
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-18 10:17:54",
+      "checked_at": "2026-12-19 10:05:35",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-18 10:17:54",
+      "checked_at": "2026-12-19 10:05:35",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -31,16 +31,16 @@
       "note": "毎営業日・17時レート",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-18 10:17:54",
-      "changed_at": "2026-12-18 10:17:54",
+      "checked_at": "2026-12-19 10:05:35",
+      "changed_at": "2026-12-19 10:05:35",
       "line_count": 406,
       "added": [
-        "2026年12月17日",
-        "外国為替市況（12月17日） [PDF 61KB]"
+        "2026年12月18日",
+        "外国為替市況（12月18日） [PDF 61KB]"
       ],
       "removed": [
-        "2026年12月10日",
-        "外国為替市況（12月10日） [PDF 61KB]"
+        "2026年12月11日",
+        "外国為替市況（12月11日） [PDF 61KB]"
       ]
     },
     {
@@ -49,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-18 10:17:54",
+      "checked_at": "2026-12-19 10:05:35",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-18 10:17:54",
+      "checked_at": "2026-12-19 10:05:35",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -67,11 +67,35 @@
       "name": "米SEC プレスリリース",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "note": "規則案・採択（HTMLは403のためRSS）",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-18 10:17:54",
-      "changed_at": "2026-12-17 11:07:22",
-      "line_count": 129
+      "checked_at": "2026-12-19 10:05:35",
+      "changed_at": "2026-12-19 10:05:35",
+      "line_count": 129,
+      "added": [
+        "31daf72a-b27d-4b6b-944e-1ea5377b4917",
+        "Fri, 18 Dec 2026 08:50:00 -0500",
+        "Fri, 18 Dec 2026 16:12:39 -0500",
+        "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+        "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+        "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-th…",
+        "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segme…",
+        "cd140cd6-892c-42f4-bf5c-c23a41c2ab9f",
+        "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+        "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+      ],
+      "removed": [
+        "57c0bf48-4b38-4a9c-8d4c-fc217f39e7aa",
+        "Fri, 30 Oct 2026 15:30:00 -0400",
+        "SEC Issues Exemptive Relief from Treasury Clearing Requirements for Certain Inter-Affiliate and Non-U.S. Repo Transactions",
+        "The Securities and Exchange Commission today charged two foreign-operated, Colorado-incorporated entities, BG Wealth Sharing Ltd and DSJ Exchange Pty Ltd, for o…",
+        "The Securities and Exchange Commission took another step forward today to assist broker-dealers and other market participants on the path to central clearing of…",
+        "Thu, 29 Oct 2026 12:42:37 -0400",
+        "Two Entities Charged in $130 Million Fraud Scheme That Used False SEC Filings to Boost Investor Confidence",
+        "a3c85e07-e739-496e-bc7a-7d940c0a84c3",
+        "https://www.sec.gov/newsroom/press-releases/2026-110-two-entities-charged-130-million-fraud-scheme-used-false-sec-filings-boost-investor-confidence",
+        "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo"
+      ]
     },
     {
       "name": "BIS FSI Briefs",
@@ -79,23 +103,20 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-18 10:17:54",
-      "changed_at": "2026-12-18 10:17:54",
-      "line_count": 422,
+      "checked_at": "2026-12-19 10:05:35",
+      "changed_at": "2026-12-19 10:05:35",
+      "line_count": 3030,
       "added": [
-        "There are no results matching your search criteria. Please refine your search."
-      ],
-      "removed": [
-        "07 Dec 2026",
-        "07 Dec 2026",
-        "07 Dec 2026",
-        "08 Dec 2026",
         "11 Dec 2026",
         "11 Dec 2026",
         "14 Dec 2026",
         "15 Dec 2026",
         "15 Dec 2026",
         "16 Dec 2026",
+        "17 Dec 2026",
+        "17 Dec 2026",
+        "18 Dec 2026",
+        "18 Dec 2026",
         "A11 (1)",
         "A12 (1)",
         "AI debt is widely dispersed: banks and private credit funds hold an estimated 30%, insurers 18%, investment funds 16% and other investors about a fifth – yet …",
@@ -113,6 +134,8 @@
         "Adrian Van Rixtel (7)",
         "Adrien Currat (4)",
         "Adám Banai (1)",
+        "African public debt has undergone a structural shift over the past two decades.",
+        "Africa’s domestic debt markets: costs, maturities and responses to shocks",
         "Agne Subelyte (2)",
         "Agustín Carstens (4)",
         "Agustín S Bénétrix (1)",
@@ -123,21 +146,29 @@
         "Aidan Lawson (4)",
         "Aitor Erce (1)",
         "Ajit Desai (2)",
-        "Akash Deep (1)",
-        "Akinari Horii (1)",
-        "Alain Chaboud (2)"
+        "Akash Deep (1)"
       ],
-      "removed_more": 2554
+      "removed": [
+        "There are no results matching your search criteria. Please refine your search."
+      ],
+      "added_more": 2569
     },
     {
       "name": "米財務省 プレスリリース",
       "url": "https://home.treasury.gov/news/press-releases",
       "note": "GENIUS法の規則・為替報告",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-18 10:17:54",
-      "changed_at": "2026-12-17 11:07:22",
-      "line_count": 381
+      "checked_at": "2026-12-19 10:05:35",
+      "changed_at": "2026-12-19 10:05:35",
+      "line_count": 381,
+      "added": [
+        "December 18, 2026",
+        "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity"
+      ],
+      "removed": [
+        "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network"
+      ]
     },
     {
       "name": "MAS メディアリリース",
@@ -145,12 +176,116 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-18 10:17:54",
+      "checked_at": "2026-12-19 10:05:35",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-19 10:05:35",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "December 18, 2026",
+        "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity"
+      ],
+      "removed": [
+        "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network"
+      ]
+    },
+    {
+      "at": "2026-12-19 10:05:35",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "11 Dec 2026",
+        "11 Dec 2026",
+        "14 Dec 2026",
+        "15 Dec 2026",
+        "15 Dec 2026",
+        "16 Dec 2026",
+        "17 Dec 2026",
+        "17 Dec 2026",
+        "18 Dec 2026",
+        "18 Dec 2026",
+        "A11 (1)",
+        "A12 (1)",
+        "AI debt is widely dispersed: banks and private credit funds hold an estimated 30%, insurers 18%, investment funds 16% and other investors about a fifth – yet …",
+        "AI misalignment and the limits of market discipline",
+        "Aakriti Mathur (2)",
+        "Aaron Mehrotra (24)",
+        "Aatman Vakil (1)",
+        "Abhishek Kumar (1)",
+        "Accounting and auditing (50)",
+        "Adam Cap (3)",
+        "Adam Geršl (1)",
+        "Adam S Posen (1)",
+        "Adam Shapiro (1)",
+        "Adonis Antoniades (2)",
+        "Adrian Van Rixtel (7)",
+        "Adrien Currat (4)",
+        "Adám Banai (1)",
+        "African public debt has undergone a structural shift over the past two decades.",
+        "Africa’s domestic debt markets: costs, maturities and responses to shocks",
+        "Agne Subelyte (2)",
+        "Agustín Carstens (4)",
+        "Agustín S Bénétrix (1)",
+        "Ahmed Ahmed (2)",
+        "Ahmed Faragallah (1)",
+        "Ahmet Adnan Eken (1)",
+        "Ahmet Degerli (1)",
+        "Aidan Lawson (4)",
+        "Aitor Erce (1)",
+        "Ajit Desai (2)",
+        "Akash Deep (1)"
+      ],
+      "removed": [
+        "There are no results matching your search criteria. Please refine your search."
+      ]
+    },
+    {
+      "at": "2026-12-19 10:05:35",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "31daf72a-b27d-4b6b-944e-1ea5377b4917",
+        "Fri, 18 Dec 2026 08:50:00 -0500",
+        "Fri, 18 Dec 2026 16:12:39 -0500",
+        "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+        "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+        "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-th…",
+        "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segme…",
+        "cd140cd6-892c-42f4-bf5c-c23a41c2ab9f",
+        "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+        "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+      ],
+      "removed": [
+        "57c0bf48-4b38-4a9c-8d4c-fc217f39e7aa",
+        "Fri, 30 Oct 2026 15:30:00 -0400",
+        "SEC Issues Exemptive Relief from Treasury Clearing Requirements for Certain Inter-Affiliate and Non-U.S. Repo Transactions",
+        "The Securities and Exchange Commission today charged two foreign-operated, Colorado-incorporated entities, BG Wealth Sharing Ltd and DSJ Exchange Pty Ltd, for o…",
+        "The Securities and Exchange Commission took another step forward today to assist broker-dealers and other market participants on the path to central clearing of…",
+        "Thu, 29 Oct 2026 12:42:37 -0400",
+        "Two Entities Charged in $130 Million Fraud Scheme That Used False SEC Filings to Boost Investor Confidence",
+        "a3c85e07-e739-496e-bc7a-7d940c0a84c3",
+        "https://www.sec.gov/newsroom/press-releases/2026-110-two-entities-charged-130-million-fraud-scheme-used-false-sec-filings-boost-investor-confidence",
+        "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo"
+      ]
+    },
+    {
+      "at": "2026-12-19 10:05:35",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月18日",
+        "外国為替市況（12月18日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年12月11日",
+        "外国為替市況（12月11日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-18 10:17:54",
       "name": "BIS FSI Briefs",
@@ -4730,122 +4865,6 @@
       "removed": [
         "2026年 9月16日",
         "外国為替市況（9月16日） [PDF 61KB]"
-      ]
-    },
-    {
-      "at": "2026-09-26 09:27:27",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "25 Sep 2026",
-        "BIS Paper",
-        "BIS Paper (175)",
-        "Bank for International Settlements (2846)",
-        "Bingle Kruger (1)",
-        "C81 (7)",
-        "Christof Fetzer (1)",
-        "Christof Fetzer , Co-Pierre Georg , Jack Ho , Bingle Kruger , Julius Wetzel and Jakub Demski",
-        "Co-Pierre Georg (1)",
-        "Displaying 1-10 of 5047",
-        "Jack Ho (1)",
-        "Jakub Demski (3)",
-        "Julius Wetzel (1)",
-        "L86 (11)",
-        "No 173",
-        "O33 (42)",
-        "This paper considers what TEEs can responsibly deliver for central banks, the conditions under which they are most effective and how they can be deployed withou…",
-        "Trusted execution environments for central banks"
-      ],
-      "removed": [
-        "BIS Paper (174)",
-        "Bank executive compensation and risk-taking",
-        "Bank for International Settlements (2845)",
-        "C81 (6)",
-        "Deferring executive pay reduces risk, but the 2023 banking turmoil showed how weak governance can amplify risks even with deferrals.",
-        "Displaying 1-10 of 5046",
-        "Gaston Gelos , Bertrand Rime and Kevin Tracol",
-        "Jakub Demski (2)",
-        "L86 (10)",
-        "O33 (41)"
-      ]
-    },
-    {
-      "at": "2026-09-26 09:27:27",
-      "name": "金融庁 報道発表",
-      "url": "https://www.fsa.go.jp/news/index.html",
-      "added": [
-        "「AI時代を見据えたオンチェーン金融フォーラム」の公表",
-        "「AI時代を見据えたオンチェーン金融フォーラム」（第１回）の開催の公表",
-        "令和８年９月25日",
-        "企業会計審議会監査部会（第57回）の開催の掲載",
-        "実施計画の履行状況（令和８年３月期）の公表",
-        "第31回金融機能強化審査会の議事録の公表",
-        "経営強化計画等の公表",
-        "経営強化計画等の履行状況（令和８年３月期）の公表"
-      ]
-    },
-    {
-      "at": "2026-09-26 09:27:27",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月25日",
-        "外国為替市況（9月25日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年 9月15日",
-        "外国為替市況（9月15日） [PDF 62KB]"
-      ]
-    },
-    {
-      "at": "2026-09-25 09:22:43",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "24 Sep 2026",
-        "Asia Office (183)",
-        "BIS Bulletin",
-        "BIS Bulletin (135)",
-        "BIS Innovation Hub (62)",
-        "Bank for International Settlements (2845)",
-        "CGFS (81)",
-        "Daniel Rees (29)",
-        "Displaying 1-10 of 5046",
-        "F21 (14)",
-        "F32 (47)",
-        "F36 (46)",
-        "G15 (130)",
-        "G2 (23)",
-        "G21 (297)",
-        "G23 (121)",
-        "G28 (202)",
-        "Iñaki Aldasoro (62)",
-        "Iñaki Aldasoro , Sebastian Doerr and Daniel Rees",
-        "No 135",
-        "Old workers, young machines: can AI and automation offset population ageing?",
-        "Sebastian Doerr (54)"
-      ],
-      "removed": [
-        "Asia Office (184)",
-        "BIS Bulletin (134)",
-        "BIS Innovation Hub (56)",
-        "Bank for International Settlements (2844)",
-        "Bryan Hardy , Swapan-Kumar Pradhan and Előd Takáts",
-        "CGFS (83)",
-        "Daniel Rees (28)",
-        "Displaying 1-10 of 5042",
-        "F21 (13)",
-        "F32 (46)",
-        "F36 (44)",
-        "G15 (129)",
-        "G2 (22)",
-        "G21 (296)",
-        "G23 (120)",
-        "G28 (201)",
-        "International credit to Africa",
-        "International credit to Africa has grown rapidly, driven by new lenders, borrowers and bond markets.",
-        "Iñaki Aldasoro (61)",
-        "Sebastian Doerr (53)"
       ]
     }
   ]
