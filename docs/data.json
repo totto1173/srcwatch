@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-12-21 10:00:17",
+  "generated_at": "2026-12-22 12:09:37",
   "summary": {
-    "same": 9
+    "changed": 4,
+    "same": 5
   },
   "items": [
     {
@@ -10,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-21 10:00:17",
+      "checked_at": "2026-12-22 12:09:37",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -20,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-21 10:00:17",
+      "checked_at": "2026-12-22 12:09:37",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -28,11 +29,19 @@
       "name": "日銀 外国為替市況（日次一覧）",
       "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
       "note": "毎営業日・17時レート",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-21 10:00:17",
-      "changed_at": "2026-12-19 10:05:35",
-      "line_count": 406
+      "checked_at": "2026-12-22 12:09:37",
+      "changed_at": "2026-12-22 12:09:37",
+      "line_count": 406,
+      "added": [
+        "2026年12月21日",
+        "外国為替市況（12月21日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年12月14日",
+        "外国為替市況（12月14日） [PDF 61KB]"
+      ]
     },
     {
       "name": "日銀 金融政策決定会合",
@@ -40,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-21 10:00:17",
+      "checked_at": "2026-12-22 12:09:37",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -50,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-21 10:00:17",
+      "checked_at": "2026-12-22 12:09:37",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -58,31 +67,89 @@
       "name": "米SEC プレスリリース",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "note": "規則案・採択（HTMLは403のためRSS）",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-21 10:00:17",
-      "changed_at": "2026-12-19 10:05:35",
-      "line_count": 129
+      "checked_at": "2026-12-22 12:09:37",
+      "changed_at": "2026-12-22 12:09:37",
+      "line_count": 129,
+      "added": [
+        "Mon, 21 Dec 2026 11:52:41 -0500",
+        "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+        "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as …",
+        "fa667f8a-416c-4ba2-9a02-1f0ab26c5cf9",
+        "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
+      ],
+      "removed": [
+        "7285d1d7-0cc4-41d3-8bc9-85d4c76a2c13",
+        "SEC Adopts Amendments to Update Definitions of Small Entity for Investment Companies and Investment Advisers",
+        "The Securities and Exchange Commission today adopted amendments to the rules that define which registered investment companies, investment advisers, and busines…",
+        "Wed, 04 Nov 2026 11:28:00 -0500",
+        "https://www.sec.gov/newsroom/press-releases/2026-112-sec-adopts-amendments-update-definitions-small-entity-investment-companies-investment-advisers"
+      ]
     },
     {
       "name": "BIS FSI Briefs",
       "url": "https://www.bis.org/publications/",
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-21 10:00:17",
-      "changed_at": "2026-12-19 10:05:35",
-      "line_count": 3030
+      "checked_at": "2026-12-22 12:09:37",
+      "changed_at": "2026-12-22 12:09:37",
+      "line_count": 3030,
+      "added": [
+        "21 Dec 2026",
+        "BIS Paper (181)",
+        "Bank for International Settlements (2880)",
+        "Boris Hofmann (57)",
+        "Displaying 1-10 of 5133",
+        "E42 (95)",
+        "E58 (273)",
+        "G28 (246)",
+        "Gianluca Benigno (3)",
+        "Gianluca Benigno and Boris Hofmann",
+        "H63 (27)",
+        "No 179",
+        "Stablecoin 101: a sectoral analysis across regulatory regimes",
+        "When a dollar becomes a stablecoin it does not vanish; it lands on some balance sheet, and which one depends on what the issuer is allowed to hold against the t…"
+      ],
+      "removed": [
+        "BIS Paper (180)",
+        "Bank for International Settlements (2879)",
+        "Boris Hofmann (56)",
+        "Displaying 1-10 of 5132",
+        "E42 (94)",
+        "E58 (272)",
+        "G28 (245)",
+        "Gianluca Benigno (2)",
+        "H63 (26)",
+        "IFC Working Papers",
+        "No 25",
+        "Sebastian Paz",
+        "The distributional credit channel of monetary policy: microevidence from consumer loans in Peru",
+        "This paper examines the heterogeneous transmission of monetary policy to consumer credit in Peru, matching individual-level records from the credit registry wit…"
+      ]
     },
     {
       "name": "米財務省 プレスリリース",
       "url": "https://home.treasury.gov/news/press-releases",
       "note": "GENIUS法の規則・為替報告",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-21 10:00:17",
-      "changed_at": "2026-12-19 10:05:35",
-      "line_count": 381
+      "checked_at": "2026-12-22 12:09:37",
+      "changed_at": "2026-12-22 12:09:37",
+      "line_count": 381,
+      "added": [
+        "December 21, 2026",
+        "December 21, 2026",
+        "Treasury Takes Final Step to Begin Whistleblower Awards",
+        "Treasury, IRS Issue Final Rules to Protect Refundable Tax Credits from Abuse by Illegal Aliens"
+      ],
+      "removed": [
+        "December 10, 2026",
+        "December 9, 2026",
+        "FATF Report Recognizes U.S. Leadership in Combating Illicit Finance",
+        "Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report"
+      ]
     },
     {
       "name": "MAS メディアリリース",
@@ -90,12 +157,98 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-21 10:00:17",
+      "checked_at": "2026-12-22 12:09:37",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-22 12:09:37",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "December 21, 2026",
+        "December 21, 2026",
+        "Treasury Takes Final Step to Begin Whistleblower Awards",
+        "Treasury, IRS Issue Final Rules to Protect Refundable Tax Credits from Abuse by Illegal Aliens"
+      ],
+      "removed": [
+        "December 10, 2026",
+        "December 9, 2026",
+        "FATF Report Recognizes U.S. Leadership in Combating Illicit Finance",
+        "Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report"
+      ]
+    },
+    {
+      "at": "2026-12-22 12:09:37",
+      "name": "BIS FSI Briefs",
+      "url": "https://www.bis.org/publications/",
+      "added": [
+        "21 Dec 2026",
+        "BIS Paper (181)",
+        "Bank for International Settlements (2880)",
+        "Boris Hofmann (57)",
+        "Displaying 1-10 of 5133",
+        "E42 (95)",
+        "E58 (273)",
+        "G28 (246)",
+        "Gianluca Benigno (3)",
+        "Gianluca Benigno and Boris Hofmann",
+        "H63 (27)",
+        "No 179",
+        "Stablecoin 101: a sectoral analysis across regulatory regimes",
+        "When a dollar becomes a stablecoin it does not vanish; it lands on some balance sheet, and which one depends on what the issuer is allowed to hold against the t…"
+      ],
+      "removed": [
+        "BIS Paper (180)",
+        "Bank for International Settlements (2879)",
+        "Boris Hofmann (56)",
+        "Displaying 1-10 of 5132",
+        "E42 (94)",
+        "E58 (272)",
+        "G28 (245)",
+        "Gianluca Benigno (2)",
+        "H63 (26)",
+        "IFC Working Papers",
+        "No 25",
+        "Sebastian Paz",
+        "The distributional credit channel of monetary policy: microevidence from consumer loans in Peru",
+        "This paper examines the heterogeneous transmission of monetary policy to consumer credit in Peru, matching individual-level records from the credit registry wit…"
+      ]
+    },
+    {
+      "at": "2026-12-22 12:09:37",
+      "name": "米SEC プレスリリース",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "added": [
+        "Mon, 21 Dec 2026 11:52:41 -0500",
+        "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+        "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as …",
+        "fa667f8a-416c-4ba2-9a02-1f0ab26c5cf9",
+        "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
+      ],
+      "removed": [
+        "7285d1d7-0cc4-41d3-8bc9-85d4c76a2c13",
+        "SEC Adopts Amendments to Update Definitions of Small Entity for Investment Companies and Investment Advisers",
+        "The Securities and Exchange Commission today adopted amendments to the rules that define which registered investment companies, investment advisers, and busines…",
+        "Wed, 04 Nov 2026 11:28:00 -0500",
+        "https://www.sec.gov/newsroom/press-releases/2026-112-sec-adopts-amendments-update-definitions-small-entity-investment-companies-investment-advisers"
+      ]
+    },
+    {
+      "at": "2026-12-22 12:09:37",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月21日",
+        "外国為替市況（12月21日） [PDF 61KB]"
+      ],
+      "removed": [
+        "2026年12月14日",
+        "外国為替市況（12月14日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-19 10:05:35",
       "name": "米財務省 プレスリリース",
@@ -4691,94 +4844,6 @@
         "September 9, 2026",
         "Treasury Cracks Down on Transnational Criminal Organization Behind Cyber Scam Operations Targeting Americans",
         "Treasury Uncovers $17.5 Billion in Suspected Health Care Fraud"
-      ]
-    },
-    {
-      "at": "2026-09-29 10:40:08",
-      "name": "BIS FSI Briefs",
-      "url": "https://www.bis.org/publications/",
-      "added": [
-        "28 Sep 2026",
-        "BCBS (804)",
-        "Bank for International Settlements (2847)",
-        "Banking",
-        "Banking (2)",
-        "Displaying 1-10 of 5050",
-        "F65 (24)",
-        "FSI Occasional Papers",
-        "FSI Occasional Papers (28)",
-        "Fernando Restoy (22)",
-        "G21 (298)",
-        "G28 (203)",
-        "Jonathan Beissinger (3)",
-        "No 29",
-        "P52 (7)",
-        "Patrizia Baudino (22)",
-        "Patrizia Baudino , Jonathan Beissinger , Renzo Corrias and Fernando Restoy",
-        "QIS (50)",
-        "Renzo Corrias (4)",
-        "The leverage ratio and the output floor: complementarities and overlaps"
-      ],
-      "removed": [
-        "BCBS (802)",
-        "Bank for International Settlements (2846)",
-        "Banking (1)",
-        "Displaying 1-10 of 5047",
-        "F65 (23)",
-        "FSI Occasional Papers (27)",
-        "Fernando Restoy (21)",
-        "Financing the digital economy: the role of private credit",
-        "G21 (297)",
-        "G28 (202)",
-        "Jonathan Beissinger (2)",
-        "P52 (6)",
-        "Patrizia Baudino (21)",
-        "Private credit helped finance the post-2020 shift to the digital economy by lending against cash flows and intangible assets.",
-        "Puriya Abbassi , Iñaki Aldasoro and Sebastian Doerr",
-        "QIS (48)",
-        "Renzo Corrias (3)"
-      ]
-    },
-    {
-      "at": "2026-09-29 10:40:08",
-      "name": "米SEC プレスリリース",
-      "url": "https://www.sec.gov/news/pressreleases.rss",
-      "added": [
-        "054c4054-b2b9-48f6-b30d-dc6f219db7e1",
-        "Mon, 28 Sep 2026 13:46:30 -0400",
-        "SEC Charges Registered Investment Adviser Zoe Financial for Failure to Disclose Conflict of Interest",
-        "The Securities and Exchange Commission today announced settled charges against New York-based investment adviser Zoe Financial Inc. for failing to fully and fai…",
-        "https://www.sec.gov/newsroom/press-releases/2026-94-sec-charges-registered-investment-adviser-zoe-financial-failure-disclose-conflict-interest"
-      ],
-      "removed": [
-        "58e3f4dc-f597-4d50-af9c-2d88525a3c98",
-        "SEC Announces Roundtable on Preparations for 24-Hour Trading",
-        "The Securities and Exchange Commission announced today that it will host a roundtable on Sept. 17, 2026, to discuss moving towards 24-hour trading in the U.S. e…",
-        "Thu, 23 Jul 2026 11:04:00 -0400",
-        "https://www.sec.gov/newsroom/press-releases/2026-69-sec-announces-roundtable-preparations-24-hour-trading"
-      ]
-    },
-    {
-      "at": "2026-09-29 10:40:08",
-      "name": "金融庁 報道発表",
-      "url": "https://www.fsa.go.jp/news/index.html",
-      "added": [
-        "「金融機関における個人情報保護に関するQ\u0026A」の改正の公表",
-        "人事異動（令和８年９月28日付幹部名簿の更新）の公表",
-        "令和８年９月28日"
-      ]
-    },
-    {
-      "at": "2026-09-29 10:40:08",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月28日",
-        "外国為替市況（9月28日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年 9月16日",
-        "外国為替市況（9月16日） [PDF 61KB]"
       ]
     }
   ]
