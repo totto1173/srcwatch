@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23 11:01:36",
+  "generated_at": "2026-12-24 11:19:29",
   "summary": {
-    "changed": 1,
-    "same": 8
+    "changed": 2,
+    "same": 7
   },
   "items": [
     {
@@ -11,7 +11,7 @@
       "note": "介入額の月次公表。毎月末更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-23 11:01:36",
+      "checked_at": "2026-12-24 11:19:29",
       "changed_at": "2026-12-01 19:31:03",
       "line_count": 119
     },
@@ -21,7 +21,7 @@
       "note": "毎月上旬更新",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-23 11:01:36",
+      "checked_at": "2026-12-24 11:19:29",
       "changed_at": "2026-12-07 12:10:11",
       "line_count": 123
     },
@@ -31,16 +31,16 @@
       "note": "毎営業日・17時レート",
       "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-23 11:01:36",
-      "changed_at": "2026-12-23 11:01:36",
+      "checked_at": "2026-12-24 11:19:29",
+      "changed_at": "2026-12-24 11:19:29",
       "line_count": 406,
       "added": [
-        "2026年12月22日",
-        "外国為替市況（12月22日） [PDF 61KB]"
+        "2026年12月23日",
+        "外国為替市況（12月23日） [PDF 62KB]"
       ],
       "removed": [
-        "2026年12月15日",
-        "外国為替市況（12月15日） [PDF 62KB]"
+        "2026年12月16日",
+        "外国為替市況（12月16日） [PDF 61KB]"
       ]
     },
     {
@@ -49,7 +49,7 @@
       "note": "会合結果・声明",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-23 11:01:36",
+      "checked_at": "2026-12-24 11:19:29",
       "changed_at": "2026-11-03 12:23:26",
       "line_count": 261
     },
@@ -59,7 +59,7 @@
       "note": "規制・監督の発表",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-23 11:01:36",
+      "checked_at": "2026-12-24 11:19:29",
       "changed_at": "2026-10-01 10:09:57",
       "line_count": 304
     },
@@ -69,7 +69,7 @@
       "note": "規則案・採択（HTMLは403のためRSS）",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-23 11:01:36",
+      "checked_at": "2026-12-24 11:19:29",
       "changed_at": "2026-12-22 12:09:37",
       "line_count": 129
     },
@@ -79,7 +79,7 @@
       "note": "BISの刊行物一覧（FSI Briefsを含む）",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-23 11:01:36",
+      "checked_at": "2026-12-24 11:19:29",
       "changed_at": "2026-12-22 12:09:37",
       "line_count": 3030
     },
@@ -87,11 +87,18 @@
       "name": "米財務省 プレスリリース",
       "url": "https://home.treasury.gov/news/press-releases",
       "note": "GENIUS法の規則・為替報告",
-      "result": "same",
+      "result": "changed",
       "status": 200,
-      "checked_at": "2026-12-23 11:01:36",
-      "changed_at": "2026-12-22 12:09:37",
-      "line_count": 381
+      "checked_at": "2026-12-24 11:19:29",
+      "changed_at": "2026-12-24 11:19:29",
+      "line_count": 381,
+      "added": [
+        "December 23, 2026",
+        "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor"
+      ],
+      "removed": [
+        "Treasury Targets Enablers of Human Trafficking and Scam Compounds"
+      ]
     },
     {
       "name": "MAS メディアリリース",
@@ -99,12 +106,37 @@
       "note": "ボット遮断ページが返る＝行が20行前後で毎回変わる場合は偽陽性。実ブラウザで確認",
       "result": "same",
       "status": 200,
-      "checked_at": "2026-12-23 11:01:36",
+      "checked_at": "2026-12-24 11:19:29",
       "changed_at": "2026-09-07 16:35:42",
       "line_count": 0
     }
   ],
   "history": [
+    {
+      "at": "2026-12-24 11:19:29",
+      "name": "米財務省 プレスリリース",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "added": [
+        "December 23, 2026",
+        "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor"
+      ],
+      "removed": [
+        "Treasury Targets Enablers of Human Trafficking and Scam Compounds"
+      ]
+    },
+    {
+      "at": "2026-12-24 11:19:29",
+      "name": "日銀 外国為替市況（日次一覧）",
+      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
+      "added": [
+        "2026年12月23日",
+        "外国為替市況（12月23日） [PDF 62KB]"
+      ],
+      "removed": [
+        "2026年12月16日",
+        "外国為替市況（12月16日） [PDF 61KB]"
+      ]
+    },
     {
       "at": "2026-12-23 11:01:36",
       "name": "日銀 外国為替市況（日次一覧）",
@@ -4753,35 +4785,6 @@
         "The Securities and Exchange Commission released a report to Congress today highlighting policy recommendations from the SEC’s\u0026nbsp;45th Annual Government-Busi…",
         "d2788195-1473-4b91-8bbb-b008e5299767",
         "https://www.sec.gov/newsroom/press-releases/2026-70-small-business-forums-report-congress-highlights-recommendations-improve-capital-raising-policy"
-      ]
-    },
-    {
-      "at": "2026-09-30 10:10:34",
-      "name": "金融庁 報道発表",
-      "url": "https://www.fsa.go.jp/news/index.html",
-      "added": [
-        "「FinTech実証実験ハブ・決済高度化プロジェクト（PIP）」支援決定案件の公表",
-        "「連結財務諸表の用語、様式及び作成方法に関する規則に規定する金融庁長官が定める企業会計の基準を指定する件の�…",
-        "令和８年９月29日",
-        "報道発表資料：金融庁",
-        "新潟縣信用組合・興栄信用組合の組織再編成等実施計画の認定の公表",
-        "第34回金融機能強化審査会 議事要旨の公表"
-      ],
-      "removed": [
-        "報道発表資料 ： 金融庁"
-      ]
-    },
-    {
-      "at": "2026-09-30 10:10:34",
-      "name": "日銀 外国為替市況（日次一覧）",
-      "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm",
-      "added": [
-        "2026年 9月29日",
-        "外国為替市況（9月29日） [PDF 61KB]"
-      ],
-      "removed": [
-        "2026年 9月17日",
-        "外国為替市況（9月17日） [PDF 61KB]"
       ]
     }
   ]
