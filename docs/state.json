@@ -1,7 +1,7 @@
 {
   "https://home.treasury.gov/news/press-releases": {
     "hash": "86f7b497179cd271a92daf2d409bd5bda382e29a8b69a29b95bc9403008a1c61",
-    "checked_at": "2026-12-25 11:17:16",
+    "checked_at": "2026-12-26 11:07:37",
     "changed_at": "2026-12-24 11:19:29",
     "lines": [
       "Press Releases | U.S. Department of the Treasury",
@@ -390,7 +390,7 @@
   },
   "https://www.bis.org/publications/": {
     "hash": "72d4756f6d21a55079bbdbb2d8976bd9000d008c9524ac065aea7378dbf86d78",
-    "checked_at": "2026-12-25 11:17:16",
+    "checked_at": "2026-12-26 11:07:37",
     "changed_at": "2026-12-22 12:09:37",
     "lines": [
       "Publications | Bank for International Settlements",
@@ -3428,7 +3428,7 @@
   },
   "https://www.boj.or.jp/mopo/mpmdeci/index.htm": {
     "hash": "602b4d245e765c49a9f314b7449e86e3fca98d29835f8c2b38770158fe4569f9",
-    "checked_at": "2026-12-25 11:17:16",
+    "checked_at": "2026-12-26 11:07:37",
     "changed_at": "2026-11-03 12:23:26",
     "lines": [
       "金融政策に関する決定事項等 : 日本銀行 Bank of Japan",
@@ -3696,9 +3696,9 @@
     "status": 200
   },
   "https://www.boj.or.jp/statistics/market/forex/fxdaily/index.htm": {
-    "hash": "0f96d013bb79f3aabd27cacd791bc87cdae53c8c07efbebccb6643d33b2e17c1",
-    "checked_at": "2026-12-25 11:17:16",
-    "changed_at": "2026-12-25 11:17:16",
+    "hash": "8c81486723bb818f5e3260090f6dbc9b50b24ede38bdc3e1fba0a6785e5131ea",
+    "checked_at": "2026-12-26 11:07:37",
+    "changed_at": "2026-12-26 11:07:37",
     "lines": [
       "外国為替市況（日次） : 日本銀行 Bank of Japan",
       "このページの本文へ移動",
@@ -3948,6 +3948,8 @@
       "表 公表データ",
       "掲載日",
       "データ",
+      "2026年12月25日",
+      "外国為替市況（12月25日） [PDF 61KB]",
       "2026年12月24日",
       "外国為替市況（12月24日） [PDF 62KB]",
       "2026年12月23日",
@@ -3956,8 +3958,6 @@
       "外国為替市況（12月22日） [PDF 61KB]",
       "2026年12月21日",
       "外国為替市況（12月21日） [PDF 61KB]",
-      "2026年12月18日",
-      "外国為替市況（12月18日） [PDF 61KB]",
       "外国為替市況（日次）一覧",
       "参考計数（東京外為市場における取引状況）",
       "表 参考計数（東京外為市場における取引状況）",
@@ -4111,7 +4111,7 @@
   },
   "https://www.fsa.go.jp/news/index.html": {
     "hash": "ee8109996ad8737721659c7a88f1aa97b730a0348cea80a719087d6e7430e7ee",
-    "checked_at": "2026-12-25 11:17:16",
+    "checked_at": "2026-12-26 11:07:37",
     "changed_at": "2026-10-01 10:09:57",
     "lines": [
       "--\u003e",
@@ -4423,14 +4423,14 @@
   },
   "https://www.mas.gov.sg/news": {
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "checked_at": "2026-12-25 11:17:16",
+    "checked_at": "2026-12-26 11:07:37",
     "changed_at": "2026-09-07 16:35:42",
     "lines": null,
     "status": 200
   },
   "https://www.mof.go.jp/policy/international_policy/reference/feio/index.html": {
     "hash": "45936cf71cf1d004d4cb8b39fe4a6bc077340e38758ed2517d819b3ef5da8749",
-    "checked_at": "2026-12-25 11:17:16",
+    "checked_at": "2026-12-26 11:07:37",
     "changed_at": "2026-12-01 19:31:03",
     "lines": [
       "﻿",
@@ -4557,7 +4557,7 @@
   },
   "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/index.htm": {
     "hash": "163e36b901c4ed9487ff867030147a06d0f4cd5f1719cf44d77d5b2a2cb538da",
-    "checked_at": "2026-12-25 11:17:16",
+    "checked_at": "2026-12-26 11:07:37",
     "changed_at": "2026-12-07 12:10:11",
     "lines": [
       "﻿",
@@ -4688,7 +4688,7 @@
   },
   "https://www.sec.gov/news/pressreleases.rss": {
     "hash": "29b7cd7a4c50a7f37491fcb088b87227b09d1f75973b9b8a666eda5b91310bad",
-    "checked_at": "2026-12-25 11:17:16",
+    "checked_at": "2026-12-26 11:07:37",
     "changed_at": "2026-12-22 12:09:37",
     "lines": [
       "Press Releases",
